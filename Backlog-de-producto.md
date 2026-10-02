@@ -40,17 +40,3 @@
 ## Criterios de aceptación
 
 Los criterios detallados de cada HU se encuentran en la página de [historias de usuario](Historias-de-usuario) o en el [issue](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues) correspondiente. 
-
-## Estados
-
-- **Pendiente:** aún no se ha empezado.
-- **En sprint:** está en el Sprint Backlog actual.
-- **Hecho:** completada y validada.
-
-## Priorización
-
-Se usa una escala simple:
-
-- **Alta:** imprescindible para el MVP.
-- **Media:** importante, pero no bloquea el MVP.
-- **Baja:** deseable, se aborda si hay tiempo.
