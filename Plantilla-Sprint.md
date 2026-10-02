@@ -1,0 +1,26 @@
+## Sprint N - Planning  
+
+**Fechas**: ...  
+**Objetivo**: ...  
+
+**HU seleccionadas**: HU-01, HU-02  
+
+**Tareas**:  
+- [ ] Tarea 1 (#13) - @persona  
+- [ ] Tarea 2 (#14) - @persona  
+
+**Riesgos**: ...  
+
+## Sprint N - Review  
+
+**Completado**: ...  
+**Demo**: (?)  
+**Feedback recibido**: (?)  
+**Backlog actualizado**: (?)  
+
+## Sprint N - Retrospective  
+
+**Qué fue bien**: ...  
+**Qué mejorar**: ...  
+**Acciones**: ...  
+**Reflexión**: ...  
