@@ -1,4 +1,4 @@
-# Buscador de Sombras
+# SombrApp
 
 Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la exposición solar, y a conductores a localizar aparcamiento con la mayor sombra posible cerca de las facultades de la UCM durante sus estancias.
 
