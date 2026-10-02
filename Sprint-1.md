@@ -7,7 +7,7 @@
 - [ ] Definir Historias de Usuario iniciales (#1) — `@todos`
 - [ ] Asignar roles Scrum (#2) — `@todos`
 - [ ] Elegir lenguajes y tecnologías (#3) — `@todos`
-- [ ] Configurar repositorio, Wiki y Projects (#4) — `@jolara04-svg`, `@Min-Guan`, `@whymee-byte`
+- [ ] Configurar repositorio (#4) — `@jolara04-svg`, `@Min-Guan`, `@whymee-byte`
 
 ## Sprint Review
 
@@ -15,11 +15,10 @@
 - Backlog inicial de HU redactado.  
 - Roles Scrum asignados.  
 - Lenguajes y tecnologías decididos.  
-- Repositorio, Wiki y tablero Kanban configurados.  
-- Convenciones de issues, ramas y milestones definidas. 
+- Repositorio configurado.  
  
 **Backlog actualizado**:
-- HU revisadas y priorizadas.
+- HU revisadas.
 
 ## Sprint Retrospective 
 
