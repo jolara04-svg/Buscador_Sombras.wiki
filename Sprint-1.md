@@ -1,7 +1,7 @@
 ## Sprint Planning
 
 **Fechas**: 21/09/26-04/10/26  
-**Objetivo**: Definición de HUs, organización del equipo y roles, elección de tecnologías, configuración de repositorio, wiki y projects.  
+**Objetivo**: Definición de HUs, organización del equipo y roles, elección de tecnologías, configuración de repositorio.  
 
 **Tareas**:
 - [ ] Definir Historias de Usuario iniciales (#1) — `@todos`
