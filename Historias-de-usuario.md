@@ -157,7 +157,7 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ver la ruta que equilibre sombra y tiempo
 - **Para**: reducir el calor y la exposición solar sin dar rodeos excesivos
-- **Criterios de aceptación**: El sistema propone un camino alternativo que combina buena cobertura de sombra con un tiempo razonable. Y muestra una comparación clara en pantalla (por ejemplo: "2 minutos más larga, pero con 40% más de sombra").
+- **Criterios de aceptación**: El sistema debe calcular y proponer una ruta alternativa que pondere de forma equitativa (50/50) la cobertura de sombra y la distancia, mostrando una tarjeta comparativa clara frente a la ruta más rápida (por ejemplo: "2 min más larga, 40% más de sombra"), utilizando los mismos códigos visuales de tramos sombreados y cumpliendo con un tiempo de respuesta menor a 3 segundos.
 - **Prioridad**: ***Media***; dado que es una mejora intermedia muy útil, pero no es indispensable para el lanzamiento inicial.
 - **Tamaño**: ***L***; dado que se construye reutilizando la lógica de la HU-14, ajustando la fórmula matemática para que balancee en peso un 50% de distancia y un 50% de sombra.
 - **Sprint**: Sprint 6
