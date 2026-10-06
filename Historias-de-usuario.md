@@ -69,11 +69,11 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver las proyecciones del sol por los árboles y edificios 
 - **Para**: ver zonas de sombra
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: Los edificios y árboles 3D proyectan sombras dinámicas sobre el terreno y otras estructuras según la posición del sol. Y la longitud y dirección de las sombras se ajustan automáticamente al cambiar de hora o fecha.
+- **Prioridad**: ***Alta***; ya que es la funcionalidad visual clave para peatones y ciclistas que buscan rutas o descansos protegidos del sol.
+- **Tamaño**: ***L***; ya que calcular las sombras de tantos edificios y árboles en tiempo real consume bastantes recursos, por tanto, hay que optimizarlo bien para que la app no vaya lenta ni se trabe.
+- **Sprint**: Sprint 4
+- **Issue**: #7
 
 ### HU-08: Consulta de sombra por hora
 
