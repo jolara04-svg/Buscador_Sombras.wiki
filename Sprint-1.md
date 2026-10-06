@@ -23,6 +23,9 @@
 ## Sprint Retrospective 
 
 **Qué fue bien**: Crear nuestro repositorio de proyecto en GitHub y hacer las historias de usuario.
+
 **Qué mejorar**: Coordinación y centralización del proyecto,
+
 **Acciones**: ...  
+
 **Reflexión**: ...  
