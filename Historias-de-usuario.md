@@ -80,11 +80,11 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: seleccionar una hora determinada
 - **Para**: ver dónde habrá sombra en ese momento
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: El usuario puede elegir o ingresar una hora exacta, y el mapa congela la iluminación y muestra las sombras exactas correspondientes a esa hora específica.
+- **Prioridad**: ***Media***; puesto que 
+- **Tamaño**: ***S***; puesto que
+- **Sprint**: Sprint 4
+- **Issue**: #8
 
 ### HU-09: Consulta de sombra por punto
 
@@ -95,7 +95,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #9
 
 ### HU-10: Evolución estacional de la sombra
 
@@ -106,7 +106,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #10
 
 ### HU-11: Selección de origen y destino
 
@@ -117,7 +117,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #11
 
 ### HU-12: Búsqueda de lugares
 
@@ -128,7 +128,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #12
 
 ### HU-13: Ruta más rápida
 
@@ -139,7 +139,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #13
 
 ### HU-14: Ruta más sombreada
 
@@ -150,7 +150,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #14
 
 ### HU-15: Ruta equilibrada
 
@@ -161,7 +161,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #15
 
 ### HU-16: Preferencias de ruta
 
@@ -172,7 +172,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #16
 
 ### HU-17: Aparcamiento con sombra
 
@@ -183,7 +183,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #17
 
 ### HU-18: Probabilidad de plaza libre
 
@@ -194,7 +194,7 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #18
 
 ### HU-19: Reportar cambios en el mapa
 
@@ -205,5 +205,5 @@
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
-- **Issue**:
+- **Issue**: #19
 
