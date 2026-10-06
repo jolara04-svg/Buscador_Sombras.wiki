@@ -190,10 +190,10 @@
 - **Rol**: `conductor`
 - **Quiero**: conocer la probabilidad de que haya una plaza libre en una zona y franja horaria
 - **Para**: decidir dónde dirigirme
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: Al consultar una zona de aparcamiento y una hora determinada, el mapa muestra un indicador de disponibilidad estimada (por ejemplos: "Alta", "Media", "Baja").
+- **Prioridad**: ***Baja***; dado que es una funcionalidad avanzada que no forma parte del núcleo de sombras y geolocalización.
+- **Tamaño**: ***XL***; dado que supone una elevada complejidad técnica y de datos, por la razón de que requiere consumir APIs externas, integrar sensores o construir un modelo predictivo basado en historiales de ocupación.
+- **Sprint**: Sprint 7
 - **Issue**: #18
 
 ### HU-19: Reportar cambios en el mapa
@@ -201,9 +201,9 @@
 - **Rol**: `peatón` / `ciclista`/ `conductor`
 - **Quiero**: reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento)
 - **Para**: que las recomendaciones de sombra sigan siendo precisas
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: Formulario desplegable al pulsar sobre un punto del mapa que permite seleccionar el tipo de elemento a reportar (por ejemplos: "árbol podado", "obras", "edificio nuevo") y adjuntar un comentario. Y el reporte queda guardado en la base de datos para su posterior moderación o actualización por parte de los administradores.
+- **Prioridad**: ***Baja***; ya que es un mecanismo de mantenimiento participativo que solo tiene sentido una vez que la aplicación ya está publicada y en uso continuo.
+- **Tamaño**: ***L***; ya que implica diseñar el componente de reporte en el cliente y construir el servicio backend (API + base de datos) para recibir y almacenar las incidencias del mapa.
+- **Sprint**: Sprint 7
 - **Issue**: #19
 
