@@ -4,8 +4,10 @@
 - **Quiero**: ver mi ubicación en un mapa
 - **Para**: orientarme
 - **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
-- **Prioridad**: ***Alta***; ya que es una funcionalidad núcleo. Sin el visor de mapa interactivo y la geolocalización del usuario, las demás funcionalidades no pueden funcionar.
-- **Tamaño**: ***M***; ya que cargar un mapa base e integrar la API de geolocalización es una tarea de complejidad media, no requiere un backend complejo para empezar, pero implica gestionar permisos de ubicación y posibles fallos de conexión.
+- **Prioridad**: ***Alta***; 
+ya que es una funcionalidad núcleo. Sin el visor de mapa interactivo y la geolocalización del usuario, las demás funcionalidades no pueden funcionar.
+- **Tamaño**: ***M***; 
+ya que cargar un mapa base e integrar la API de geolocalización es una tarea de complejidad media, no requiere un backend complejo para empezar, pero implica gestionar permisos de ubicación y posibles fallos de conexión.
 - **Sprint**: Sprint 1
 - **Issue**: #1
 
