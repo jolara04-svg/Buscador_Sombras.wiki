@@ -158,7 +158,7 @@
 - **Quiero**: ver la ruta que equilibre sombra y tiempo
 - **Para**: reducir el calor y la exposición solar sin dar rodeos excesivos
 - **Criterios de aceptación**: El sistema propone un camino alternativo que combina buena cobertura de sombra con un tiempo razonable. Y muestra una comparación clara en pantalla (por ejemplo: "2 minutos más larga, pero con 40% más de sombra").
-- **Prioridad**: ***Media***; dado que 
+- **Prioridad**: ***Media***; dado que es una mejora intermedia muy útil, pero no es indispensable para el lanzamiento inicial.
 - **Tamaño**: ***L***; dado que se construye reutilizando la lógica de la HU-14, ajustando la fórmula matemática para que balancee en peso un 50% de distancia y un 50% de sombra.
 - **Sprint**: Sprint 6
 - **Issue**: #15
@@ -168,10 +168,10 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ajustar la importancia de la sombra frente a la distancia o el tiempo
 - **Para**: elegir la ruta según mis preferencias
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: La interfaz incluye un control deslizante que permite graduar la prioridad entre "Máxima Sombra" y "Menor Tiempo". Y al modificar el control, el sistema recalcula y actualiza la ruta proyectada en el mapa en tiempo real.
+- **Prioridad**: ***Media***; ya que personaliza la experiencia del usuario, permitiendo afinar el comportamiento de las historias de ruta (HU-13, HU-14 y HU-15).
+- **Tamaño**: ***M***; ya que es solo agregar un control deslizante en la pantalla para que el usuario elija qué le importa más (si la sombra o llegar rápido), y pasarle ese dato al buscador de rutas que ya teníamos programado.
+- **Sprint**: Sprint 6
 - **Issue**: #16
 
 ### HU-17: Aparcamiento con sombra
@@ -179,10 +179,10 @@
 - **Rol**: `conductor`
 - **Quiero**: saber qué zonas de aparcamiento tendrán sombra durante mi estancia
 - **Para**: evitar que el coche se caliente
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: El conductor puede seleccionar un aparcamiento y definir un rango horario de permanencia, y el mapa resalta las zonas o plazas de aparcamiento indicando el nivel o porcentaje de cobertura de sombra previsto durante esa ventana de tiempo.
+- **Prioridad**: ***Media***; puesto que cubre el caso de uso clave para el perfil conductor, complementando la utilidad del mapa para vehículos.
+- **Tamaño**: ***XL***; puesto que requiere evaluar el cálculo de proyección de sombras (HU-07) de forma iterativa sobre un intervalo completo de horas en los polígonos/áreas definidos como zonas de aparcamiento.
+- **Sprint**: Sprint 5
 - **Issue**: #17
 
 ### HU-18: Probabilidad de plaza libre
