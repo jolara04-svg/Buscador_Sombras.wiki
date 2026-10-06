@@ -102,10 +102,10 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: comparar la sombra en distintas estaciones
 - **Para**: planificar rutas futuras
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: Existencia de un selector de estación (primavera, verano, otoño, invierno). Y al cambiar la estación, la inclinación y posición del sol cambian automáticamente actualizando las sombras en el mapa.
+- **Prioridad**: ***Baja***; ya que es una función analítica y de planificación avanzada, aporta contexto, pero no interrumpe el uso básico de navegación.
+- **Tamaño**: ***M***; ya que se apoya por completo en la lógica solar ya construida (HU-05).
+- **Sprint**: Sprint 5
 - **Issue**: #10
 
 ### HU-11: Selección de origen y destino
@@ -113,10 +113,10 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: seleccionar una posición de origen y otra de destino
 - **Para**: calcular la ruta entre ambos
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: El usuario puede indicar los puntos A (origen) y B (destino) tocando directamente el mapa o pulsando el botón "Usar mi ubicación actual". Aparecen marcadores gráficos bien diferenciados para origen y destino. Y se incluye un botón para limpiar o intercambiar la selección de puntos.
+- **Prioridad**: ***Alta***; puesto que es la base imprescindible para cualquier sistema de cálculo de rutas.
+- **Tamaño**: ***M***; puesto que es una tarea enfocada en la interacción de la interfaz y la gestión de marcadores visuales sobre el mapa.
+- **Sprint**: Sprint 4
 - **Issue**: #11
 
 ### HU-12: Búsqueda de lugares
@@ -124,10 +124,10 @@
 - **Rol**: `peatón` / `ciclista` / `conductor` 
 - **Quiero**: buscar lugares por nombre
 - **Para**: seleccionar destino, origen o zona de aparcamiento más fácilmente
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: Barra de búsqueda con autocompletado en tiempo real al escribir el nombre de un edificio o lugar del campus. Al seleccionar un resultado, el mapa hace zoom y centra la cámara sobre la ubicación seleccionada. Y permite asignar directamente ese punto como Origen o Destino.
+- **Prioridad**: ***Alta***; dado que es muy útil en entornos universitarios o de campus donde la gente no conoce las coordenadas exactas y busca por nombre del pabellón, facultad o aparcamiento.
+- **Tamaño**: ***M***; dado que requiere tener una base de datos con los nombres y coordenadas de cada punto del campus y conectarlo con un componente de búsqueda.
+- **Sprint**: Sprint 4
 - **Issue**: #12
 
 ### HU-13: Ruta más rápida
@@ -157,7 +157,7 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ver la ruta que equilibre sombra y tiempo
 - **Para**: reducir el calor y la exposición solar sin dar rodeos excesivos
-- **Criterios de aceptación**: (?)
+- **Criterios de aceptación**: 
 - **Prioridad**: 
 - **Tamaño**: 
 - **Sprint**: 
