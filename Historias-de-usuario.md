@@ -135,10 +135,10 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ver la ruta más rapida entre dos puntos
 - **Para**: llegar cuanto antes
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: El sistema calcula y dibuja en el mapa el camino con la menor distancia/tiempo de caminata o pedaleo. Y muestra un panel con el tiempo estimado de llegada y la distancia total en kilómetros.
+- **Prioridad**: ***Alta***; ya que Es el comportamiento estándar que todo usuario espera de una app de mapas al pedir una ruta.
+- **Tamaño**: ***L***; ya que requiere crear o integrar la red de caminos del campus (grafo de navegación) y aplicar un algoritmo estándar de cálculo de ruta corta.
+- **Sprint**: Sprint 5
 - **Issue**: #13
 
 ### HU-14: Ruta más sombreada
@@ -146,10 +146,10 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ver la ruta más sombreada entre dos puntos
 - **Para**: reducir el calor y la exposición solar recibidos
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
+- **Criterios de aceptación**: El sistema analiza la posición actual del sol y las sombras proyectadas en la red de caminos. Y dibuja el trayecto que maximiza la exposición a la sombra.
+- **Prioridad**: ***Media***; puesto que es la propuesta de valor diferenciadora del proyecto, pero requiere que el motor de rutas tradicional (HU-13) y el motor de sombras (HU-07) ya funcionen previamente.
+- **Tamaño**: ***XL***; puesto que es la tarea de mayor complejidad técnica: no se trata solo de encontrar la ruta más corta, sino de cruzar cada tramo de camino con la posición de las sombras en ese instante, penalizando en el código los caminos expuestos al sol para recalcular el trayecto óptimo.
+- **Sprint**: Sprint 6
 - **Issue**: #14
 
 ### HU-15: Ruta equilibrada
