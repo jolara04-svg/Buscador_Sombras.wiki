@@ -5,7 +5,7 @@
 - **Para**: ...
 - **Criterios de aceptación**:
 - **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Tamaño**: S / M / L / XL
 - **Sprint**: 
 - **Issue**: 
 
