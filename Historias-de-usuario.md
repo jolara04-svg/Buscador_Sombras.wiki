@@ -12,7 +12,7 @@
 ### HU-02: Visualización del campus
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: visualizar el campus con edificios y arboles
+- **Quiero**: visualizar el campus con edificios y árboles
 - **Para**: orientarme
 - **Criterios de aceptación**: Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en la pantalla. Y al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
 - **Prioridad**: ***Media***; puesto que aporta gran valor visual para la orientación, pero depende de que la geolocalización y el visor base (HU-01) estén operativos primero. 
@@ -49,7 +49,7 @@
 - **Para**: ver la iluminación del campus
 - **Criterios de aceptación**: El usuario puede seleccionar una fecha y hora mediante un selector. El sistema calcula las coordenadas solares en la ubicación del campus. Y la luz direccional del escenario 3D cambia de ángulo e intensidad para simular el momento del día.
 - **Prioridad**: ***Alta***; puesto que es el motor astronómico base, sin el cálculo matemático de la posición solar no es posible proyectar sombras dinámicas ni simular el paso del tiempo.
-- **Tamaño**: ***M***; puesto que Existen librerías estándar (como SunCalc) que calculan el azimut y elevación del sol según coordenadas GPS y hora, entonces el esfuerzo está en vincular esa matemática con la fuente de luz del motor 3D.
+- **Tamaño**: ***M***; puesto que existen librerías estándar (como SunCalc) que calculan el azimut y elevación del sol según coordenadas GPS y hora, entonces el esfuerzo está en vincular esa matemática con la fuente de luz del motor 3D.
 - **Sprint**: Sprint 3
 - **Issue**: #5
 
@@ -133,12 +133,12 @@
 ### HU-13: Ruta más rápida
 
 - **Rol**: `peatón` / `ciclista`
-- **Quiero**: ver la ruta más rapida entre dos puntos
+- **Quiero**: ver la ruta más rápida entre dos puntos
 - **Para**: llegar cuanto antes
 - **Criterios de aceptación**: El sistema calcula y dibuja en el mapa el camino con la menor distancia/tiempo de caminata o pedaleo. Y muestra un panel con el tiempo estimado de llegada y la distancia total en kilómetros.
-- **Prioridad**: ***Alta***; ya que Es el comportamiento estándar que todo usuario espera de una app de mapas al pedir una ruta.
+- **Prioridad**: ***Alta***; ya que es el comportamiento estándar que todo usuario espera de una app de mapas al pedir una ruta.
 - **Tamaño**: ***L***; ya que requiere crear o integrar la red de caminos del campus (grafo de navegación) y aplicar un algoritmo estándar de cálculo de ruta corta.
-- **Sprint**: Sprint 5
+- **Sprint**: Sprint 4
 - **Issue**: #13
 
 ### HU-14: Ruta más sombreada
@@ -146,7 +146,7 @@
 - **Rol**: `peatón` / `ciclista`
 - **Quiero**: ver la ruta más sombreada entre dos puntos
 - **Para**: reducir el calor y la exposición solar recibidos
-- **Criterios de aceptación**: El sistema analiza la posición actual del sol y las sombras proyectadas en la red de caminos. Y dibuja el trayecto que maximiza la exposición a la sombra.
+- **Criterios de aceptación**: El sistema debe calcular y dibujar el trayecto que maximice la distancia bajo sombra según la posición solar actual, diferenciando visualmente los tramos de sol y sombra y mostrando un panel con el porcentaje de cobertura, distancia y tiempo estimado; en caso de no existir sombra (como en horario nocturno), debe trazar la ruta más corta mostrando un aviso informativo, y todo el proceso de cálculo y renderizado debe completarse en menos de 3 segundos.
 - **Prioridad**: ***Media***; puesto que es la propuesta de valor diferenciadora del proyecto, pero requiere que el motor de rutas tradicional (HU-13) y el motor de sombras (HU-07) ya funcionen previamente.
 - **Tamaño**: ***XL***; puesto que es la tarea de mayor complejidad técnica: no se trata solo de encontrar la ruta más corta, sino de cruzar cada tramo de camino con la posición de las sombras en ese instante, penalizando en el código los caminos expuestos al sol para recalcular el trayecto óptimo.
 - **Sprint**: Sprint 6
@@ -198,7 +198,7 @@
 
 ### HU-19: Reportar cambios en el mapa
 
-- **Rol**: `peatón` / `ciclista`/ `conductor`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento)
 - **Para**: que las recomendaciones de sombra sigan siendo precisas
 - **Criterios de aceptación**: Formulario desplegable al pulsar sobre un punto del mapa que permite seleccionar el tipo de elemento a reportar (por ejemplos: "árbol podado", "obras", "edificio nuevo") y adjuntar un comentario. Y el reporte queda guardado en la base de datos para su posterior moderación o actualización por parte de los administradores.
