@@ -22,10 +22,12 @@
 
 ## Sprint Retrospective 
 
-**Qué fue bien**: Crear nuestro repositorio de proyecto en GitHub y hacer las historias de usuario.
+**Qué fue bien**: Crear nuestro repositorio de proyecto en GitHub y hacer las historias de usuario correctamente.
 
-**Qué mejorar**: Coordinación y centralización del proyecto,
+**Qué mejorar**: Coordinación y centralización del proyecto.
 
-**Acciones**: ...  
+**Acciones**: 
+- ***Centralizar el tablero de trabajo:*** Utilizar GitHub de forma exclusiva para el seguimiento de tareas, vinculando las Historias de Usuario e Issues directamente al repositorio.
+- ***Implementar sincronizaciones breves (Dailies):*** Realizar reuniones periódicas de 10-15 minutos para revisar el estado del tablero, identificar bloqueos y coordinar dependencias entre tareas.
 
-**Reflexión**: ...  
+**Reflexión**: >Estructurar el repositorio y definir las Historias de Usuario correctamente nos dio un excelente punto de partida técnico y funcional. Sin embargo, para sostener este ritmo necesitamos que el trabajo en equipo sea más fluido. Centralizar la comunicación y las herramientas nos permitirá alinearnos mejor, reaccionar rápido ante imprevistos y aprovechar al máximo la base que ya construimos. 
