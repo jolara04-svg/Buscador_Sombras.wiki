@@ -47,10 +47,10 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
 - **Para**: ver la iluminación del campus
-- **Criterios de aceptación**: (?)
-- **Prioridad**: ***Alta***; puesto que
-- **Tamaño**: ******
-- **Sprint**: Sprint 
+- **Criterios de aceptación**: El usuario puede seleccionar una fecha y hora mediante un selector. El sistema calcula las coordenadas solares en la ubicación del campus. Y la luz direccional del escenario 3D cambia de ángulo e intensidad para simular el momento del día.
+- **Prioridad**: ***Alta***; puesto que es el motor astronómico base, sin el cálculo matemático de la posición solar no es posible proyectar sombras dinámicas ni simular el paso del tiempo.
+- **Tamaño**: ***M***; puesto que Existen librerías estándar (como SunCalc) que calculan el azimut y elevación del sol según coordenadas GPS y hora, entonces el esfuerzo está en vincular esa matemática con la fuente de luz del motor 3D.
+- **Sprint**: Sprint 3
 - **Issue**: #5
 
 ### HU-06: Simulación horaria del sol
@@ -58,11 +58,11 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: simular el paso del tiempo
 - **Para**: ver cómo cambia la posición del sol
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: La interfaz incluye un control con botón de reproducción (play/pause) y una barra deslizante (slider). Y al reproducir la animación, la iluminación del campus se cambia de forma continua y fluida.
+- **Prioridad**: ***Media***; dado que esto mejora la experiencia de usuario de la HU-05, permitiendo ver la evolución temporal de la luz de forma animada en lugar de estática.
+- **Tamaño**: ***M***; dado que se apoya en la HU-05, consiste en crear un bucle de tiempo que incremente la hora progresivamente y actualice la luz en pantalla.
+- **Sprint**: Sprint 3
+- **Issue**: #6
 
 ### HU-07: Proyección de sombras
 
