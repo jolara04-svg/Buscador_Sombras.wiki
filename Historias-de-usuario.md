@@ -25,22 +25,22 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: poder rotar y hacer zoom en el mapa 3D
 - **Para**: explorar el campus desde distintos ángulos
-- **Criterios de aceptación**: controles de rotación y zoom, la vista cambia sin recargar
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: Controles de rotación y zoom. Y la vista cambia fluidamente en tiempo real sin recargar la página o pantalla.
+- **Prioridad**: ***Alta***; dado que el mapa incluye representación 3D (HU-02), la rotación y el control de cámara son imprescindibles para evitar que los edificios tapen la visibilidad de ciertos caminos o puntos de interés.
+- **Tamaño**: ***M***; dado que la mayoría de motores y librerías de mapas 3D incluyen gestos y controles de cámara nativos, entonces el esfuerzo principal está en configurar límites de cámara para que el usuario no "se pierda" fuera del campus y suavizar las animaciones.
+- **Sprint**: Sprint 2
+- **Issue**: #3
 
 ### HU-04: Navegación en el mapa 2
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: alternar entre 2D y 3D
 - **Para**: elegir la perspectiva más cómoda
-- **Criterios de aceptación**: botón para alternar, la vista cambia sin recargar la pantalla de nuevo
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: Botón para alternar, y la vista cambia sin recargar la pantalla de nuevo.
+- **Prioridad**: ***Media***; ya que esto mejora la usabilidad y la accesibilidad, pero no impide el funcionamiento básico del mapa si se retrasa.
+- **Tamaño**: ***S***; ya que es una tarea pequeña de interfaz y lógica de cámara.
+- **Sprint**: Sprint 3
+- **Issue**: #4
 
 ### HU-05: Posición solar por fecha y hora
 
@@ -48,10 +48,10 @@
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
 - **Para**: ver la iluminación del campus
 - **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Prioridad**: ***Alta***; puesto que
+- **Tamaño**: ******
+- **Sprint**: Sprint 
+- **Issue**: #5
 
 ### HU-06: Simulación horaria del sol
 
