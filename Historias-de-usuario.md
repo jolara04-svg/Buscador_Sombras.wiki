@@ -3,7 +3,7 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver mi ubicación en un mapa
 - **Para**: orientarme
-- **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
+- **Criterios de aceptación**: El mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento.
 - **Prioridad**: ***Alta***; ya que es una funcionalidad núcleo. Sin el visor de mapa interactivo y la geolocalización del usuario, las demás funcionalidades no pueden funcionar.
 - **Tamaño**: ***M***; ya que cargar un mapa base e integrar la API de geolocalización es una tarea de complejidad media, no requiere un backend complejo para empezar, pero implica gestionar permisos de ubicación y posibles fallos de conexión.
 - **Sprint**: Sprint 1
@@ -14,11 +14,11 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: visualizar el campus con edificios y arboles
 - **Para**: orientarme
-- **Criterios de aceptación**: se cargan los modelos representativos de edificios y árboles en la pantalla (?)
-- **Prioridad**: 
-- **Tamaño**: 
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en la pantalla. Y al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
+- **Prioridad**: ***Media***; puesto que aporta gran valor visual para la orientación, pero depende de que la geolocalización y el visor base (HU-01) estén operativos primero. 
+- **Tamaño**: ***L***; puesto que cargar y gestionar capas personalizadas, activos visuales o modelos 3D en un mapa consume más recursos de cómputo y requiere optimizaciones.
+- **Sprint**: Sprint 2
+- **Issue**: #2
 
 ### HU-03: Navegación en el mapa 1
 
