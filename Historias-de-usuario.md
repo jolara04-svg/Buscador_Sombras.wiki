@@ -34,7 +34,7 @@
 ### HU-04: Navegación en el mapa 2
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: alternar entre 2D y 3D
+- **Quiero**: alternar el mapa entre 2D y 3D
 - **Para**: elegir la perspectiva más cómoda
 - **Criterios de aceptación**: Botón para alternar, y la vista cambia sin recargar la pantalla de nuevo.
 - **Prioridad**: ***Media***; ya que esto mejora la usabilidad y la accesibilidad, pero no impide el funcionamiento básico del mapa si se retrasa.
