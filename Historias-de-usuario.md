@@ -81,8 +81,8 @@
 - **Quiero**: seleccionar una hora determinada
 - **Para**: ver dónde habrá sombra en ese momento
 - **Criterios de aceptación**: El usuario puede elegir o ingresar una hora exacta, y el mapa congela la iluminación y muestra las sombras exactas correspondientes a esa hora específica.
-- **Prioridad**: ***Media***; puesto que 
-- **Tamaño**: ***S***; puesto que
+- **Prioridad**: ***Media***; puesto que solo permite planificar con precisión una visita o trayecto puntual a una hora específica.
+- **Tamaño**: ***S***; puesto que es una tarea pequeña de interfaz que conecta la selección puntual del usuario con las funciones creadas en la HU-05 y HU-07.
 - **Sprint**: Sprint 4
 - **Issue**: #8
 
@@ -91,9 +91,9 @@
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: seleccionar un punto del mapa
 - **Para**: ver a qué horas estará a la sombra
-- **Criterios de aceptación**: (?)
-- **Prioridad**: 
-- **Tamaño**: 
+- **Criterios de aceptación**: El usuario puede hacer clic sobre cualquier lugar del mapa, y aparece un listado de franjas horarias indicando las horas del día en que ese punto estará expuesto al sol o a la sombra.
+- **Prioridad**: ***Baja***; dado que 
+- **Tamaño**: ******
 - **Sprint**: 
 - **Issue**: #9
 
