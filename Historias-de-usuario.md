@@ -92,9 +92,9 @@
 - **Quiero**: seleccionar un punto del mapa
 - **Para**: ver a qué horas estará a la sombra
 - **Criterios de aceptación**: El usuario puede hacer clic sobre cualquier lugar del mapa, y aparece un listado de franjas horarias indicando las horas del día en que ese punto estará expuesto al sol o a la sombra.
-- **Prioridad**: ***Baja***; dado que 
-- **Tamaño**: ******
-- **Sprint**: 
+- **Prioridad**: ***Baja***; dado que es una funcionalidad avanzada.
+- **Tamaño**: ***XL***; dado que a diferencia de solo "dibujar sombras", requiere realizar un análisis geométrico o trazado de rayos en tiempo real hacia la fuente de luz solar a través de las 24 horas del día para determinar intersecciones con edificios o vegetación.
+- **Sprint**: Sprint 5
 - **Issue**: #9
 
 ### HU-10: Evolución estacional de la sombra
