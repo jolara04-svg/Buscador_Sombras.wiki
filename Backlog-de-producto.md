@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme | Alta | M | 1 | 1 | En progreso| Visualización |
 | HU-02 | Visualización del campus | Peatón / Ciclista / Conductor | visualizar el campus con edificios y árboles | orientarme | Media | L | 2 | En progreso | Pendiente | Visualización |
-| HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos | 2 |  | S | 2 | En progreso| Visualización |
+| HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos | Alta | M | 2 | 2 | En progreso| Visualización |
 | HU-04 | Navegación en el mapa 2 | Peatón / Ciclista / Conductor | alternar entre 2D y 3D | elegir la perspectiva más cómoda |  | | | | Pendiente | Visualización |
 | HU-05 | Posición solar por fecha y hora | Peatón / Ciclista / Conductor | ver la posición del sol para una fecha y hora determinada | ver la iluminación del campus | | | | | Pendiente | Simulación solar |
 | HU-06 | Simulación horaria del sol | Peatón / Ciclista / Conductor | simular el paso del tiempo | ver cómo cambia la posición del sol | | | | | Pendiente | Simulación solar |
