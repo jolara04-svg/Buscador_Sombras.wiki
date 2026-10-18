@@ -63,8 +63,8 @@ Este proyecto desarrolla una aplicación que:
 
 ## Estado del proyecto
 
-- **Fase actual:** Sprint 1 — Definición de HUs, organización del equipo y roles, elección de tecnologías, configuración de repositorio, wiki y projects.
-- **Última actualización:** 02/10/2026
+- **Fase actual:** Sprint 2 — Elección de tecnologías, visualización geográfica.
+- **Última actualización:** 18/10/2026
 
 ---
 
