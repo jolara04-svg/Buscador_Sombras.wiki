@@ -8,7 +8,7 @@
 
 | ID | Título | Rol | Quiero | Para | Prioridad | Tamaño | Sprint | Issue | Estado | Épica |
 |---|---|---|---|---|---|---|---|---|---|---|
-| HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme | 1 | M | 2 | 1 | En progreso| Visualización |
+| HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme | Alta | M | 1 | 1 | En progreso| Visualización |
 | HU-02 | Visualización del campus | Peatón / Ciclista / Conductor | visualizar el campus con edificios y árboles | orientarme | 1 | M | 2 | En progreso | Pendiente | Visualización |
 | HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos | 2 |  | S | 2 | En progreso| Visualización |
 | HU-04 | Navegación en el mapa 2 | Peatón / Ciclista / Conductor | alternar entre 2D y 3D | elegir la perspectiva más cómoda |  | | | | Pendiente | Visualización |
