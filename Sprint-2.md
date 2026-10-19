@@ -40,9 +40,11 @@
 - El backend contiene la información de los mapas dividido en chuncks y permite que a la hora de que el usuario solicie unas coordenadas pueda devolver el acorde lugar sin cargar el mapa entero.
 - Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D 
 
-**Demo**: (?)  
-**Feedback recibido**: (?)  
-**Backlog actualizado**: (?)  
+**Demo**:   
+**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+**Backlog actualizado**: 
+
+- Algunas historias de usuario eran demasiado grandes y fueron desmenuzadas en otras más accesibles para este segundo sprint.
 
 ## Sprint 2 - Retrospective  
 
