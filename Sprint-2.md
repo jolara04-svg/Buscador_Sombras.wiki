@@ -2,7 +2,7 @@
 
 **Fechas**: 5/10/2026 - 18/10/2026 
 
-**Objetivo**: Tener una primera versión funcional de nuestro proyecto
+**Objetivo**: Tener una primera versión funcional de nuestro proyecto (que el usuario pueda ver el mapa)
 
 
 **HU abordadas**:
