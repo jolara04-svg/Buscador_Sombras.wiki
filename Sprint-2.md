@@ -20,6 +20,13 @@
 
 **Riesgos**: ...  
 
+| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación | Responsable | Estado |
+|---|---|---|---|---|---|---|
+| R01 | Incompatibilidad de WebGL en Android | Alta | Alto | Realizar pruebas en distintos dispositivos | Por asignar | En evaluación |
+| R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración | Por asignar | En evaluación |
+| R03 | Problemas con los datos 3D del campus | Media | Medio | Validar los datos y trabajar primero con una zona pequeña | Por asignar | En evaluación |
+| R04 | Retraso en las entregas del equipo | Media | Alto | Seguimiento de tareas y detección temprana de bloqueos | Scrum Master | En evaluación |
+
 ## Sprint 2 - Review  
 
 **Completado**: ...  
