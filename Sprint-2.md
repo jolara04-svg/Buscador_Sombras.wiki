@@ -28,7 +28,8 @@
 | R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración |
 | R03 | Datos 3D del campus incompletos | Media | Medio | Validar datos y trabajar inicialmente con una zona pequeña |
 | R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechas por el ayuntamiento |
-| R05 | Retrasos en las entregas | Media | Alto | Revisar el progreso periódicamente y detectar bloqueos |
+| R05 | Vulnerabilidad de seguridad o librerías maliciosas incluídas | Bajo| Alto | Revisar las librerías que utilizamos sean las autenticadas y actualizadas, tener copia de seguridad de datos para que no se corrompan |
+| R06 | Retrasos en las entregas | Media | Alto | Revisar el progreso periódicamente y detectar bloqueos |
 
 ## Sprint 2 - Review  
 
