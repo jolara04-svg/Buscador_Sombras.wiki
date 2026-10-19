@@ -49,7 +49,15 @@
 
 ## Sprint 2 - Retrospective  
 
-**Qué fue bien**: ...  
-**Qué mejorar**: ...  
-**Acciones**: ...  
-**Reflexión**: ...  
+**Qué fue bien**: 
+
+La eficiencia de este sprint fue bastante buena, hemos podido hacer muchas más cosas de las que inicialmente teniamos planteadas; solo queríamos encontrar las herramientas adecuadas para el proyecto y que tecnologías usar en el frontend y backend alfinal no solo acabamos con unbackkend funcional sino que también tenemos una versión demo de nuestro proyecto que nos permite visualizar el mapa dividido en chuncks de Madrid a parte de tener integrado el mapa de OpenStreetView en 2D poder modificar la posición del sol dependiendo del día y la hora que escojas aunque la parte de la sombra proyectada. todavía esté en proceso. Nos mantemos firme con el método Scrum, cada vez presentando un producto funcional con ligeras modificaciones que lo van mejorando.
+
+**Qué mejorar**:
+
+La cohesión del grupo es decente pero todavía queda un montón por mejorar respecto a la organización de los contenidos, de la asignación de tareas y la comunicación entre integrantes del equipo. Cada uno debe tener claro la laboral que tiene durante el sprint y que problemas tiene que abordar. Los commits tienen que ir de manera ordenada en sus respectivas ramas y no todo los pull requests deben de estar en el main para que se pueda ver de manera lineal la progresión de nuestro proyecto. 
+ 
+**Acciones**: ... 
+**Reflexión**: 
+
+Para el próximo Sprint y durante las clases de ingeniería de Software deberíamos traernos todos el ordenador y así poder trabajar con la máxima eficiencia, denotando los problemas que nos han surgido y mandar a un desarrollador a que resuelva ese problema cuando los otros trabajen en funcionalidades nuevas. Como hemos visto que tenemos tiempo de sobra para acabar con los objetivos que nos hemos propuesto , podríamos proponer un Sprint Goal más ambicioso o aumentar la calidad de nuestro producto con más funcionalidades.
