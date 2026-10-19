@@ -20,12 +20,15 @@
 
 **Posibles Riesgos**:  
 
-| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación | Estado |
-|---|---|---|---|---|---|---|
-| R01 | Incompatibilidad de WebGL en Android | Alta | Alto | Realizar pruebas en distintos dispositivos | En evaluación |
-| R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración | En evaluación |
-| R03 | Problemas con los datos 3D del campus | Media | Medio | Validar los datos y trabajar primero con una zona pequeña | En evaluación |
-| R04 | Retraso en las entregas del equipo | Media | Alto | Seguimiento de tareas y detección temprana de bloqueos | Scrum Master | En evaluación |
+### Riesgos del Sprint 2
+
+| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación |
+|---|---|---|---|---|
+| R01 | Incompatibilidad de WebGL en Android o ciertos modelos de móvil | Alta | Alto | Probar en diferentes dispositivos y navegadores |
+| R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración |
+| R03 | Datos 3D del campus incompletos | Media | Medio | Validar datos y trabajar inicialmente con una zona pequeña |
+| R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechas por el ayuntamiento |
+| R05 | Retrasos en las entregas | Media | Alto | Revisar el progreso periódicamente y detectar bloqueos |
 
 ## Sprint 2 - Review  
 
