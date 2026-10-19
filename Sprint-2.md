@@ -34,7 +34,12 @@
 
 ## Sprint 2 - Review  
 
-**Completado**: ...  
+**Completado**: 
+
+- Tenemos disponible un escaneo del municipio de Madrid con los edificios en 3D
+- El backend contiene la información de los mapas dividido en chuncks y permite que a la hora de que el usuario solicie unas coordenadas pueda devolver el acorde lugar sin cargar el mapa entero.
+- Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D 
+
 **Demo**: (?)  
 **Feedback recibido**: (?)  
 **Backlog actualizado**: (?)  
