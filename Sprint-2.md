@@ -18,13 +18,13 @@
 - [ ] Crear un visualizador con un código limpio, a ser posible a mano, o supervisando a la IA `@VictorSánchez`
 - [ ] Organización del proyecto de github, manejar las historias de usuario ya cumplidas por los criterios de aceptación. `@Ouyang`
 
-**Riesgos**: ...  
+**Posibles Riesgos**:  
 
-| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación | Responsable | Estado |
+| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación | Estado |
 |---|---|---|---|---|---|---|
-| R01 | Incompatibilidad de WebGL en Android | Alta | Alto | Realizar pruebas en distintos dispositivos | Por asignar | En evaluación |
-| R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración | Por asignar | En evaluación |
-| R03 | Problemas con los datos 3D del campus | Media | Medio | Validar los datos y trabajar primero con una zona pequeña | Por asignar | En evaluación |
+| R01 | Incompatibilidad de WebGL en Android | Alta | Alto | Realizar pruebas en distintos dispositivos | En evaluación |
+| R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración | En evaluación |
+| R03 | Problemas con los datos 3D del campus | Media | Medio | Validar los datos y trabajar primero con una zona pequeña | En evaluación |
 | R04 | Retraso en las entregas del equipo | Media | Alto | Seguimiento de tareas y detección temprana de bloqueos | Scrum Master | En evaluación |
 
 ## Sprint 2 - Review  
