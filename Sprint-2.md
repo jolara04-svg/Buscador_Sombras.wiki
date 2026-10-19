@@ -42,6 +42,7 @@
 
 **Demo**:   
 **Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+
 **Backlog actualizado**: 
 
 - Algunas historias de usuario eran demasiado grandes y fueron desmenuzadas en otras más accesibles para este segundo sprint.
