@@ -1,6 +1,7 @@
 ## Sprint 2 - Planning  
 
 **Fechas**: 5/10/2026 - 18/10/2026 
+
 **Objetivo**: Tener una primera versión funcional de nuestro proyecto
 
 
