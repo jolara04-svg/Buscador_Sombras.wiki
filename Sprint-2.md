@@ -51,7 +51,7 @@
 
 **Qué fue bien**: 
 
-La eficiencia de este sprint fue bastante buena, hemos podido hacer muchas más cosas de las que inicialmente teniamos planteadas; solo queríamos encontrar las herramientas adecuadas para el proyecto y que tecnologías usar en el frontend y backend alfinal no solo acabamos con unbackkend funcional sino que también tenemos una versión demo de nuestro proyecto que nos permite visualizar el mapa dividido en chuncks de Madrid a parte de tener integrado el mapa de OpenStreetView en 2D poder modificar la posición del sol dependiendo del día y la hora que escojas aunque la parte de la sombra proyectada. todavía esté en proceso. Nos mantemos firme con el método Scrum, cada vez presentando un producto funcional con ligeras modificaciones que lo van mejorando.
+La eficiencia de este sprint fue bastante buena, hemos podido hacer muchas más cosas de las que inicialmente teníamos planteadas; solo queríamos encontrar las herramientas adecuadas para el proyecto y que tecnologías usar en el frontend y backend al final no solo acabamos con unbackkend funcional sino que también tenemos una versión demo de nuestro proyecto que nos permite visualizar el mapa dividido en chuncks de Madrid aparte de tener integrado el mapa de OpenStreetView en 2D poder modificar la posición del sol dependiendo del día y la hora que escojas aunque la parte de la sombra proyectada. todavía esté en proceso. Nos mantemos firme con el método Scrum, cada vez presentando un producto funcional con ligeras modificaciones que lo van mejorando.
 
 **Qué mejorar**:
 
