@@ -30,6 +30,7 @@
 | R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechas por el ayuntamiento |
 | R05 | Vulnerabilidad de seguridad o librerías maliciosas incluídas | Bajo| Alto | Revisar las librerías que utilizamos sean las autenticadas y actualizadas, tener copia de seguridad de datos para que no se corrompan |
 | R06 | Retrasos en las entregas | Media | Alto | Revisar el progreso periódicamente y detectar bloqueos |
+| R07 | Ignorancia por el sobreuso de la IA | Alta | Bajo | Realizar cambios pequeños y progresivos para poder realizar un seguimiento constante de lo que realiza |
 
 ## Sprint 2 - Review  
 
