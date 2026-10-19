@@ -12,7 +12,7 @@
 - [ ] [Hª 5 Observar Iluminación del campus](https://github.com/jolara04-svg/Buscador_Sombras/issues/5)
 
 **Tareas**:  
-- [ ] Revisión de las H.U. y requisitos de aceptación + prioridad de las tareas
+- [ ] Revisión de las H.U. y requisitos de aceptación + prioridad de las tareas @min
 - [x] Investigar sobre tecnologías del backend
 - [x] Encontrar una versión actualizada del mapa y dividirla en chunks para guardarla en la base de datos y cargarlas poco a poco
 - [ ] Crear un visualizador con un código limpio, a ser posible a mano, o supervisando a la IA
