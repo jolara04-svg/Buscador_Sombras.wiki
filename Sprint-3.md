@@ -1,6 +1,6 @@
 ## Sprint 3 - Planning  
 
-**Fechas**: 20/10/26 - 03/10/26  
+**Fechas**: 20/10/26 - 03/11/26  
 **Objetivo**: ...  
 
 **HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-20  
