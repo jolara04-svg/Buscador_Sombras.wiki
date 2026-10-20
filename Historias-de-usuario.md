@@ -207,3 +207,14 @@
 - **Sprint**: Sprint 7 ?
 - **Issue**: #19
 
+### HU-20: Navegación en el mapa 3
+
+- **Rol**: `peatón` / `ciclista` / `conductor`
+- **Quiero**: 
+- **Para**: 
+- **Criterios de aceptación**: 
+- **Prioridad**: 
+- **Tamaño**: 
+- **Sprint**: 
+- **Issue**:
+
