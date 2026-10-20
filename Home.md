@@ -65,7 +65,7 @@ Este proyecto desarrolla una aplicación que:
 
 ## Estado del proyecto
 
-- **Fase actual:** Sprint 2 — Elección de tecnologías, visualización geográfica.
+- **Fase actual:** Sprint 3 — Proyección de sombras, visualización geográfica y experiencia de usuario.
 - **Última actualización:** 18/10/2026
 
 ---
