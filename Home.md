@@ -28,6 +28,7 @@ Este proyecto desarrolla una aplicación que:
 - [Plantilla de Sprint](Plantilla-Sprint): formato común para anotar sprints.
 - [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
 - [Sprint 2](Sprint-2): planning, review, retrospectiva y reflexión.
+- [Sprint 3](Sprint-3): planning, review, retrospectiva y reflexión.
 - [Reflexión final](Reflexión-final):  ...
 
 ---
@@ -39,6 +40,7 @@ Este proyecto desarrolla una aplicación que:
 - Sprints
   - [Sprint 1](Sprint-1)
   - [Sprint 2](Sprint-2)
+  - [Sprint 3](Sprint-3)
 - [Actas de reunión](Actas)
 - [Gestión de riesgos](Riesgos)
 - [Guía de contribución](Contribucion)
