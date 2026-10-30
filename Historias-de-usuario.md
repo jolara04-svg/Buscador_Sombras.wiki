@@ -12,9 +12,9 @@
 ### HU-02: Visualización del campus
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: visualizar el campus con edificios y árboles
+- **Quiero**: visualizar el campus con edificios (y árboles)
 - **Para**: orientarme
-- **Criterios de aceptación**: Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en la pantalla. Y al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
+- **Criterios de aceptación**: Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en la pantalla. Y en el mapa 2D, al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
 - **Prioridad**: ***Media***; puesto que aporta gran valor visual para la orientación, pero depende de que la geolocalización y el visor base (HU-01) estén operativos primero. 
 - **Tamaño**: ***L***; puesto que cargar y gestionar capas personalizadas, activos visuales o modelos 3D en un mapa consume más recursos de cómputo y requiere optimizaciones.
 - **Sprint**: Sprint 2
@@ -50,7 +50,7 @@
 - **Criterios de aceptación**: El usuario puede seleccionar una fecha y hora mediante un selector. El sistema calcula las coordenadas solares en la ubicación del campus. Y la luz direccional del escenario 3D cambia de ángulo e intensidad para simular el momento del día.
 - **Prioridad**: ***Alta***; puesto que es el motor astronómico base, sin el cálculo matemático de la posición solar no es posible proyectar sombras dinámicas ni simular el paso del tiempo.
 - **Tamaño**: ***M***; puesto que existen librerías estándar (como SunCalc) que calculan el azimut y elevación del sol según coordenadas GPS y hora, entonces el esfuerzo está en vincular esa matemática con la fuente de luz del motor 3D.
-- **Sprint**: Sprint 2
+- **Sprint**: Sprint 3
 - **Issue**: #5
 
 ### HU-06: Simulación horaria del sol
@@ -61,18 +61,18 @@
 - **Criterios de aceptación**: La interfaz incluye un control con botón de reproducción (play/pause) y una barra deslizante (slider). Y al reproducir la animación, la iluminación del campus se cambia de forma continua y fluida.
 - **Prioridad**: ***Media***; dado que esto mejora la experiencia de usuario de la HU-05, permitiendo ver la evolución temporal de la luz de forma animada en lugar de estática.
 - **Tamaño**: ***M***; dado que se apoya en la HU-05, consiste en crear un bucle de tiempo que incremente la hora progresivamente y actualice la luz en pantalla.
-- **Sprint**: Sprint 3 ?
+- **Sprint**: Sprint 4 ?
 - **Issue**: #6
 
 ### HU-07: Proyección de sombras
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: ver las proyecciones del sol por los árboles y edificios 
+- **Quiero**: ver las proyecciones del sol por los (árboles) y edificios 
 - **Para**: ver zonas de sombra
 - **Criterios de aceptación**: Los edificios y árboles 3D proyectan sombras dinámicas sobre el terreno y otras estructuras según la posición del sol. Y la longitud y dirección de las sombras se ajustan automáticamente al cambiar de hora o fecha.
 - **Prioridad**: ***Alta***; ya que es la funcionalidad visual clave para peatones y ciclistas que buscan rutas o descansos protegidos del sol.
 - **Tamaño**: ***L***; ya que calcular las sombras de tantos edificios y árboles en tiempo real consume bastantes recursos, por tanto, hay que optimizarlo bien para que la app no vaya lenta ni se trabe.
-- **Sprint**: Sprint 4 ?
+- **Sprint**: Sprint 3
 - **Issue**: #7
 
 ### HU-08: Consulta de sombra por hora
@@ -83,7 +83,7 @@
 - **Criterios de aceptación**: El usuario puede elegir o ingresar una hora exacta, y el mapa congela la iluminación y muestra las sombras exactas correspondientes a esa hora específica.
 - **Prioridad**: ***Media***; puesto que solo permite planificar con precisión una visita o trayecto puntual a una hora específica.
 - **Tamaño**: ***S***; puesto que es una tarea pequeña de interfaz que conecta la selección puntual del usuario con las funciones creadas en la HU-05 y HU-07.
-- **Sprint**: Sprint 4 ?
+- **Sprint**: Sprint 2
 - **Issue**: #8
 
 ### HU-09: Consulta de sombra por punto
