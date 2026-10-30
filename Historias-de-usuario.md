@@ -128,7 +128,7 @@
 - **Criterios de aceptación**: El usuario puede indicar los puntos A (origen) y B (destino) tocando directamente el mapa o pulsando el botón "Usar mi ubicación actual". Aparecen marcadores gráficos bien diferenciados para origen y destino. Y se incluye un botón para limpiar o intercambiar la selección de puntos.
 - **Prioridad**: ***Alta***; puesto que es la base imprescindible para cualquier sistema de cálculo de rutas.
 - **Tamaño**: ***M***; puesto que es una tarea enfocada en la interacción de la interfaz y la gestión de marcadores visuales sobre el mapa.
-- **Sprint**: Sprint 4 ?
+- **Sprint**: Sprint 3
 - **Issue**: #11
 
 ### HU-12: Búsqueda de lugares
