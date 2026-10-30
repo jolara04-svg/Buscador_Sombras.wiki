@@ -16,6 +16,11 @@
 **Riesgos**: ...  
 
 ## Sprint N - Review  
+**Problemas encontrados**:
+- Edificios no alineados al plano, por la inclinación natural del escaneo de Madrid.
+- No se muestra la facultad de informática en un chunk
+- Errores de la alineación de las sombras SOLUCIONADO
+- Zoom descontrolado y errores al inclinar la cámara SOLUCIONADO
 
 **Completado**: ...  
 **Demo**: (?)  
