@@ -6,7 +6,7 @@
 - **Criterios de aceptación**: El mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento.
 - **Prioridad**: ***Alta***; ya que es una funcionalidad núcleo. Sin el visor de mapa interactivo y la geolocalización del usuario, las demás funcionalidades no pueden funcionar.
 - **Tamaño**: ***M***; ya que cargar un mapa base e integrar la API de geolocalización es una tarea de complejidad media, no requiere un backend complejo para empezar, pero implica gestionar permisos de ubicación y posibles fallos de conexión.
-- **Sprint**: Sprint 1 ?
+- **Sprint**: Sprint 1, 2 y 3
 - **Issue**: #1
 
 ### HU-02: Visualización del campus
@@ -17,7 +17,7 @@
 - **Criterios de aceptación**: Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en la pantalla. Y al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
 - **Prioridad**: ***Media***; puesto que aporta gran valor visual para la orientación, pero depende de que la geolocalización y el visor base (HU-01) estén operativos primero. 
 - **Tamaño**: ***L***; puesto que cargar y gestionar capas personalizadas, activos visuales o modelos 3D en un mapa consume más recursos de cómputo y requiere optimizaciones.
-- **Sprint**: Sprint 2 ?
+- **Sprint**: Sprint 2
 - **Issue**: #2
 
 ### HU-03: Navegación en el mapa 1
@@ -28,7 +28,7 @@
 - **Criterios de aceptación**: Controles de rotación y zoom. Y la vista cambia fluidamente en tiempo real sin recargar la página o pantalla.
 - **Prioridad**: ***Alta***; dado que el mapa incluye representación 3D (HU-02), la rotación y el control de cámara son imprescindibles para evitar que los edificios tapen la visibilidad de ciertos caminos o puntos de interés.
 - **Tamaño**: ***M***; dado que la mayoría de motores y librerías de mapas 3D incluyen gestos y controles de cámara nativos, entonces el esfuerzo principal está en configurar límites de cámara para que el usuario no "se pierda" fuera del campus y suavizar las animaciones.
-- **Sprint**: Sprint 2 ?
+- **Sprint**: Sprint 2
 - **Issue**: #3
 
 ### HU-04: Navegación en el mapa 2
@@ -39,7 +39,7 @@
 - **Criterios de aceptación**: Botón para alternar, y la vista cambia sin recargar la pantalla de nuevo.
 - **Prioridad**: ***Media***; ya que esto mejora la usabilidad y la accesibilidad, pero no impide el funcionamiento básico del mapa si se retrasa.
 - **Tamaño**: ***S***; ya que es una tarea pequeña de interfaz y lógica de cámara.
-- **Sprint**: Sprint 3 ?
+- **Sprint**: Sprint 2
 - **Issue**: #4
 
 ### HU-05: Posición solar por fecha y hora
@@ -50,7 +50,7 @@
 - **Criterios de aceptación**: El usuario puede seleccionar una fecha y hora mediante un selector. El sistema calcula las coordenadas solares en la ubicación del campus. Y la luz direccional del escenario 3D cambia de ángulo e intensidad para simular el momento del día.
 - **Prioridad**: ***Alta***; puesto que es el motor astronómico base, sin el cálculo matemático de la posición solar no es posible proyectar sombras dinámicas ni simular el paso del tiempo.
 - **Tamaño**: ***M***; puesto que existen librerías estándar (como SunCalc) que calculan el azimut y elevación del sol según coordenadas GPS y hora, entonces el esfuerzo está en vincular esa matemática con la fuente de luz del motor 3D.
-- **Sprint**: Sprint 3 ?
+- **Sprint**: Sprint 2
 - **Issue**: #5
 
 ### HU-06: Simulación horaria del sol
