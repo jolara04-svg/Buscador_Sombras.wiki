@@ -38,12 +38,8 @@
 En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits. Gracias a esta organización, hemos conseguido sentar las bases para poder comenzar con el diseño del buscador de rutas y la adición de otras historias de usuario previstas. 
 
 **Qué mejorar**: 
-En las clases de IS1 dedicadas a los proyectos, deberíamos organizarnos mejor para incrementar la productividad (que más de una persona se lleve el portatil, etc.)
-Dividir mejor el reparto de tareas orientadas a la gestion del proyecto 
-Nos hemos puesto con las pruebas unitarias muy tarde
-
-En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Otros aspectos a mejorar han sido al
+En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Asimismo, debemos mejorar la división de tareas orientadas a la documentación para que (...). Por último, y como punto más crítico, comenzamos a trabajar con la pruebas unitarias demasiado tarde en el desarrollo, lo que ha supuesto que no las tengamos completamente preparadas para el final de Sprint.
 
 
 **Reflexión**: 
-Para el próximo Sprint debemos continuar con la organización y eficiencia que hemos tenido en este, y continuar incrementando el codigo de pruebas
+De cara al próximo Sprint, debemos continuar con la organización y eficiencia que hemos alcanzado en esta iteración, pero incrementar la cantidad del código de pruebas. 
