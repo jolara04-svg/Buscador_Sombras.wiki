@@ -28,8 +28,8 @@
 - Búsqueda y UI: Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
 - Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.  
  
-**Demo**: (?)  
-**Feedback recibido**: (?)  
+**Demo**: 
+**Feedback recibido**: (...)  
 **Backlog actualizado**: Se ha añadido la HU-3.2
 
 ## Sprint 3 - Retrospective  
