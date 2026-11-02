@@ -17,7 +17,7 @@
 
 ## Sprint 3 - Review  
 **Problemas encontrados**:
-- Edificios no alineados al plano, por la elevación natural del terreno (**Pendiente de solución**).
+- Edificios no alineados al plano, por los cambios de elevación del terreno (**Pendiente de solución**).
 - No se muestra la Facultad de Informática en un chunk
 - Errores de la alineación de las sombras (**SOLUCIONADO**)
 - Zoom descontrolado y errores al inclinar la cámara (**SOLUCIONADO**)
