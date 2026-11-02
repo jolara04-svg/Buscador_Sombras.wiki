@@ -26,7 +26,7 @@
 - Geolocalización: Integración de la librería `expo-location` y configuración de permisos para centrar el mapa en la posición del usuario.
 - Proyección de sombras: Implementación de shaders para la proyección de sombras.
 - Búsqueda y UI: Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
-- Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
+- Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.   
 **Demo**: (?)  
 **Feedback recibido**: (?)  
 **Backlog actualizado**: Se ha añadido la HU-3.2
