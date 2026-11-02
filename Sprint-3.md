@@ -6,11 +6,11 @@
 **HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-3.2  
 
 **Tareas**:  
-- [ ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
-- [ ] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
-- [ ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
-- [ ] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
-- [ ] Tarea 5 Añadir el código de pruebas unitarias - @Galileo
+- [x ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
+- [ x] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
+- [x ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
+- [x ] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
+- [x ] Tarea 5 Añadir el código de pruebas unitarias - @Galileo
 
 
 **Riesgos**: 
@@ -52,8 +52,8 @@
 En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits. Gracias a esta organización, hemos conseguido terminar más tareas y sentar las bases para poder comenzar con el diseño del buscador de rutas y otras historias de usuario. 
 
 **Qué mejorar**: 
-En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Asimismo, debemos mejorar la división de tareas orientadas a la documentación para que este trabajo no se concentre en la fase final de la iteración y poder garantizar calidad en la entrega. Por último, y como punto más crítico, comenzamos a trabajar con la pruebas unitarias demasiado tarde en el desarrollo, lo que ha supuesto que no las tengamos preparadas para el final de Sprint.
+En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Asimismo, debemos mejorar la división de tareas orientadas a la documentación para que este trabajo no se concentre en la fase final de la iteración y poder garantizar calidad en la entrega. Por último, y como punto más crítico, comenzamos a trabajar con la pruebas unitarias demasiado tarde en el desarrollo, lo que ha supuesto que para el final del Sprint todavía no tengamos hecho ninguna prueba para controlar que nuestro programa funcione de la manera adecuada y que no haya bugs que estorben su uso o que el usuario pueda aprovechar malintencionadamente. 
 
 
 **Reflexión**: 
-De cara al próximo Sprint, debemos continuar con la organización y eficiencia que hemos alcanzado en esta iteración, pero añadir código de pruebas. 
+De cara al próximo Sprint, debemos continuar con la organización y eficiencia que hemos alcanzado en esta iteración, pero añadir código de pruebas. También podríamos realizar una revisión paulatina de nuestro contenido para tener grabado en la wiki cualquier paso que hayamos dado pese a lo diminuto que sea. Así podremos detectar futuros errores de manera más sencilla y ensalzar el avance real de nuestro proyecto. Para el siguiente Sprint debemos darle el toque final a la proyección de sombras y también mejorar la interfaz para que el mapa se vea más harmónico. Podemos empezar a atacar historias de usuario relacionadas con el movimiento de los usuarios como meterle pesos a las sombras en el mapa 2D, el cálculo de la vía óptima, escribir destinos y rutas etc...
