@@ -9,7 +9,7 @@
 - [ ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
 - [ ] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
 - [ ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
-- [ ] Tarea 4 Mejora de la interfaz de usuario e integración de buscador  - @Jose
+- [ ] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
 - [ ] Tarea 5 Nada de momento - @Galileo
 
 
