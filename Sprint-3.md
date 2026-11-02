@@ -1,7 +1,7 @@
 ## Sprint 3 - Planning  
 
 **Fechas**: 20/10/26 - 03/11/26  
-**Objetivo**: ...  
+**Objetivo**: Implementar la lógica de proyección de sombras, la infraestructura de búsqueda local para localizar lugares y establecer rutas origen/destino y la navegación en el mapa 3D, así como añadir la geolocalización del usuario y la renderización de múltiples chunks.
 
 **HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-3.2  
 
@@ -17,19 +17,32 @@
 
 ## Sprint 3 - Review  
 **Problemas encontrados**:
-- Edificios no alineados al plano, por la inclinación natural del escaneo de Madrid.
-- No se muestra la facultad de informática en un chunk
-- Errores de la alineación de las sombras SOLUCIONADO
-- Zoom descontrolado y errores al inclinar la cámara SOLUCIONADO
+- Edificios no alineados al plano, por la elevación natural del terreno (**Pendiente de solución**).
+- No se muestra la Facultad de Informática en un chunk
+- Errores de la alineación de las sombras (**SOLUCIONADO**)
+- Zoom descontrolado y errores al inclinar la cámara (**SOLUCIONADO**)
 
-**Completado**: ...  
+**Completado**: 
+- Geolocalización: Integración de la librería `expo-location` y configuración de permisos para centrar el mapa en la posición del usuario.
+- Proyección de sombras: Implementación de shaders para la proyección de sombras.
+- Búsqueda y UI: Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
+- Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
 **Demo**: (?)  
 **Feedback recibido**: (?)  
-**Backlog actualizado**: (?)  
+**Backlog actualizado**: Se ha añadido la HU-3.2
 
 ## Sprint 3 - Retrospective  
 
-**Qué fue bien**: ...  
-**Qué mejorar**: ...  
-**Acciones**: ...  
-**Reflexión**: ...  
+**Qué fue bien**: 
+En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits. Gracias a esta organización, hemos conseguido sentar las bases para poder comenzar con el diseño del buscador de rutas y la adición de otras historias de usuario previstas. 
+
+**Qué mejorar**: 
+En las clases de IS1 dedicadas a los proyectos, deberíamos organizarnos mejor para incrementar la productividad (que más de una persona se lleve el portatil, etc.)
+Dividir mejor el reparto de tareas orientadas a la gestion del proyecto 
+Nos hemos puesto con las pruebas unitarias muy tarde
+
+En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Otros aspectos a mejorar han sido al
+
+
+**Reflexión**: 
+Para el próximo Sprint debemos continuar con la organización y eficiencia que hemos tenido en este, y continuar incrementando el codigo de pruebas
