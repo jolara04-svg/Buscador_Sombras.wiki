@@ -3,13 +3,13 @@
 **Fechas**: 20/10/26 - 03/11/26  
 **Objetivo**: ...  
 
-**HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-20  
+**HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-3.2  
 
 **Tareas**:  
-- [ ] Tarea 1 Saber la posición del usuario dentro del mapa 2D con sombras Hª1 - @Min
-- [ ] Tarea 2 Shaders (y vista) de las sombras - @Víctor
-- [ ] Tarea 3 Ofrecer la posibilidad de visualizar más de un chunck simultáneamente mediante el manipulación estrátegicas de las teclas (awsd) - @Ouyang
-- [ ] Tarea 4 Mejora de la interfaz de usuario  - @Jose
+- [ ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
+- [ ] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
+- [ ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
+- [ ] Tarea 4 Mejora de la interfaz de usuario e integración de buscador  - @Jose
 - [ ] Tarea 5 Nada de momento - @Galileo
 
 
