@@ -15,7 +15,7 @@
 
 **Riesgos**: ...  
 
-## Sprint N - Review  
+## Sprint 3 - Review  
 **Problemas encontrados**:
 - Edificios no alineados al plano, por la inclinación natural del escaneo de Madrid.
 - No se muestra la facultad de informática en un chunk
@@ -27,7 +27,7 @@
 **Feedback recibido**: (?)  
 **Backlog actualizado**: (?)  
 
-## Sprint N - Retrospective  
+## Sprint 3 - Retrospective  
 
 **Qué fue bien**: ...  
 **Qué mejorar**: ...  
