@@ -37,7 +37,7 @@
 ## Sprint 3 - Retrospective  
 
 **Qué fue bien**: 
-En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits. Gracias a esta organización, hemos conseguido sentar las bases para poder comenzar con el diseño del buscador de rutas y la adición de otras historias de usuario previstas. 
+En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits. Gracias a esta organización, hemos conseguido terminar más tareas y sentar las bases para poder comenzar con el diseño del buscador de rutas y otras historias de usuario. 
 
 **Qué mejorar**: 
 En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad. Asimismo, debemos mejorar la división de tareas orientadas a la documentación para que este trabajo no se concentre en la fase final de la iteración y poder garantizar calidad en la entrega. Por último, y como punto más crítico, comenzamos a trabajar con la pruebas unitarias demasiado tarde en el desarrollo, lo que ha supuesto que no las tengamos preparadas para el final de Sprint.
