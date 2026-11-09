@@ -6,11 +6,11 @@
 **HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-3.2  
 
 **Tareas**:  
-- [x ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
-- [ x] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
-- [x ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
-- [x ] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
-- [x ] Tarea 5 Añadir el código de pruebas unitarias - @Galileo
+- [x] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
+- [x] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
+- [x] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
+- [x] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
+- [x] Tarea 5 Añadir el código de pruebas unitarias - @Galileo
 
 
 **Riesgos**: 
