@@ -38,6 +38,15 @@ En este proyecto hemos buscado implementar código autodescriptivo. No obstante,
   │                            │                                                     │ para optimizar el           │
   │                            │                                                     │ autocompletado de búsquedas │
   │                            │                                                     │ y evitar saturar el         │
+
+| Función/Método | Archivo | Razón para documentar |
+|---|---|---|---|---|
+| calculateSunPosition(date, latitude, longitude) | mobile-app/src/app/index.tsx | Núcleo matemático de la app. Implementa cálculos astronómicos (Fecha Juliana, oblicuidad de la eclíptica, ángulo horario, acimut y elevación solar).| 
+| R02 | Problemas de rendimiento en móviles al renderizar el mapa WebView y el buscador al mismo tiempo | Media | Alto | Uso de *debounce* en las búsquedas y limitación del número de resultados devueltos por el backend a 10. |
+| R03 | Edificios flotando en el modelo 3D | Media | Medio | Ajustar las altitudes del terreno base o colocar una malla de suelo unificada que corrija la elevación de los edificios en la escena. |
+| R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechos por el ayuntamiento. |
+| R05 | Vulnerabilidad de seguridad o librerías maliciosas incluidas | Bajo | Alto | Revisar que las librerías utilizadas estén autenticadas y actualizadas, y mantener una copia de seguridad de datos para evitar que se corrompan. |
+| R06 | Retrasos en las entregas por sobrecarga del Sprint 4 | Media | Alto | Priorizar la entrega de las Historias de Usuario principales (rutas por sombra) y revisar el progreso periódicamente para detectar bloqueos. |
   2. Endpoints / API (Prioridad Alta)
   Rutas del backend expuestas para la comunicación cliente-servidor (ideal para incluir en la Wiki).
 
