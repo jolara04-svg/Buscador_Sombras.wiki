@@ -6,11 +6,11 @@
 **HU seleccionadas**: HU-07, HU-13, HU-14, HU-15  
 
 **Tareas**:  
-- [x ] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
-- [ x] Tarea 2 Conectar el sheeter con el backend - @Víctor
-- [x ] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
-- [x ] Tarea 4 Redactar la documentación de la API - @Jose
-- [x ] Tarea 5 Solucionar los errores de proyección gráfica 3D (completar HU-07) - @Galileo
+- [x] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
+- [x] Tarea 2 Conectar el sheeter con el backend - @Víctor
+- [x] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
+- [x] Tarea 4 Redactar la documentación de la API - @Jose
+- [x] Tarea 5 Solucionar los errores de proyección gráfica 3D (completar HU-07) - @Galileo
 
 
 **Riesgos**: 
