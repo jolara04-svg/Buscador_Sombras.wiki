@@ -4,10 +4,10 @@
 **Objetivo**: Definición de HUs, organización del equipo y roles, elección de tecnologías, configuración de repositorio.  
 
 **Tareas**:
-- [ ] Definir Historias de Usuario iniciales (#1) — `@todos`
-- [ ] Asignar roles Scrum (#2) — `@todos`
-- [ ] Elegir lenguajes y tecnologías (#3) — `@todos`
-- [ ] Configurar repositorio (#4) — `@jolara04-svg`, `@Min-Guan`, `@whymee-byte`
+- [x] Definir Historias de Usuario iniciales (#1) — `@todos`
+- [x] Asignar roles Scrum (#2) — `@todos`
+- [x] Elegir lenguajes y tecnologías (#3) — `@todos`
+- [x] Configurar repositorio (#4) — `@jolara04-svg`, `@Min-Guan`, `@whymee-byte`
 
 ## Sprint Review
 
