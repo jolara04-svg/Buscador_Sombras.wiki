@@ -40,7 +40,7 @@
  
 **Demo**: 
 
-**Feedback recibido**: (...)  
+**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
 
 **Backlog actualizado**: ...
 
