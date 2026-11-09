@@ -32,14 +32,17 @@ En este proyecto hemos buscado implementar código autodescriptivo. No obstante,
 ---
 
 
-## 3. Funciones de Utilidad (Prioridad Media)
-*Funciones auxiliares y de formateo que facilitan la comprensión del código pero no constituyen el núcleo algorítmico.*
+## 3. Funciones y Hooks de Utilidad (Prioridad Media)
+*Funciones auxiliares, formateo y utilidades compartidas.*
 
-| Función / Método | Archivo | Razón |
-| :--- | :--- | :--- |
-| `truncarA6Decimales(valor)` | `mobile-app/src/app/index.tsx` | Formateador auxiliar para limitar la visualización de coordenadas geográficas en los inputs. |
-| `determinarTipo(tags)` | `backend/extract-places.js` | Clasificador de etiquetas OSM para asignar categorías legibles en español (Calle, Parque, Plaza, etc.). |
-| `getChunkUrl(latitude, longitude)` | `mobile-app/src/constants/backend.ts` | Generador de URLs parametrizadas que adapta el host según la plataforma (Android emulador, Web o localhost). |
-| `updateOrbitCamera(camera, orbit, aspect)` | `mobile-app/src/components/location-chunk-viewer.tsx` | Actualiza la matriz de proyección y posición de la cámara ortográfica en Three.js en función del estado orbital. |
-
----
+| Elemento | Archivo | Parámetros | Razón |
+| :--- | :--- | :--- | :--- |
+| `truncarA6Decimales()` | `mobile-app/src/app/index.tsx` | `valor: string \| number` | Formateador auxiliar para limitar la visualización de coordenadas a 6 decimales. |
+| `determinarTipo()` | `backend/extract-places.js` | `tags: object` | Clasificador de etiquetas OSM para asignar categorías legibles en español (Calle, Parque, etc.). |
+| `getChunkUrl()` | `mobile-app/src/constants/backend.ts` | `latitude: number`, `longitude: number` | Generador de URLs que adapta el host según la plataforma. |
+| `updateOrbitCamera()` | `mobile-app/src/components/location-chunk-viewer.tsx` | `camera`, `orbit`, `aspect` | Actualiza la matriz de proyección y posición de la cámara ortográfica en Three.js. |
+| `useMapaEstado()` | `mobile-app/src/hooks/useMapaEstado.ts` | Ninguno | Hook personalizado que centraliza y gestiona el estado global del mapa. |
+| `useTheme()`, `useColorScheme()` | `mobile-app/src/hooks/` | Ninguno | Proveedores de esquemas de color y temas visuales para la interfaz. |
+| `Colors`, `Fonts`, `Spacing` | `mobile-app/src/constants/theme.ts` | Ninguno (Objetos) | Sistema de diseño, paleta de colores, tipografías y espaciados globales. |
+| `AppTabs` | `mobile-app/src/components/app-tabs.tsx` | Ninguno (Props) | Barra de navegación por pestañas de la aplicación (nativo y web). |
+| `BACKEND_URL` | `mobile-app/src/constants/backend.ts` | Ninguno (Constante) | Dirección base del servidor backend adaptada dinámicamente según la plataforma. |
