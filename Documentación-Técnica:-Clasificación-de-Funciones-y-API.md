@@ -24,12 +24,13 @@ En este proyecto hemos buscado implementar código autodescriptivo. No obstante,
 
 | Endpoint / Ruta | Archivo | Parámetros y Descripción |
 | :--- | :--- | :--- |
-| `GET /manifest` | `backend/server.js` | **Parámetros**: Ninguno.<br>**Descripción**: Devuelve el manifiesto JSON con la estructura completa de teselas 3D disponibles de Madrid. |
-| `GET /api/search` | `backend/server.js` | **Parámetros**: `q` (string, término de búsqueda).<br>**Descripción**: Realiza una búsqueda difusa (fuzzy search con Fuse.js) sobre `places.json` y devuelve hasta 10 coincidencias. |
-| `GET /chunk` | `backend/server.js` | **Parámetros**: `lat` (número), `lon` (número).<br>**Descripción**: Convierte coordenadas geográficas en tesela Mercator, verifica disponibilidad y sirve el archivo `.glb` binario (`model/gltf-binary`). |
-| `GET /tiles/:z/:x/:y.glb` | `backend/server.js` | **Parámetros**: `:z` (zoom), `:x` (coordenada X), `:y` (coordenada Y).<br>**Descripción**: Servidor directo de chunks 3D utilizando índices de tesela exactos. |
+| `GET /manifest` | `backend/server.js` | **Parámetros**: Ninguno.<br>**Descripción**: Devuelve el manifiesto JSON con la estructura de teselas 3D. |
+| `GET /api/search` | `backend/server.js` | **Parámetros**: `q` (string).<br>**Descripción**: Búsqueda difusa (fuzzy search con Fuse.js) que devuelve hasta 10 coincidencias de lugares. |
+| `GET /chunk` | `backend/server.js` | **Parámetros**: `lat` (number), `lon` (number).<br>**Descripción**: Convierte coordenadas a tesela Mercator y sirve el archivo `.glb` binario. |
+| `GET /tiles/:z/:x/:y.glb` | `backend/server.js` | **Parámetros**: `:z`, `:x`, `:y` (números).<br>**Descripción**: Servidor directo de chunks 3D utilizando índices de tesela exactos. |
 
 ---
+
 
 ## 3. Funciones de Utilidad (Prioridad Media)
 *Funciones auxiliares y de formateo que facilitan la comprensión del código pero no constituyen el núcleo algorítmico.*
