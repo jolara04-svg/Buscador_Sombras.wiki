@@ -15,6 +15,22 @@ En este proyecto hemos buscado implementar código autodescriptivo. No obstante,
 
 ---
 
+| Elemento | Archivo | Tipo | Razón para Documentar |
+| :--- | :--- | :--- | :--- |
+| `calculateSunPosition()` | `mobile-app/src/app/index.tsx` | Función | Núcleo matemático. Implementa cálculos astronómicos (Fecha Juliana, oblicuidad de la eclíptica, ángulo horario, acimut y elevación solar). |
+| `latLonToTile()` | `backend/server.js` | Función | Algoritmo de proyección Web Mercator que traduce coordenadas geográficas reales a teselas (X, Y, Z) para los chunks 3D. |
+| `chunkExiste()` | `backend/server.js` | Función | Lógica de validación espacial contra el manifiesto (`manifest.json`) para verificar la existencia de edificios 3D en una tesela. |
+| `extraerLugaresMadrid()` | `backend/extract-places.js` | Función Async | Script de ETL geoespacial que consulta Overpass API (OSM), filtra, deduplica y genera el catálogo optimizado `places.json`. |
+| `ShadowMap` | `mobile-app/src/components/ShadowMap.tsx` | Componente | Componente core que superpone la capa de proyección de sombras solares sobre los edificios. |
+| `ChunkStream` | `mobile-app/src/components/chunk-stream.ts` | Clase | Gestor de streaming y carga progresiva de chunks 3D adyacentes al explorar el mapa. |
+| `getMapGesture()` | `mobile-app/src/components/map-gesture.ts` | Función | Procesador de gestos táctiles y de movimiento para la navegación y zoom en la vista 3D. |
+| `mercator()`, `chunkReference()` | `mobile-app/src/components/shadow-map-projection.ts` | Funciones | Utilidades de conversión geométrica y cálculo espacial para proyecciones de mapas y sombras. |
+| `applyMaterials()`, `Sheet` | `mobile-app/src/components/shaderMaterials.ts` | Funciones/Clases | Aplicación de materiales y shaders gráficos avanzados sobre modelos 3D. |
+| `applyGesture()` | `mobile-app/src/components/location-chunk-viewer.tsx` | Función | Controlador gestual multitáctil para la navegación orbital y zoom ortográfico en el visor 3D con Three.js. |
+| Lógica de Debounce (`handleTextChange`) | `mobile-app/src/app/index.tsx` | Función | Control asíncrono con temporizadores (`setTimeout`) para optimizar el autocompletado de búsquedas y evitar saturar el backend. |
+
+---
+
 ## 2. Endpoints / API (Prioridad Alta)
 *Rutas del backend expuestas para la comunicación cliente-servidor.*
 
