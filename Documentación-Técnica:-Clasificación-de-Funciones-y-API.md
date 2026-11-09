@@ -1,5 +1,3 @@
-# Documentación Técnica: Clasificación de Funciones y API
-
 En este proyecto hemos buscado implementar código autodescriptivo. No obstante, dado que la lógica de algunas funcionalidades (...), se ha documentado de manera que facilite el mantenimiento y comprensión por compañeros que no lo hayan escrito.
 
 ## 1. Funciones Críticas (Prioridad Alta)
