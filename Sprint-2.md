@@ -56,8 +56,7 @@ La eficiencia de este sprint fue bastante buena, hemos podido hacer muchas más 
 **Qué mejorar**:
 
 La cohesión del grupo es decente pero todavía queda un montón por mejorar respecto a la organización de los contenidos, de la asignación de tareas y la comunicación entre integrantes del equipo. Cada uno debe tener claro la laboral que tiene durante el sprint y que problemas tiene que abordar. Los commits tienen que ir de manera ordenada en sus respectivas ramas y no todo los pull requests deben de estar en el main para que se pueda ver de manera lineal la progresión de nuestro proyecto. 
- 
-**Acciones**: ... 
+
 
 **Reflexión**: 
 
