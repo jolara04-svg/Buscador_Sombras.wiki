@@ -3,7 +3,7 @@
 **Fechas**: 03/11/26 - 17/11/26  
 **Objetivo**: Implementar la lógica de proyección de sombras, la infraestructura de búsqueda local, para localizar lugares y establecer rutas origen/destino, y la navegación en el mapa 3D, así como añadir la geolocalización del usuario y la renderización de múltiples chunks.
 
-**HU seleccionadas**: HU-01, HU-07, HU-11, HU-12, HU-3.2  
+**HU seleccionadas**: HU-07, HU-13, HU-14, HU-15  
 
 **Tareas**:  
 - [x ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
