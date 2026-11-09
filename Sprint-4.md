@@ -33,10 +33,10 @@
 ## Sprint 4 - Review  
 **Problemas encontrados**:
 - Edificios no alineados al plano, por los cambios de elevación del terreno (**SOLUCIONADO**).
-- ...
-
+- Mesh de vegetacion ralentizaba la aplicacion muy basto (**SOLUCIONADO**).
+- Falsos errores 404 de edificios 3d (**SOLUCIONADO**).
 **Completado**: 
-- ... 
+- Añadida vegetación 3d para sombras en capa paralela a edificios (permite ajuste de cantidad de sombra en la app).
  
 **Demo**: 
 
@@ -45,17 +45,12 @@
 **Backlog actualizado**: ...
 
 ## Sprint 4 - Retrospective  
-
-**Qué fue bien**: 
-
-...
-
+En este sprint la visión ha sido más clara y el resultado ha sido una mejora de las funcionalidades clave mas clara y tangible. La buena coordinación entre el equipo de backend y el apartado gráfico 3D nos ha permitido no solo integrar con éxito el cálculo de rutas por sombra y conectar el *sheeter*, sino también resolver bloqueos técnicos importantes como los edificios desalineados por la elevación y el rendimiento de la malla de vegetación. Además, actualizar la matriz de riesgos y documentar la API a tiempo ha aportado mucha solidez y orden al proyecto.
 
 **Qué mejorar**: 
-
-...
+- **Comunicación proactiva con el cliente/usuario:** Dado que aún no hemos recibido *feedback* en la *Review*, debemos ser más insistentes con las pruebas unitarias para validar las nuevas funcionalidades de sombra cuanto antes y no arrastrar posibles cambios a futuros sprints.
+- **Control y trazabilidad en el uso de herramientas de IA:** Mantener la disciplina acordada en los riesgos (hacer *commits* pequeños y revisiones constantes) para comprender al 100% el código generado, evitando falsos errores como los 404 detectados en los modelos 3D.
 
 
 **Reflexión**: 
-
-...
+Este sprint ha supuesto un punto de inflexión técnico para el proyecto. Hemos pasado de lidiar con problemas base de representación espacial a tener un producto funcional donde el valor principal —el cálculo de rutas optimizadas por sombra teniendo en cuenta tanto edificios como vegetación— ya es una realidad palpable (aunque temprana). De cara al próximo sprint, nuestro enfoque principal debe centrarse en pulir la experiencia de usuario en dispositivos móviles y conseguir validación externa para asegurar que el producto final cumple con las expectativas reales (podriamos probar a hacer que personas ajenas al desarrollo de la app probasen la funcionalidad y reportasen los bugs y/o dificultades que encuentren).
