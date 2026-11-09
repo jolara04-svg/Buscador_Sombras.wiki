@@ -26,7 +26,7 @@
 |---|---|---|---|---|
 | R01 | Incompatibilidad de WebGL en Android o ciertos modelos de móvil | Alta | Alto | Probar en diferentes dispositivos y navegadores |
 | R02 | Retrasos en la integración frontend-backend | Media | Alto | Definir interfaces y realizar pruebas de integración |
-| R03 | Datos 3D del campus incompletos | Media | Medio | Validar datos y trabajar inicialmente con una zona pequeña |
+| R03 | Datos 3D de la zona incompletos | Media | Medio | Validar datos y trabajar inicialmente con una zona pequeña |
 | R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechas por el ayuntamiento |
 | R05 | Vulnerabilidad de seguridad o librerías maliciosas incluídas | Bajo| Alto | Revisar las librerías que utilizamos sean las autenticadas y actualizadas, tener copia de seguridad de datos para que no se corrompan |
 | R06 | Retrasos en las entregas | Media | Alto | Revisar el progreso periódicamente y detectar bloqueos |
