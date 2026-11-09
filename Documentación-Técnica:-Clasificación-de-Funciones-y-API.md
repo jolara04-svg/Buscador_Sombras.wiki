@@ -3,18 +3,6 @@ En este proyecto hemos buscado implementar código autodescriptivo. No obstante,
 ## 1. Funciones Críticas (Prioridad Alta)
 *Funciones con lógica matemática compleja, algoritmos espaciales, procesamiento de datos o núcleo de la aplicación.*
 
-  | Función / Método | Archivo | Razón para Documentar |
-| :--- | :--- | :--- |
-| `calculateSunPosition(date, latitude, longitude)` | `mobile-app/src/app/index.tsx` | Núcleo matemático de la app. Implementa cálculos astronómicos (Fecha Juliana, oblicuidad de la eclíptica, ángulo horario, acimut y elevación solar). |
-| `latLonToTile(lat, lon, zoom)` | `backend/server.js` | Algoritmo de proyección Web Mercator que traduce coordenadas geográficas reales a teselas (X, Y, Z) para los chunks 3D. |
-| `chunkExiste(x, y)` | `backend/server.js` | Lógica de validación espacial contra el manifiesto (`manifest.json`) para verificar la existencia de edificios 3D en una tesela. |
-| `extraerLugaresMadrid()` | `backend/extract-places.js` | Script de ETL geoespacial que consulta Overpass API (OSM), filtra, deduplica y genera el catálogo optimizado `places.json`. |
-| `applyGesture(touches, rotate)` | `mobile-app/src/components/location-chunk-viewer.tsx` | Controlador gestual multitáctil para la navegación orbital y zoom ortográfico en el visor 3D con Three.js. |
-| Lógica de Debounce (`handleTextChange`) | `mobile-app/src/app/index.tsx` | Control asíncrono con temporizadores (`setTimeout`) para optimizar el autocompletado de búsquedas y evitar saturar el backend. |
-
-
----
-
 | Elemento | Archivo | Parámetros | Razón para Documentar |
 | :--- | :--- | :--- | :--- |
 | `calculateSunPosition()` | `mobile-app/src/app/index.tsx` | `date: Date`, `latitude: number`, `longitude: number` | Núcleo matemático. Implementa cálculos astronómicos (Fecha Juliana, oblicuidad de la eclíptica, acimut y elevación solar). |
