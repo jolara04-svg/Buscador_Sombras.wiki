@@ -1,16 +1,16 @@
 ## Sprint 4 - Planning  
 
 **Fechas**: 03/11/26 - 17/11/26  
-**Objetivo**: Implementar la lógica de proyección de sombras, la infraestructura de búsqueda local, para localizar lugares y establecer rutas origen/destino, y la navegación en el mapa 3D, así como añadir la geolocalización del usuario y la renderización de múltiples chunks.
+**Objetivo**: Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra, solucionar los errores de proyección gráfica 3D, conectar el sheeter con el backend, redactar la documentación de la API, y revisar, corregir y actualizar la gestión de riesgos del proyecto.
 
 **HU seleccionadas**: HU-07, HU-13, HU-14, HU-15  
 
 **Tareas**:  
-- [x ] Tarea 1 Integrar geolocalización del usuario (HU-01) - @Min
-- [ x] Tarea 2 Implementar shaders y lógica de proyección de sombras (HU-07) - @Víctor
-- [x ] Tarea 3 Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) - @Ouyang
-- [x ] Tarea 4 Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12)  - @Jose
-- [x ] Tarea 5 Añadir el código de pruebas unitarias - @Galileo
+- [x ] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
+- [ x] Tarea 2 Conectar el sheeter con el backend - @Víctor
+- [x ] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
+- [x ] Tarea 4 Redactar la documentación de la API - @Jose
+- [x ] Tarea 5 Solucionar los errores de proyección gráfica 3D (completar HU-07) - @Galileo
 
 
 **Riesgos**: 
