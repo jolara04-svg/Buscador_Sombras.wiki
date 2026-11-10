@@ -29,7 +29,7 @@
 | R08 | Cuellos de botella en el cálculo de rutas de sombra | Media | Alto | Optimizar el algoritmo por tramos/segmentos clave y simplificar la precisión del cálculo gráfico durante el desplazamiento de la ruta. |
 | R09 | Incompatibilidad de formato al conectar el *sheeter* con el backend | Media | Medio | Definir estructuras de datos (DTOs/JSON) estandarizadas desde el inicio y realizar pruebas con datos de prueba (*mock*) antes de la integración final. |
 | R10 | Desalineación en la documentación de la API durante la implementación | Bajo | Medio | Mantener un documento vivo en Swagger/OpenAPI o Markdown e ir actualizándolo en paralelo a la creación de los *endpoints*. |
-| R10 | Falta de comunicación, duplicar el trabajo | Muy Alta | Medio | Hablar más con los compañeros de antemano, escribir todas las TASKS pendientes en el grupo de WhatsApp y asegurar que no hay ambigüedades en lo escrito. |
+| R11 | Falta de comunicación, duplicar el trabajo | Muy Alta | Medio | Hablar más con los compañeros de antemano, escribir todas las TASKS pendientes en el grupo de WhatsApp y asegurar que no hay ambigüedades en lo escrito. |
 
 ## Sprint 4 - Review  
 **Problemas encontrados**:
