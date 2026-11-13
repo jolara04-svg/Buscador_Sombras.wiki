@@ -30,7 +30,7 @@
 | R09 | Incompatibilidad de formato al conectar el *sheeter* con el backend | Media | Medio | Definir estructuras de datos (DTOs/JSON) estandarizadas desde el inicio y realizar pruebas con datos de prueba (*mock*) antes de la integración final. |
 | R10 | Desalineación en la documentación de la API durante la implementación | Bajo | Medio | Mantener un documento vivo en Swagger/OpenAPI o Markdown e ir actualizándolo en paralelo a la creación de los *endpoints*. |
 | R11 | Falta de comunicación, duplicar el trabajo | Muy Alta | Medio | Hablar más con los compañeros de antemano, escribir todas las TASKS pendientes en el grupo de WhatsApp y asegurar que no hay ambigüedades en lo escrito. |
-| R12 | Baja el rendimiento debido a la cantidad desorbitada de información en el backend | medio | Medio | Utilizar estructuras de datos eficientes para almacenar la información y crearla de manera dinámica una vez lo exige el usuario |
+| R12 | Baja el rendimiento debido a la cantidad desorbitada de información en el backend | Medio | Alto | Utilizar estructuras de datos eficientes para almacenar la información y crearla de manera dinámica una vez lo exige el usuario |
 
 ## Sprint 4 - Review  
 **Problemas encontrados**:
