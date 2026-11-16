@@ -65,8 +65,8 @@ Este proyecto desarrolla una aplicación que:
 
 ## Estado del proyecto
 
-- **Fase actual:** Sprint 4 — Proyección de sombras, visualización geográfica y experiencia de usuario.
-- **Última actualización:** 31/10/2026
+- **Fase actual:** Sprint 4 — Desarrollo e implementación de lógica para la búsqueda de rutas sombreadas, simulación solar y corrección de bugs en la proyección de sombras.
+- **Última actualización:** 16/11/2026
 
 ---
 
