@@ -8,7 +8,7 @@
 **Tareas**:  
 - [x] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
 - [x] Tarea 2 Conectar el sheeter con el backend - @Víctor
-- [x] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
+- [] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
 - [x] Tarea 4 Redactar la documentación de la API e implementación de simulación solar (HU-06) - @Jose
 - [x] Tarea 5 Solucionar los errores de proyección gráfica 3D (completar HU-07) - @Galileo
 
