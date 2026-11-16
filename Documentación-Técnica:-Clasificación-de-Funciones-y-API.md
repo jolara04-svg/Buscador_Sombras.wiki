@@ -1,4 +1,4 @@
-En este proyecto hemos buscado implementar código autodescriptivo. No obstante, dado que la lógica de algunas funcionalidades (...), se ha documentado de manera que facilite el mantenimiento y comprensión por compañeros que no lo hayan escrito.
+En este proyecto hemos buscado implementar código autodescriptivo. No obstante, dado que la lógica de algunas funcionalidades no es trivial, se ha documentado de manera que facilite el mantenimiento y comprensión por compañeros que no lo hayan escrito.
 
 ## 1. Funciones Críticas (Prioridad Alta)
 *Funciones con lógica matemática compleja, algoritmos espaciales, procesamiento de datos o núcleo de la aplicación.*
