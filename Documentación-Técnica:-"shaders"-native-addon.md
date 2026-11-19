@@ -105,6 +105,8 @@ Parámetros:
 * `info`: Los argumentos de función que se quieren comprobar.
 * `funcName`: El nombre de la función invocante.
 * `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
-* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
-* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
-* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lat1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lon2`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lat2`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `elev`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `azim`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
