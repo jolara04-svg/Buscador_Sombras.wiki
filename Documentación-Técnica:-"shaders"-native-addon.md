@@ -1,5 +1,5 @@
 # `main.cpp`
-## Funciones exportadas
+
 ### `initialize`
 ```cpp
 Napi::Value initialize(const Napi::CallbackInfo& info);
@@ -45,9 +45,66 @@ Parámetros:
 * `azim`: Acimut solar, en grados
 
 > Presta mucha atención al orden de los parámetros y a las unidades.
-## Funciones de uso interno
+
 ### `init`
 ```cpp
 Napi::Object init(Napi::Env env, Napi::Object exports);
 ```
 Exporta las funciones de Javascript del addon.
+
+# `checkArgs.cpp` y `checkArgs.h`
+
+### `checkArgCount`
+```cpp
+bool checkArgCount(Napi::Env& env, const Napi::CallbackInfo& info, size_t argc, const char* funcName);
+```
+Comprueba que los argumentos de función proporcionados por `info` sean exactamente `argc`. En ese caso, devuelve `false`. Devuelve `true` y lanza una excepción de Javascript en cualquier otro caso.
+
+Parámetros:
+* `env`: El entorno en el que se lanzará la excepción si fuese necesario.
+* `info`: Los argumentos de función que se quieren comprobar.
+* `argc`: El número de argumentos que debe haber.
+* `funcName`: El nombre de la función invocante.
+
+### `checkFunction`
+```cpp
+bool checkFunction(Napi::Env& env, const Napi::Value& arg, const char* funcName, const char* argName);
+```
+
+Comprueba que el argumento `arg` sea una función de Javascript. En ese caso, devuelve `false`. Devuelve `true` y lanza una excepción de Javascript en cualquier otro caso.
+
+Parámetros:
+* `env`: El entorno en el que se lanzará la excepción si fuese necesario.
+* `arg`: el argumento cuyo tipo se quiere comprobar.
+* `funcName`: El nombre de la función invocante.
+* `argName`: El nombre del parámetro cuyo tipo se quiere comprobar.
+
+### `parseNumber`
+```cpp
+bool parseNumber(Napi::Env& env, const Napi::Value& val, const char* attrName, const char* funcName, float& res);
+```
+
+Comprueba que `val` sea de tipo `Number` y asigna a `res` su valor numérico. En ese caso, devuelve `false`. Devuelve `true` y lanza una excepción de Javascript en cualquier otro caso. No se garantiza que `res` contenga datos válidos si se ha devuelto `true`
+
+Parámetros:
+* `env`: El entorno en el que se lanzará la excepción si fuese necesario.
+* `val`: el argumento supuestamente numérico cuyo valor se quiere obtener.
+* `funcName`: El nombre de la función invocante.
+* `argName`: El nombre del parámetro cuyo tipo se quiere comprobar.
+* `res`: Parámetro de salida. El valor numérico de `val`.
+
+### `parseGetShadow`
+```cpp
+bool parseGetShadow(Napi::Env& env, const Napi::CallbackInfo& info, const char* funcName, float& lon1, float& lat1, float& lon2, float& lat2, float& elev, float& azim);
+```
+
+Asigna a los parámetros de salida los valores numéricos de los argumentos de `getShadow` correspondientes.  En ese caso, devuelve `false`. Devuelve `true` y lanza una excepción de Javascript en cualquier otro caso. No se garantiza la validez de ninguno de los parámetros de salida si se devuelve `true`
+
+Parámetros:
+* `env`: El entorno en el que se lanzará la excepción si fuese necesario.
+* `info`: Los argumentos de función que se quieren comprobar.
+* `funcName`: El nombre de la función invocante.
+* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+* `lon1`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
