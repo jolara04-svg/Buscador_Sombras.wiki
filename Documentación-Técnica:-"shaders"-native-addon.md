@@ -110,3 +110,46 @@ Parámetros:
 * `lat2`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
 * `elev`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
 * `azim`: Parámetro de salida. Aquí se almacena el valor numérico del parámetro homónimo.
+
+# `cmodule.c` y `cmodule.h`
+
+### `setFilePath`
+```c
+void setFilePath(PyObject* newFilePath);
+```
+
+Asigna el camino que devuelve `cmodule.getFilePath`. Debe recibir el camino a los ficheros fuente.
+
+Parámetros:
+* `newFilePath`: El nuevo camino. Es una referencia robada (stolen reference).
+
+> Referencia robada: newFilePath
+
+### `getFilePath`
+```c
+static PyObject* getFilePath(PyObject* self, PyObject* args);
+```
+```py
+def getFilePath():str
+```
+
+Devuelve el camino donde se localizan los ficheros fuente. Lanza `RuntimeError` si no se ha llamado a `setFilePath`, o éste ha sido llamado con argumento nulo.
+
+> No se garantiza la corrección de esta función si no se ha llamado a `setFilePath` correctamente o no se ha llamado.
+
+### `firstPass`
+```c
+static PyObject* firstPass(PyObject* self, PyObject* args);
+```
+```py
+def firstPass():bool
+```
+
+Devuelve `True` la primera vez que se llama. Devuelve `False` en las llamadas sucesivas.
+
+### `cmodule_init`
+```c
+PyObject* cmodule_init(void);
+```
+
+Función de inicialización de `cmodule`.
