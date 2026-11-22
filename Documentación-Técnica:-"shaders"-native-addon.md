@@ -12,6 +12,8 @@ Inicializa el addon. Debe ser llamada antes de llamar a cualquier otra función 
 
 Lanza `Error` si falla. El intérprete de Python no es finalizado en este caso.
 
+> Es seguro llamar a esta función varias veces.
+
 ### `isInitialized`
 ```cpp
 Napi::Value isInitialized(Napi::CallbackInfo& info);
@@ -153,3 +155,49 @@ PyObject* cmodule_init(void);
 ```
 
 Función de inicialización de `cmodule`.
+
+# `init.c` y `init.h`
+
+### `initializePytohn_ExitCode`
+
+```c
+typedef enum initializePython_ExitCode{
+    initializePython_ExitCode_0,
+    initializePython_ExitCode_PATH,
+    initializePython_ExitCode_MODULE,
+    initializePython_ExitCode_LOCAL_MODULE
+}initializePython_ExitCode;
+```
+
+El valor de retorno de `initializePython`. 
+* `initializePython_ExitCode_0` representa un éxito.
+* `initializePython_ExitCode_PATH` indice un error al añadir el directorio `src` a los caminos de importación.
+* `initializePython_ExitCode_MODULE` indica un error en la importación de las librerías externas de Python.
+* `initializePython_ExitCode_LOCAL_MODULE` indica un error en la importación de `shader.py`.
+
+### `initializePython`
+```c
+initializePython_ExitCode initializePython(void);
+```
+
+Inicializa Python e importa las librerías correspondientes.
+* Devuelve `initializePython_ExitCode_0` en caso de éxito.
+* Devuelve `initializePython_ExitCode_PATH` si no se ha podido añadir el directorio `src` a `sys.path`.
+* Devuelve `initializePython_ExitCode_MODULE` si fracasa la importación de alguna librería externa.
+* Devuelve `initializePython_ExitCode_LOCAL_MODULE` si fracasa la importación de `shader.py`.
+Esta función deja Python inicializado independientemente del valor devuelto
+
+> Nótese que devuelve `initializePython_ExitCode_LOCAL_MODULE` ante cualquier problema con `shader.py`, incluyendo fallos en la importación de sus librerías, en la lectura de los shaders y en la compilación de éstos.
+
+> Finalizar el intérprete de Python causará que esta función fracase.
+
+> Es seguro llamar a esta función varias veces.
+
+### `isPythonInitialized`
+
+```c
+int isPythonInitialized(void);
+```
+
+Devuelve verdadero (distinto de `0`) sii Python ha sido inicializado y se han importado todas las librerías correctamente. Devuelve falso (`0`) en cualquier otro caso
+
