@@ -29,6 +29,8 @@ Este proyecto desarrolla una aplicación que:
 - [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
 - [Sprint 2](Sprint-2): planning, review, retrospectiva y reflexión.
 - [Sprint 3](Sprint-3): planning, review, retrospectiva y reflexión.
+- [Sprint 4](Sprint-4): planning, review, retrospectiva y reflexión.
+- [Sprint 5](Sprint-5): planning, review, retrospectiva y reflexión.
 - [Reflexión final](Reflexión-final):  ...
 
 ---
@@ -41,6 +43,8 @@ Este proyecto desarrolla una aplicación que:
   - [Sprint 1](Sprint-1)
   - [Sprint 2](Sprint-2)
   - [Sprint 3](Sprint-3)
+  - [Sprint 4](Sprint-4)
+  - [Sprint 5](Sprint-5)
 - [Actas de reunión](Actas)
 - [Gestión de riesgos](Riesgos)
 - [Guía de contribución](Contribucion)
@@ -65,8 +69,8 @@ Este proyecto desarrolla una aplicación que:
 
 ## Estado del proyecto
 
-- **Fase actual:** Sprint 4 — Desarrollo e implementación de lógica para la búsqueda de rutas sombreadas, simulación solar y corrección de bugs en la proyección de sombras.
-- **Última actualización:** 16/11/2026
+- **Fase actual:** Sprint 5 — Desarrollo e implementación de lógica para la búsqueda de rutas sombreadas, simulación solar y corrección de bugs en la proyección de sombras.
+- **Última actualización:** 23/11/2026
 
 ---
 
