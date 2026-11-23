@@ -1,16 +1,16 @@
 ## Sprint 5 - Planning  
 
 **Fechas**: 17/11/26 - 01/12/26  
-**Objetivo**: Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra, solucionar los errores de proyección gráfica 3D, conectar el sheeter con el backend, redactar la documentación de la API, y revisar, corregir y actualizar la gestión de riesgos del proyecto.
+**Objetivo**: Desarrollar el algoritmo de enrutamiento con pesos dinámicos basados en la proyección de sombras. Asimismo, se dotará al sistema de herramientas de consulta geoespacial y temporal (análisis estacional, filtrado por hora y evaluación por punto) para maximizar la precisión en la planificación de rutas.
 
 **HU seleccionadas**: HU-08, HU-09, HU-10, HU-13, HU-14, HU-15, HU-16  
 
 **Tareas**:  
-- [x] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
-- [x] Tarea 2 Conectar el sheeter con el backend - @Víctor
+- [x] Tarea 1 Implementar el análisis estacional de sombras y las consultas de sombra por punto y hora (HU-08, HU-09, HU-10) - @Min
+- [x] Tarea 2 Arreglar errores relacionados con el shader - @Víctor
 - [] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
-- [x] Tarea 4 Implementación de simulación solar (HU-06) - @Jose
-- [x] Tarea 5 Solucionar los errores de proyección gráfica 3D (completar HU-07) - @Galileo
+- [x] Tarea 4 Actualizar la documentación del proyecto e implementar la lógica de búsqueda de aparcamientos con sombra (HU-17) - @Jose
+- [x] Tarea 5 Actualizar la documentación del proyecto - @Galileo
 
 
 **Riesgos**: 
