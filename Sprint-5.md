@@ -3,7 +3,7 @@
 **Fechas**: 17/11/26 - 01/12/26  
 **Objetivo**: Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra, solucionar los errores de proyección gráfica 3D, conectar el sheeter con el backend, redactar la documentación de la API, y revisar, corregir y actualizar la gestión de riesgos del proyecto.
 
-**HU seleccionadas**: HU-06, HU-07, HU-13, HU-14, HU-15  
+**HU seleccionadas**: HU-08, HU-09, HU-10, HU-13, HU-14, HU-15, HU-16  
 
 **Tareas**:  
 - [x] Tarea 1 Revisar, corregir y actualizar la gestión de riesgos del proyecto - @Min
