@@ -331,7 +331,7 @@ Disminuye el contador de referencias de `model`. Si el bit más significativo de
 Parámetros:
 * `model`: El modelo cuyo contador de referencias se va a actualizar.
 
-> Utilizar mal esta función, junto con `decref` puede causar fugas de memoria o fallos de segmentación, entre otros.
+> Utilizar mal esta función, junto con `incref` puede causar fugas de memoria o fallos de segmentación, entre otros.
 
 > `model`, `model->vertices` y `model->triangles` deben ser punteros devueltos por `malloc`, `calloc` o `realloc`, y no haber sido previamente liberados. De no serlo,´ésta función tiene comportamiento indefinido (heredado de `free`) salvo que el bit más significativo de `model->refc` sea 1.
 
@@ -372,4 +372,4 @@ Parámetros:
 * `x`: La coordenada $x$.
 * `y`: La coordenada $y$.
 
-> Referencia robada: Está función actúa como si se llamase `decref`.
+> Referencia robada: Está función actúa como si se llamase a `decref`.
