@@ -273,4 +273,103 @@ Struct que contiene toda la información necesaria para guardar y recuperar la t
 typedef Vertex _Triangle[3];
 ```
 
-Lleva un triángulo guardando las **coordenadas** de sus vértices
+Lleva un triángulo guardando las **coordenadas** de sus vértices.
+
+### `setModule`
+```c
+void setModule(PyObject* _module);
+```
+
+Da valor a la variable global que contiene el módulo de Python definido en `shader.py`.
+
+Parámetros:
+* `_module`: El resultado de `PyImport_ImportModule("shader")` o equivalente.
+
+> Llamar a esta función con otro objecto de Python o `NULL` produce excepciones de Python más adelante. Si `_module` no es un objeto de Python, o éste es liberado, causa comportamiento indefinido.
+
+> Esta función debe ser llamada antes de llamar a algunas funciones del archivo.
+
+### `setTrimesh`
+```c
+void setTrimesh(PyObject* _module);
+```
+
+Da valor a la variable global que contiene el módulo de Python `trimesh`.
+
+Parámetros:
+* `_module`: El resultado de `PyImport_ImportModule("trimesh")` o equivalente.
+
+> Llamar a esta función con otro objecto de Python o `NULL` produce excepciones de Python más adelante. Si `_module` no es un objeto de Python, o éste es liberado, causa comportamiento indefinido.
+
+> Esta función debe ser llamada antes de llamar a algunas funciones del archivo.
+
+### `setMadridFilePath`
+```c
+void setMadridFilePath();
+```
+Inicializa la cadena que contiene el camino a los ficheros con los chunks. El camino está definido en el código y debe cambiarse si se mueven los archivos de sitio.
+
+> Esta función debe ser llamada antes de llamar a algunas funciones del archivo.
+
+### `incref`
+```c
+void incref(Model* model);
+```
+Aumenta el contador de referencias de `model`. Si el bit más significativo de `model->refc` es 1, no hace nada.
+
+Parámetros:
+* `model`: El modelo cuyo contador de referencias se va a actualizar.
+
+> Utilizar mal esta función, junto con `decref` puede causar fugas de memoria o fallos de segmentación, entre otros.
+
+### `decref`
+```c
+void decref(Model* model)
+```
+Disminuye el contador de referencias de `model`. Si el bit más significativo de `model->refc` es 1, no hace nada. Si después de ser disminuido alcanza el valor `0`, se libera la memoria.
+
+Parámetros:
+* `model`: El modelo cuyo contador de referencias se va a actualizar.
+
+> Utilizar mal esta función, junto con `decref` puede causar fugas de memoria o fallos de segmentación, entre otros.
+
+> `model`, `model->vertices` y `model->triangles` deben ser punteros devueltos por `malloc`, `calloc` o `realloc`, y no haber sido previamente liberados. De no serlo,´ésta función tiene comportamiento indefinido (heredado de `free`) salvo que el bit más significativo de `model->refc` sea 1.
+
+### `matches_model`
+```c
+int matches_model(CachedChunk* model, ushort x, ushort y);
+```
+
+Comprueba si las coordenadas de `model` son (`x`, `y`). 
+
+Parámetros:
+* `model`: Un puntero al struct que se quiere comparar.
+* `x`: La coordenada $x$ que se quiere comprobar, en coordenadas de tile.
+* `y`: La coordenada $y$ que se quiere comprobar, en coordenadas de tile.
+
+### `getCachedChunk`
+```c
+borrowed Model* getCachedChunk(ushort x, ushort y);
+```
+Devuelve un chunk con coordenadas (`x`, `y`). Devuelve `NULL` si ningún chunk tiene dichas coordenadas.
+
+Parámetros:
+* `x`: La coordenada $x$.
+* `y`: La coordenada $y$.
+
+> Referencia prestada: No se debe llamar a `decref` sobre el resultado de esta función a no ser que se haya llamado antes a `incref`.
+
+> Detalle de implementación: Si hay varios chunks con las coordenadas pedidas, se devuelve el último en entrar al caché.
+
+### `cacheChunk`
+```c
+void cacheChunk(stolen Model* model, ushort x, ushort y);
+```
+Guarda en caché el modelo `model` con coordenadas (`x`, `y`).
+
+Parámetros:
+* `model`: El modelo a guardar.
+* `x`: La coordenada $x$.
+* `y`: La coordenada $y$.
+
+> Referencia robada: Está función actúa como si se llamase `decref`.
