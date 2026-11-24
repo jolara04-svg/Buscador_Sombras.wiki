@@ -201,3 +201,76 @@ int isPythonInitialized(void);
 
 Devuelve verdadero (distinto de `0`) sii Python ha sido inicializado y se han importado todas las librerías correctamente. Devuelve falso (`0`) en cualquier otro caso
 
+# `shadowCalc.c` y `shadowCalc.h`
+
+### `uchar`
+```c
+typedef unsigned char uchar;
+```
+Alias para `unsigned char`. Se utiliza para las coordenadas en la textura.
+
+### `ushort`
+```c
+typedef unsigned short ushort;
+```
+Alias para `unsigned short`. Se utiliza para la parte entera de las coordenadas de las tiles.
+
+### `ulong`
+```c
+typedef unsigned long ulong;
+```
+Alias para `unsigned long`. Se utiliza para los índices de los vértices.
+
+### `Vertex`
+```c
+typedef float Vertex[3];
+```
+Lleva las coordenadas de un vértice.
+### `Trinagle`
+```c
+typedef ulong Triangle[3];
+```
+Contiene un triángulo llevando los **índices** de los vértices.
+### `Model`
+```c
+typedef struct{
+    size_t refc;
+    uint32_t vertex_count;
+    uint32_t triangle_count;
+    Vertex* vertices;
+    Triangle* triangles;
+}Model;
+```
+Representa el modelo 3D de un chunk. Sus atributos no deben tocarse, salvo durante la inicialización y `refc` en `incref` y `decref`.
+
+> Modificar `refc` fuera de `incref` y `decref` produce comportamiento indefinido de éstas.
+
+### `CachedChunk`
+```c
+typedef struct{
+    Model* model;
+    ushort x;
+    ushort y;
+}CachedChunk;
+```
+
+Struct que contiene toda la información necesaria para guardar y recuperar el chunk del caché.
+
+### `CachedTexture`
+```c
+typedef struct{
+    PyObject* surface;
+    ushort x;
+    ushort y;
+    double elev;
+    double azim;
+}CachedTexture;
+```
+Struct que contiene toda la información necesaria para guardar y recuperar la textura del caché.
+
+### `_Triangle`
+```c
+typedef Vertex _Triangle[3];
+```
+
+Lleva un triángulo guardando las **coordenadas** de sus vértices
