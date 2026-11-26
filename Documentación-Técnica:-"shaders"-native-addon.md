@@ -373,3 +373,107 @@ Parámetros:
 * `y`: La coordenada $y$.
 
 > Referencia robada: Está función actúa como si se llamase a `decref`.
+
+### `ModelCache_clear`
+```c
+void modelCache_clear(void);
+```
+Vacía el caché de chunks.
+
+### `matches_texture`
+```c
+int matches_texture(CachedTexture* surface, ushort x, ushort y, double elev, double azim);
+```
+Comprueba que las coordenadas de `surface` sean (`x`, ``y`) y que la posición del sol con la que fue calculada la dada por `elev` y `azim`
+
+Parámetros:
+* `surface`: Ptuntero a la textura que se quiere comprobar
+* `x`: Coordenada $x$, en coordenadas de tile.
+* `y`: Coordenada $y$, en coordenadas de tile.
+* `elev`: La elevación solar, en grados.
+* `azim`: El azimut solar, en grados.
+
+> Presta atención a las unidades.
+
+### `getCachedTexture`
+```c
+borrowed PyObject* getCachedTexture(ushort x, ushort y, double elev, double azim);
+```
+
+Devuelve una textura asociada a la tile (`x`, `y`) y a la posición solar dada por `elev` y `azim`. Devuelve `NULL` si no se encuentra una textura que cumpla los requisitos.
+
+Parámetros:
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
+* `elev`: La elevación solar, en grados.
+* `azim`: El azimut solar, en grados.
+
+> Referencia prestada: No se debe llamar a `Py_DECREF` sobre el resultado de esta función a no ser que se haya llamado antes a `Py_INCREF`.
+
+> Detalle de implementación: Si hay varios chunks con las coordenadas pedidas, se devuelve el último en entrar al caché.
+
+> Presta atención a las unidades.
+
+### `textureCache_clear`
+```c
+void textureCache_clear(void);
+```
+Vacía el caché de texturas.
+
+### `cacheTexture`
+```c
+void cacheTexture(stolen PyObject* surface, ushort x, ushort y, double elev, double azim);
+```
+Guarda en caché la textura `texture` con coordenadas (`x`, `y`) y posición solar dada por `elev` y `azim`.
+
+Parámetros:
+* `surface`: La textura a guardar.
+* `x`: La coordenada $x$.
+* `y`: La coordenada $y$.
+* `elev`: La elevación solar, en grados.
+* `azim`: El azimut solar, en grados.
+
+> Referencia robada: Está función actúa como si se llamase a `Py_DECREF`.
+
+> Presta atención a las unidades.
+
+### `latLonToTile`
+```c
+void latLonToTile(double lon, double lat, double* x, double* y)
+```
+Convierte las coordenadas `lat`N `lon`E a coordenadas le tile (`x`, `y`)
+
+Parámetros:
+* `lon`: Longitud, en grados.
+* `lat`: Latitud, en grados.
+* `x`: Dirección de memoria en la que se guardará `x`.
+* `y`: Dirección de memoria en la que se guardará `y`.
+
+> `x` e `y` deben ser punteros a `double` válidos y distintos.
+
+> Presta mucha atención al orden de los parámetros y a las unidades.
+
+### `getMatrix`
+```c
+PyObject* getMatrix(double elev, double azim);
+```
+Calcula la matriz de la proyección que clacula las sombras cuando la elevación solar es `elev` y el azimut `azim`, como un array de NumPy.
+
+Parámetros:
+* `elev`: La elevación solar, en radianes.
+* `azim`: El azimut solar, en radianes.
+
+### `getLength`
+```c
+size_t getLength(PyObject* array);
+````
+
+Devuelve la longitud de un array de NumPy o similar, `array`.
+
+Parámetros:
+* `array`: El array de NumPy o similar cuya longitud se puede calcular.
+
+> Detalle de implementación: Es suficiente con que:
+> 1. `array` tnega el atributo `shape`.
+> 2. `array.shape` sea una tupla no vacía.
+> 3. `array.shape[0]` sea un `PyLong` (`ìnt` de Python).
