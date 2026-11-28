@@ -354,8 +354,8 @@ borrowed Model* getCachedChunk(ushort x, ushort y);
 Devuelve un chunk con coordenadas (`x`, `y`). Devuelve `NULL` si ningún chunk tiene dichas coordenadas.
 
 Parámetros:
-* `x`: La coordenada $x$.
-* `y`: La coordenada $y$.
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
 
 > Referencia prestada: No se debe llamar a `decref` sobre el resultado de esta función a no ser que se haya llamado antes a `incref`.
 
@@ -369,8 +369,8 @@ Guarda en caché el modelo `model` con coordenadas (`x`, `y`).
 
 Parámetros:
 * `model`: El modelo a guardar.
-* `x`: La coordenada $x$.
-* `y`: La coordenada $y$.
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
 
 > Referencia robada: Está función actúa como si se llamase a `decref`.
 
@@ -428,8 +428,8 @@ Guarda en caché la textura `texture` con coordenadas (`x`, `y`) y posición sol
 
 Parámetros:
 * `surface`: La textura a guardar.
-* `x`: La coordenada $x$.
-* `y`: La coordenada $y$.
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
 * `elev`: La elevación solar, en grados.
 * `azim`: El azimut solar, en grados.
 
@@ -477,3 +477,171 @@ Parámetros:
 > 1. `array` tnega el atributo `shape`.
 > 2. `array.shape` sea una tupla no vacía.
 > 3. `array.shape[0]` sea un `PyLong` (`ìnt` de Python).
+
+### `reserve`
+```c
+int reserve(Model* model, PyObject* list);
+```
+Reserva la memoria necesaria para almacenar los vértices del modelo `list` en `model`. Guarda dichos punteros en `model->vertices` y `model->triangles`. Devuelve `0` ante un éxito y `-1` ante un fracaso.
+
+Parámetros:
+* `model`: El struct `Model` en el que se guardará el modelo. La memoria para dicho struct no se reserva.
+* `list`: El modelo que se va a guardar. Debe ser un iterable tal que cada uno de sus elementos tenga atributos `vertices` y `faces`, que a su vez deben poderse pasar a `getLength`.
+
+> Esta función no libera los contenidos previos de `model->vertices` y `model->triangles`, pero sí sobreescribe los punteros.
+
+### `copyTriangles`
+```c
+size_t copyTriangles(Triangle* dest, PyObject* src, size_t start, size_t offset);
+```
+
+Copia los triángulos de `src` a `dest`, empezando en `dest[start]`. A los índices de los vértices se les suma ´offset´. Devuelve la cantidad de datos escritos. Devuelve `-1` si falla.
+
+Parámetros:
+* `dest`: El array en el que se copian los datos.
+* `src`: La fuente de los datos. Debe poder pasarse a `getLength` y haber implementado `__getitem__`.
+* `start`: El índice en el que se empieza a escribir en `dest`.
+* `offset`: La constante que se suma a los índices de los vértices.
+
+> Se debe garantizar que `dest` apunta a un array lo suficientemente largo como para poder escribirlo todo.
+
+### `copyVertices`
+```c
+size_t copyTriangles(Vertex* dest, PyObject* src, size_t start);
+```
+
+Copia los vértices de `src` a `dest`, empezando en `dest[start]`. Devuelve la cantidad de datos escritos. Devuelve `-1` si falla.
+
+Parámetros:
+* `dest`: El array en el que se copian los datos.
+* `src`: La fuente de los datos. Debe poder pasarse a `getLength` y haber implementado `__getitem__`.
+* `start`: El índice en el que se empieza a escribir en `dest`
+
+> Se debe garantizar que `dest` apunta a un array lo suficientemente largo como para poder escribirlo todo. 
+
+### `populate`
+```c
+int populate(Model* model, PyObject* list);
+```
+
+Copia el modelo de `list` en `model`. Devuelve `0` en éxito y `-1` en caso de error.
+
+Parámetros:
+* `model`: El struct model en el que se copia el modelo.
+* `list`: El modelo que se va a guardar. Debe ser un iterable tal que cada uno de sus elementos tenga atributos `vertices` y `faces`, que a su vez deben poderse pasar a `getLength`.
+
+> `model->vertices` y `model->triangles` deben apuntar a arrays lo suficientemente grandes como para copiar los datos.
+
+> Se garantiza que algo de la forma
+> ```c
+> if(reserve(model, list)){
+>   //Cleanup
+> }
+> else
+>   populate(model, list);
+> ```
+> es seguro mientras `model` y `list` cumplan las condiciones para llamar a `reserve`, no se modifiquen entre las llamadas y se traten los errores de `reserve` antes de llamar a `populate`.
+
+### `newModel`
+```c
+Model* newModel(borrowed PyObject* mesh);
+```
+
+Devuelve un nuevo modelo, copiado de mesh. Devuelve `NULL` ante un fracaso.
+
+Parámetros:
+* `mesh`: La malla que se quiere copiar. Debe ser del tipo `Trimesh.Trimesh`.
+
+### `loadModel`
+```c
+const borrowed Model* loadModel(ushort x, ushort y);
+```
+Carga el modelo con coordenadas (`x`, `y`) y lo guarda en caché. Si no existe el archivo, guarda y devuelve un modelo vacío (`&EMPTY`). En caso de error, devuelve `NULL`.
+
+Parámetros:
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
+
+> Referencia prestada: No se debe llamar a `decref` sobre el resultado de esta función a no ser que se haya llamado antes a `incref`.
+
+### `getModel`
+```c
+const borrowed Model* getModel(ushort x, ushort y);
+```
+Devuelve un modelo con coordenadas (`x`, `y`) del caché. Si no encuentra tal modelo, carga uno, lo guarda en caché y lo devuelve.
+
+> Referencia prestada: No se debe llamar a `decref` sobre el resultado de esta función a no ser que se haya llamado antes a `incref`.
+
+### `copyArray`
+```c
+PyObject* copyArray(Model* models[DIAMETER][DIAMETER]);
+```
+Copia la matriz con los modelos a un nuevo array de NumPy, en el formato necesario para llamar a `getShadeAt`.
+
+Parámteros:
+* `models`: La matriz con los modelos que se quieren copiar.
+
+### `getModelMatrix`
+```c
+int getModelMatrix(Model* model[DIAMETER][DIAMETER], ushort x, ushort y);
+```
+Rellena la matriz `model` con los modelos entorno a (`x`, `y`). Crea una neva referencia a los contenidos de `model`. Devuelve `0` en éxito y `-1` en fracaso.
+
+Parámetros:
+* `model`: La matriz en la que se guardan los modelos.
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
+
+> Esta función no disminuye los contadores de referencias de los contenidos de `model`, pero sí que sobreescribe los punteros.
+
+> Los contenidos de `model` después de llamar a esta función son referencias nuevas, exepto en caso de error.
+
+### `newTexture`
+```c
+borrowed PyObject* newTexture(ushort x, ushort y, double elev, double azim, PyObject* matrix);
+```
+Crea una nueva textura asociada a las coordenadas (`x`, `y`) y a la posición solar dada por `elev` y `azim`, usando `matrix` como matriz de proyección. Guarda la textura en caché y la devuelve. Devuelve `NULL` en caso de error.
+
+Parámetros:
+* `x`: La coordenada $x$, en coordenadas de tile.
+* `y`: La coordenada $y$, en coordenadas de tile.
+* `elev`: La elevación solar, en grados.
+* `azim`: El azimut solar, en grados.
+
+> `matrix` debe ser el resultado de llamar a `getMatrix(elev, azim)` o equivalente. No se garantiza la corrección del resultado en caso contrario.
+
+> Referencia prestada: No se debe llamar a `Py_DECREF` sobre el resultado de esta función a no ser que se haya llamado antes a `Py_INCREF`.
+
+### `getTexture`
+```c
+borrowed PyObject* getTexture(ushort x, ushort y, double elev, double azim, PyObject* matrix);
+```
+Devuelve una textura asociada a las coordenadas (`x`, `y`) y a la posición solar dada por `elev` y `azim`. La devuelve del caché si es posible. Si no, la crea utilizando `matrix` como matriz de proyección. Devuelve `NULL` en caso de error.
+
+> `matrix` debe ser el resultado de llamar a `getMatrix(elev, azim)` o equivalente. No se garantiza la corrección del resultado en caso contrario.
+
+> Referencia prestada: No se debe llamar a `Py_DECREF` sobre el resultado de esta función a no ser que se haya llamado antes a `Py_INCREF`.
+
+### `getShade`
+```c
+double getShade(double lon1, double lat1, double lon2, double lat2, double elev, double azim, size_t samples)
+```
+Devuelve la fracción del segmento que está sombreada, tomando `samples+1` muestras. Devuelve `-1.0` en caso de error.
+
+Parámetros:
+* `lon1`: Longitud del primer extremo del segmento, en grados
+* `lat1`: Latitud del primer extremo de segmento, en grados
+* `lon1`: Longitud del segundo extremo del segmento, en grados
+* `lat1`: Latitud del segundo extremo de segmento, en grados
+* `elev`: Elevación solar, en grados
+* `azim`: Acimut solar, en grados
+* `samples`: El número de muestras menos uno.
+
+### `initializeNumPy`
+```c
+void* initializeNumPy();
+```
+
+Importa NumPy y lo devuelve. Devuelve `NULL` en caso de error.
+
+> Referencia prestada: No se debe llamar a `Py_DECREF` sobre el resultado de esta función a no ser que se haya llamado antes a `Py_INCREF`.
