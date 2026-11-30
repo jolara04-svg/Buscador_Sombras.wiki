@@ -36,12 +36,12 @@ La matriz siguiente conserva la evaluación local registrada en el Planning. Sus
 
 ## Cambios de alcance registrados
 
-La Tarea 4 incluye HU-17 y HU-06, aunque ninguna estaba en la selección inicial de HU. La documentación no registra la fecha real, la motivación ni la aprobación del cambio. La discrepancia queda identificada en esta actualización del 30/11/2026, no como fecha del cambio. Completar esos datos en la Review y decidir si se aceptan como trabajo del sprint o se trasladan.
+La Tarea 4 incluye HU-17 y HU-06, aunque ninguna estaba en la selección inicial de HU. En el caso particular de la HU-06, el alcance real de esta iteración se limitó a la corrección de un par de bugs (como el reinicio de los estados de tiempo y la fluidez de los frames), ya que el núcleo de la funcionalidad había sido desarrollado en fases previas. La documentación no registra la fecha real, la motivación ni la aprobación de este cambio de alcance. La discrepancia queda identificada en esta actualización del 30/11/2026, no como fecha del cambio. Completar esos datos en la Review y decidir si se aceptan como trabajo del sprint o se trasladan. 
 
 | HU añadida a una tarea | Evidencia actual | Pendiente para la Review |
 |---|---|---|
 | HU-17 | Incluida en Tarea 4, marcada como completada en el Planning | Registrar fecha/motivo/aprobación, prueba de sombra real y decisión de aceptación. |
-| HU-06 | Incluida en Tarea 4, marcada como completada en el Planning | Registrar fecha/motivo/aprobación y resultado de la simulación con fecha y zona horaria. |
+| HU-06 | Incluida en Tarea 4. Solo se realizaron correcciones de bugs (reinicio del estado y duración de la animación); el desarrollo base ya existía. | Registrar fecha/motivo/aprobación y evidenciar el cierre de los bugs corregidos (p. ej., prueba de la simulación con fecha y zona horaria). |
 
 ## Sprint 5 - Review
 
