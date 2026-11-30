@@ -1,59 +1,44 @@
 # SombrApp
 
-Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la exposición solar, y a conductores a localizar aparcamiento con la mayor sombra posible cerca de las facultades de la UCM durante sus estancias.
+Aplicación que ayuda a peatones y ciclistas a encontrar rutas con menor exposición solar, y a conductores a localizar aparcamiento con sombra cerca de las facultades de la UCM. Las predicciones dependen de la precisión del cálculo y de la cobertura disponible. Las zonas sin datos deben identificarse como desconocidas.
 
-**Asignatura:** Ingeniería del Software I — UCM — Curso 2026/27  
-**Equipo:** Galileo García Herraiz, Min Guan, José Manuel Lara Domenech, Víctor Sánchez Romero, Ouyang Zhou Zhou   
-**Repositorio:** [enlace al repo](https://github.com/jolara04-svg/Buscador_Sombras)  
-**Tablero:** [enlace a projects](https://github.com/users/jolara04-svg/projects/2)  
-**Issues:** [enlace a issues](https://github.com/jolara04-svg/Buscador_Sombras/issues)  
-**README:** [enlace al README](https://github.com/jolara04-svg/Buscador_Sombras#readme)
+**Asignatura:** Ingeniería del Software I - UCM - Curso 2026/27<br>
+**Equipo:** Galileo García Herraiz, Min Guan, José Manuel Lara Domenech, Víctor Sánchez Romero, Ouyang Zhou Zhou<br>
+**Repositorio:** [Buscador_Sombras](https://github.com/jolara04-svg/Buscador_Sombras)<br>
+**Tablero:** [GitHub Projects](https://github.com/users/jolara04-svg/projects/2)<br>
+**Issues:** [Issues del repositorio](https://github.com/jolara04-svg/Buscador_Sombras/issues)<br>
+**README:** [README del proyecto](https://github.com/jolara04-svg/Buscador_Sombras#readme)
 
 ---
 
 ## Descripción
 
-Este proyecto desarrolla una aplicación que:
+- Calcula rutas para peatones y ciclistas teniendo en cuenta la exposición solar y los datos disponibles.
+- Incluye una consulta de lugares y una API de aparcamientos. La disponibilidad de plazas está pendiente de validación con datos de ocupación.
+- Visualiza el campus en 2D/3D y ofrece herramientas de simulación solar. La consulta de sombra por punto requiere cobertura geométrica conectada.
 
-- Calcula rutas para peatones y ciclistas maximizando la sombra recibida.
-- Ayuda a conductores a encontrar aparcamiento con sombra cerca de la UCM.
-- Visualiza el campus en 2D/3D con simulación solar y de sombras.
+## Estructura de la wiki
 
----
-
-## Estructura de la Wiki
-
-- [Backlog de producto](Backlog-de-producto): todas las Historias de Usuario (HU) con prioridad, tamaño y criterios de aceptación.
-- [Plantilla de HU](Plantilla-HU): formato común para redactar historias.
-- [Plantilla de Sprint](Plantilla-Sprint): formato común para anotar sprints.
-- [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
-- [Sprint 2](Sprint-2): planning, review, retrospectiva y reflexión.
-- [Sprint 3](Sprint-3): planning, review, retrospectiva y reflexión.
-- [Sprint 4](Sprint-4): planning, review, retrospectiva y reflexión.
-- [Sprint 5](Sprint-5): planning, review, retrospectiva y reflexión.
-- [Reflexión final](Reflexión-final):  ...
-
----
+- [Backlog de producto](Backlog-de-producto): historias, prioridades, tallas, planificación e issues.
+- [Historias de usuario](Historias-de-usuario): fichas y criterios de aceptación.
+- [Plantilla de HU](Plantilla-HU) y [Plantilla de Sprint](Plantilla-Sprint).
+- [Definition of Done](Definition-of-Done): evidencia necesaria para aceptar una historia.
+- [Registro de riesgos](Riesgos): riesgos activos, contingencias y seguimiento.
+- [Documentación de funciones y API](Documentación-Técnica:-Clasificación-de-Funciones-y-API).
+- [Documentación del addon nativo de sombras](Documentación-Técnica:-%22shaders%22-native-addon).
+- [Sprint 1](Sprint-1), [Sprint 2](Sprint-2), [Sprint 3](Sprint-3), [Sprint 4](Sprint-4) y [Sprint 5](Sprint-5).
+- [Reflexión final](Reflexión-final), marcada como borrador hasta el cierre de Sprint 5.
 
 ## Enlaces rápidos
 
 - [Backlog de producto](Backlog-de-producto)
 - [Historias de usuario](Historias-de-usuario)
-- Sprints
-  - [Sprint 1](Sprint-1)
-  - [Sprint 2](Sprint-2)
-  - [Sprint 3](Sprint-3)
-  - [Sprint 4](Sprint-4)
-  - [Sprint 5](Sprint-5)
-- [Actas de reunión](Actas)
-- [Gestión de riesgos](Riesgos)
-- [Guía de contribución](Contribucion)
-- [Instalación y puesta en marcha](Instalacion)
-- [Uso de IA](Uso-de-IA)
+- [Registro de riesgos](Riesgos)
+- [Definition of Done](Definition-of-Done)
+- [Instalación y pruebas](https://github.com/jolara04-svg/Buscador_Sombras#readme)
+- [Issues](https://github.com/jolara04-svg/Buscador_Sombras/issues)
 
-> A medida que avance el proyecto, se irán añadiendo más páginas.
-
----
+> Se han retirado los enlaces a Actas, Contribución, Instalación y Uso de IA porque esas páginas no están presentes en esta copia de la wiki. Añadirlos de nuevo cuando existan páginas con contenido.
 
 ## Equipo y roles
 
@@ -65,24 +50,19 @@ Este proyecto desarrolla una aplicación que:
 | José Manuel Lara Domenech | Desarrollador | [@jolara04-svg](https://github.com/jolara04-svg) |
 | Víctor Sánchez Romero | Desarrollador | [@visanc11](https://github.com/visanc11) |
 
----
-
 ## Estado del proyecto
 
-- **Fase actual:** Sprint 5 — Desarrollo e implementación de lógica para la búsqueda de rutas sombreadas, simulación solar y corrección de bugs en la proyección de sombras.
-- **Última actualización:** 23/11/2026
-
----
+- **Fase actual:** Sprint 5, en curso del 17/11/2026 al 01/12/2026.
+- **Última actualización documental:** 30/11/2026.
+- **Criterio de estado:** una issue cerrada no equivale automáticamente a una HU aceptada. Consultar backlog, evidencia de Review y DoD.
 
 ## Convenciones
 
 - **Idioma:** español.
-- **Formato de HU:** `Como [usuario], quiero [acción], para [beneficio]`.
+- **Formato de HU:** Como [usuario], quiero [acción], para [beneficio].
 - **Prioridad:** Alta / Media / Baja.
 - **Tamaño:** S / M / L / XL.
-- **Etiquetas en issues:** `HU`, `task`, `bug`, `doc`, `sprint-1`, etc.
-- **Milestones:** uno por sprint (`Sprint 1`, `Sprint 2`, `Sprint 3`).
+- **Riesgos:** usar IDs permanentes `RSK-NN` de la página [Riesgos](Riesgos).
+- **Evidencia de cierre:** versión integrada, criterio probado, entorno, resultado y responsable de aceptación.
 
----
-
-*Esta wiki se actualiza al final de cada sprint.*
+*Actualizar el estado del backlog en cada Review y no cerrar Sprint 5 antes de su fecha de fin.*

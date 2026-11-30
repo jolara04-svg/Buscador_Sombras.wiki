@@ -1,48 +1,58 @@
-En este proyecto hemos buscado implementar código autodescriptivo. No obstante, dado que la lógica de algunas funcionalidades no es trivial, se ha documentado de manera que facilite el mantenimiento y comprensión por compañeros que no lo hayan escrito.
+# Documentación técnica: funciones y API
 
-## 1. Funciones Críticas (Prioridad Alta)
-*Funciones con lógica matemática compleja, algoritmos espaciales, procesamiento de datos o núcleo de la aplicación.*
+Esta página describe la implementación del código suministrado en `Buscador_Sombras/`. Es una referencia del estado del código inspeccionado, no una declaración de que todas las funciones estén validadas para producción. Los hallazgos marcados como limitación deben seguirse en el [backlog técnico](Backlog-de-producto) y el [registro de riesgos](Riesgos).
 
-| Elemento | Archivo | Parámetros | Razón para Documentar |
-| :--- | :--- | :--- | :--- |
-| `calculateSunPosition()` | `mobile-app/src/app/index.tsx` | `date: Date`, `latitude: number`, `longitude: number` | Núcleo matemático. Implementa cálculos astronómicos (Fecha Juliana, oblicuidad de la eclíptica, acimut y elevación solar). |
-| `latLonToTile()` | `backend/server.js` | `lat: number`, `lon: number`, `zoom?: number` | Algoritmo de proyección Web Mercator que traduce coordenadas geográficas reales a teselas (X, Y, Z). |
-| `chunkExiste()` | `backend/server.js` | `x: number`, `y: number` | Lógica de validación espacial contra el manifiesto (`manifest.json`) para verificar la existencia de edificios 3D. |
-| `extraerLugaresMadrid()` | `backend/extract-places.js` | Ninguno | Script ETL geoespacial que consulta Overpass API (OSM), filtra, deduplica y genera el catálogo `places.json`. |
-| `ShadowMap` | `mobile-app/src/components/ShadowMap.tsx` | `chunkURL`, `azimuth`, `elevation`, `initialLat`, `initialLon` (Props) | Componente core que superpone la capa de proyección de sombras solares sobre los edificios. |
-| `ChunkStream` | `mobile-app/src/components/chunk-stream.ts` | `chunkUrl: string`, `onUpdate` (Constructor) | Gestor de streaming y carga progresiva de chunks 3D adyacentes al explorar el mapa. |
-| `getMapGesture()` | `mobile-app/src/components/map-gesture.ts` | `previous`, `current` | Procesador de gestos táctiles y de movimiento para la navegación y zoom en la vista 3D. |
-| `mercator()`, `chunkReference()` | `mobile-app/src/components/shadow-map-projection.ts` | Coordenadas, URLs, niveles de zoom | Utilidades de conversión geométrica y cálculo espacial para proyecciones de mapas y sombras. |
-| `applyMaterials()` | `mobile-app/src/components/shaderMaterials.ts` | Materiales y mallas 3D | Aplicación de materiales y shaders gráficos avanzados sobre modelos 3D. |
-| `applyGesture()` | `mobile-app/src/components/location-chunk-viewer.tsx` | `touches`, `rotate` | Controlador gestual multitáctil para la navegación orbital y zoom ortográfico en el visor 3D. |
-| `handleTextChange()` | `mobile-app/src/app/index.tsx` | `text: string` | Control asíncrono (Debounce) para optimizar el autocompletado de búsquedas y evitar saturar el backend. |
+## Arquitectura relevante
 
----
+- **Cliente móvil/web:** `mobile-app/src/app/index.tsx` coordina pantallas y estado. `mobile-app/src/components/location-chunk-viewer.tsx` administra el visor 3D y sus frames WebGL. `ShadowMap.tsx` es la variante nativa y `ShadowMap.web.tsx` la variante web.
+- **API Node/Express:** `backend/server.js` sirve manifests, teselas, búsqueda y aparcamientos. `backend/routing/routes.cjs` registra `POST /api/routes` y delega el cálculo al proceso worker.
+- **Motor de rutas:** `backend/routing/route-service.mjs` distingue contratos por nodos de los contratos por coordenadas. `coordinate-routes.mjs` calcula las rutas `fastest` y `shade` con grafos `local` o `campus`.
+- **Addon de sombras:** `backend/shaders/` expone el addon Node/C++ y delega el render a Python, pygame y OpenGL.
+- **Datos:** `backend/madrid_chunks/` y `backend/madrid_trees/` publican manifests separados. `backend/experiments/shadow-routing/data/` contiene grafos de demostración y campus.
 
-## 2. Endpoints / API (Prioridad Alta)
-*Rutas del backend expuestas para la comunicación cliente-servidor.*
+## Funciones críticas
 
-| Endpoint / Ruta | Archivo | Parámetros y Descripción |
-| :--- | :--- | :--- |
-| `GET /manifest` | `backend/server.js` | **Parámetros**: Ninguno.<br>**Descripción**: Devuelve el manifiesto JSON con la estructura de teselas 3D. |
-| `GET /api/search` | `backend/server.js` | **Parámetros**: `q` (string).<br>**Descripción**: Búsqueda difusa (fuzzy search con Fuse.js) que devuelve hasta 10 coincidencias de lugares. |
-| `GET /chunk` | `backend/server.js` | **Parámetros**: `lat` (number), `lon` (number).<br>**Descripción**: Convierte coordenadas a tesela Mercator y sirve el archivo `.glb` binario. |
-| `GET /tiles/:z/:x/:y.glb` | `backend/server.js` | **Parámetros**: `:z`, `:x`, `:y` (números).<br>**Descripción**: Servidor directo de chunks 3D utilizando índices de tesela exactos. |
+| Elemento | Archivo | Responsabilidad y límites actuales |
+|---|---|---|
+| `calculateSunPosition()` | `mobile-app/src/components/point-shadow-query.ts` | Calcula elevación y azimut con una fórmula solar simplificada. Usa `Date.getHours()` y `Date.getFullYear()` locales. El cálculo no normaliza explícitamente el instante a UTC ni corrige la longitud y zona horaria. Validar frente a una referencia antes de usarlo como dato de precisión. |
+| `buildShadowTimeline()` | `mobile-app/src/components/point-shadow-query.ts` | Muestrea el día en intervalos y agrupa sol/sombra. El llamador de HU-09 en `app/index.tsx` no proporciona `isShadowed`, por lo que durante el día clasifica según altura solar y no según edificios/árboles. Debe mostrar desconocido hasta conectar geometría. |
+| `buildRouteRequest()`, `fetchRoute()` | `mobile-app/src/components/route-api.ts` | Valida origen/destino, fecha y hora, genera el instante ISO y la posición solar, y envía la solicitud a `/api/routes`. La velocidad por defecto es 1,4 m/s y `shadePreference` está en `[0,1]`. |
+| `createCoordinateRouteService()` | `backend/routing/coordinate-routes.mjs` | Ajusta puntos a la red peatonal, calcula duración, distancia y exposición. Los tramos sin datos tienen coste desconocido, no se presumen al sol. Devuelve 422 si no hay recorrido sombreable suficiente. |
+| `evaluateVictorExposure()` | `backend/routing/victor-adapter.mjs` | Consulta el addon en subtramos de hasta 16 m, comprueba cobertura y separa metros de sombra, sol y cobertura desconocida. Convierte grados HTTP a la convención angular interna del addon. |
+| `latLonToTile()` | `backend/server.js` | Convierte latitud/longitud a índices Web Mercator en zoom 16. |
+| `chunkExiste()`, `sendChunk()` | `backend/server.js` | Comprueban el manifest de la capa y sirven el GLB solo si existe y la coordenada de tile es válida. |
+| `extraerLugaresMadrid()` | `backend/extract-places.js` | ETL de lugares OSM que genera el catálogo local `places.json`. Overpass se usa en la extracción, no para cada búsqueda de la aplicación. |
+| `BACKEND_URL`, `getChunkUrl()` | `mobile-app/src/constants/backend.ts` | Resuelven URL por `EXPO_PUBLIC_BACKEND_URL`, Android emulator o localhost. Las peticiones de parking en `app/index.tsx` no siguen esta constante y usan `http://localhost:3000`. |
+| `ShadowMap` | `mobile-app/src/components/ShadowMap.tsx` | Variante nativa con GLView/Three.js. En el código inspeccionado devuelve `<div>` y no usa el ciclo de render de forma equivalente al visor nativo. No considerar validada para Android/iOS. |
+| `ShadowMap` web | `mobile-app/src/components/ShadowMap.web.tsx` | Variante web con viewport, carga de tiles y manifiestos. Mantenerla separada de las limitaciones de la variante nativa. |
 
----
+## API HTTP del backend
 
+Servidor de `backend/server.js`, por defecto en el puerto fijo `3000`. Las pruebas usan `TEST_PORT` mediante `test/server-launcher.js`, no es una configuración de puerto de producción. En el código inspeccionado `cors()` permite cualquier origen y no se configura autenticación. No desplegar sin revisar CORS, puerto y protección de endpoints de escritura.
 
-## 3. Funciones y Hooks de Utilidad (Prioridad Media)
-*Funciones auxiliares, formateo y utilidades compartidas.*
+| Método y ruta | Parámetros / contrato | Respuesta y errores relevantes |
+|---|---|---|
+| `GET /manifest` | Sin parámetros. | Manifest de edificios. |
+| `GET /manifest/:layer` | `layer`: `buildings` o `trees`. | Manifest de la capa. `400` para otra capa. |
+| `GET /chunk` | Query `lat`, `lon`; `layer` opcional, por defecto `buildings`. | Sirve GLB. `400` para coordenadas/capa inválidas, `404` si falta la tesela. |
+| `GET /tiles/:z/:x/:y.glb` | Índices de tesela, edificios. | GLB con MIME `model/gltf-binary`; `404` si no existe o no es zoom 16. |
+| `GET /tiles/:layer/:z/:x/:y.glb` | Capa `buildings` o `trees` e índices de tesela. | GLB de esa capa; `400` para capa inválida, `404` para tesela inexistente. |
+| `GET /api/search?q=...` | Texto `q`. | Hasta diez coincidencias Fuse.js. Query vacía devuelve `[]`. |
+| `GET /api/parkings` | Query `lat`, `lon`, `radius` opcional (por defecto 500 m), `hora` opcional (`HH` o `HH:MM`). | Hasta 30 aparcamientos ordenados por distancia. Incluye `id`, `nombre`, `lat`, `lon`, `distancia`, `probabilidad` y `franjaHoraria`. `probabilidad` es una heurística `max(0, 1 - contador/50)` derivada de solicitudes, no una probabilidad calibrada de ocupación. `lat/lon` inválidos dan `400`. `radius` no tiene validación explícita. |
+| `POST /api/parkings/:id/request` | `id` en ruta, `hora` opcional en query. No requiere cuerpo. | Incrementa el contador por hora, escribe `parking_stats.json` sincrónicamente y devuelve `{success, hora, contadorActual}`. El código acepta IDs arbitrarios y no valida que correspondan a un parking real. |
+| `POST /api/routes` | JSON de coordenadas: `origin`, `destination`, `graph` (`local`/`campus`), `mode` (`fastest`/`shade`), `at` ISO con zona, `speedMps`, `shadePreference` `[0,1]`, `sun` con elevación/azimut en grados. También se conserva un contrato legado por nodos. Cuerpo máximo 16 KB. | `200` con geometría, distancia, duración y exposición; `400` para entrada inválida; `422` para ruta sin conexión/cobertura suficiente; `503` si el worker nativo está ocupado o falla. El timeout por defecto del cliente nativo es 120 s. |
 
-| Elemento | Archivo | Parámetros | Razón |
-| :--- | :--- | :--- | :--- |
-| `truncarA6Decimales()` | `mobile-app/src/app/index.tsx` | `valor: string \| number` | Formateador auxiliar para limitar la visualización de coordenadas a 6 decimales. |
-| `determinarTipo()` | `backend/extract-places.js` | `tags: object` | Clasificador de etiquetas OSM para asignar categorías legibles en español (Calle, Parque, etc.). |
-| `getChunkUrl()` | `mobile-app/src/constants/backend.ts` | `latitude: number`, `longitude: number` | Generador de URLs que adapta el host según la plataforma. |
-| `updateOrbitCamera()` | `mobile-app/src/components/location-chunk-viewer.tsx` | `camera`, `orbit`, `aspect` | Actualiza la matriz de proyección y posición de la cámara ortográfica en Three.js. |
-| `useMapaEstado()` | `mobile-app/src/hooks/useMapaEstado.ts` | Ninguno | Hook personalizado que centraliza y gestiona el estado global del mapa. |
-| `useTheme()`, `useColorScheme()` | `mobile-app/src/hooks/` | Ninguno | Proveedores de esquemas de color y temas visuales para la interfaz. |
-| `Colors`, `Fonts`, `Spacing` | `mobile-app/src/constants/theme.ts` | Ninguno (Objetos) | Sistema de diseño, paleta de colores, tipografías y espaciados globales. |
-| `AppTabs` | `mobile-app/src/components/app-tabs.tsx` | Ninguno (Props) | Barra de navegación por pestañas de la aplicación (nativo y web). |
-| `BACKEND_URL` | `mobile-app/src/constants/backend.ts` | Ninguno (Constante) | Dirección base del servidor backend adaptada dinámicamente según la plataforma. |
+### Límites de la API que deben mostrarse al usuario
+
+- El grafo y los chunks no cubren toda la ciudad. Una ruta `422` o los tramos `unknown` indican falta de datos, no que la zona esté expuesta al sol.
+- El cliente nativo mantiene una petición pendiente y rechaza concurrencia con `503`. La cancelación de la petición HTTP del cliente no garantiza detener el proceso worker.
+- Las capas edificios/árboles existen en manifests distintos. La interfaz de pesos no prueba que cada fuente esté conectada al cálculo de rutas.
+- La API de aparcamientos devuelve `franjaHoraria`, pero su indicador de disponibilidad es sintético. No presentarlo como probabilidad fiable.
+
+## Pruebas y documentación relacionada
+
+- Backend: `cd backend && npm test`.
+- App: `cd mobile-app && npm test`.
+- Comprobación HTTP que requiere addon compilado, Python/OpenGL y datos locales: `cd backend && npm run routes:check`.
+- La instantánea de código contiene suites en `backend/test/` y `mobile-app/tests/`. Una suite que exista no demuestra que haya pasado en el entorno de entrega. Registrar el comando y resultado en la Review según la [Definition of Done](Definition-of-Done).
+- Para instalación y configuración, consultar el [README del repositorio](https://github.com/jolara04-svg/Buscador_Sombras#readme). Ese README debe sincronizar sus cifras y pasos con el código actual.

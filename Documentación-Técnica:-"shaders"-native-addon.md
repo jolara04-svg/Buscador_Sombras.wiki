@@ -1,3 +1,14 @@
+# Addon nativo de sombras
+
+Este documento describe `backend/shaders/` en el código suministrado. El addon exporta `initialize`, `isInitialized`, `debug_renderCube` y `getShadow`. `getShadow` recibe longitud/latitud en grados y ángulos solares en radianes en la convención interna del shader. El adaptador HTTP de rutas convierte elevación/azimut en grados a esa convención antes de llamar al addon. No pasar grados directamente a la API nativa.
+
+## Limitaciones operativas conocidas
+
+- `shader.py` crea una ventana mediante `pygame.display.set_mode(..., pygame.OPENGL)`. No es headless y depende de un contexto OpenGL disponible.
+- `setMadridFilePath()` obtiene la ruta a partir de `__FILE__`, fuerza separadores `\\` y construye una ruta fija a `madrid_chunks`. Mover el binario o compilar con otra disposición puede impedir cargar modelos.
+- `castShadows()` imprime la matriz de píxeles completa por llamada, lo que genera mucho ruido en consola.
+- La revisión estática señaló puntos de gestión de memoria y referencias de Python en `shadowCalc.c`. Hasta que existan pruebas de estrés y correcciones verificadas, no asumir que el addon es portable ni que su ciclo de memoria está completamente validado.
+
 # `main.cpp`
 
 ### `initialize`
@@ -5,7 +16,7 @@
 Napi::Value initialize(const Napi::CallbackInfo& info);
 ```
 ```js
-function initialize():void
+function initialize():null
 ```
 
 Inicializa el addon. Debe ser llamada antes de llamar a cualquier otra función (a no ser que se indique lo contrario).
@@ -16,10 +27,10 @@ Lanza `Error` si falla. El intérprete de Python no es finalizado en este caso.
 
 ### `isInitialized`
 ```cpp
-Napi::Value isInitialized(Napi::CallbackInfo& info);
+Napi::Value isInitialized(const Napi::CallbackInfo& info);
 ```
 ```js
-function initialize():boolean
+function isInitialized():boolean
 ```
 
 Devuelve `true` si el addon ha sido inicializado correctamente. Devuelve `false` en cualquier otro caso
@@ -40,11 +51,11 @@ Si no se pueden cargar los edificios, o éstos están demasiado lejos, se asume 
 
 Parámetros:
 * `lon1`: Longitud del primer extremo del segmento, en grados
-* `lat1`: Latitud del primer extremo de segmento, en grados
-* `lon1`: Longitud del segundo extremo del segmento, en grados
-* `lat1`: Latitud del segundo extremo de segmento, en grados
-* `elev`: Elevación solar, en grados
-* `azim`: Acimut solar, en grados
+* `lat1`: Latitud del primer extremo del segmento, en grados
+* `lon2`: Longitud del segundo extremo del segmento, en grados
+* `lat2`: Latitud del segundo extremo del segmento, en grados
+* `elev`: Elevación solar, en radianes
+* `azim`: Ángulo solar en la convención interna del shader, en radianes
 
 > Presta mucha atención al orden de los parámetros y a las unidades.
 
@@ -92,12 +103,12 @@ Parámetros:
 * `env`: El entorno en el que se lanzará la excepción si fuese necesario.
 * `val`: el argumento supuestamente numérico cuyo valor se quiere obtener.
 * `funcName`: El nombre de la función invocante.
-* `argName`: El nombre del parámetro cuyo tipo se quiere comprobar.
+* `attrName`: El nombre del atributo/parámetro cuyo tipo se quiere comprobar.
 * `res`: Parámetro de salida. El valor numérico de `val`.
 
 ### `parseGetShadow`
 ```cpp
-bool parseGetShadow(Napi::Env& env, const Napi::CallbackInfo& info, const char* funcName, float& lon1, float& lat1, float& lon2, float& lat2, float& elev, float& azim);
+bool parseGetShadow(Napi::Env& env, const Napi::CallbackInfo& info, const char* funcName, double& lon1, double& lat1, double& lon2, double& lat2, double& elev, double& azim);
 ```
 
 Asigna a los parámetros de salida los valores numéricos de los argumentos de `getShadow` correspondientes.  En ese caso, devuelve `false`. Devuelve `true` y lanza una excepción de Javascript en cualquier otro caso. No se garantiza la validez de ninguno de los parámetros de salida si se devuelve `true`
@@ -158,7 +169,7 @@ Función de inicialización de `cmodule`.
 
 # `init.c` y `init.h`
 
-### `initializePytohn_ExitCode`
+### `initializePython_ExitCode`
 
 ```c
 typedef enum initializePython_ExitCode{
@@ -226,7 +237,7 @@ Alias para `unsigned long`. Se utiliza para los índices de los vértices.
 typedef float Vertex[3];
 ```
 Lleva las coordenadas de un vértice.
-### `Trinagle`
+### `Triangle`
 ```c
 typedef ulong Triangle[3];
 ```
@@ -307,7 +318,7 @@ Parámetros:
 ```c
 void setMadridFilePath();
 ```
-Inicializa la cadena que contiene el camino a los ficheros con los chunks. El camino está definido en el código y debe cambiarse si se mueven los archivos de sitio.
+Inicializa la cadena con el patrón de ruta a los chunks. En el código actual deriva la base de `__FILE__`, usa separadores `\\` y fija el directorio `madrid_chunks/16`. No recibe una ruta en tiempo de ejecución. Esto limita portabilidad entre sistemas y ubicaciones de instalación.
 
 > Esta función debe ser llamada antes de llamar a algunas funciones del archivo.
 
@@ -630,11 +641,11 @@ Devuelve la fracción del segmento que está sombreada, tomando `samples+1` mues
 
 Parámetros:
 * `lon1`: Longitud del primer extremo del segmento, en grados
-* `lat1`: Latitud del primer extremo de segmento, en grados
-* `lon1`: Longitud del segundo extremo del segmento, en grados
-* `lat1`: Latitud del segundo extremo de segmento, en grados
-* `elev`: Elevación solar, en grados
-* `azim`: Acimut solar, en grados
+* `lat1`: Latitud del primer extremo del segmento, en grados
+* `lon2`: Longitud del segundo extremo del segmento, en grados
+* `lat2`: Latitud del segundo extremo del segmento, en grados
+* `elev`: Elevación solar, en radianes
+* `azim`: Ángulo solar en la convención interna del shader, en radianes
 * `samples`: El número de muestras menos uno.
 
 ### `initializeNumPy`

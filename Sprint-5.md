@@ -1,56 +1,58 @@
-## Sprint 5 - Planning  
+## Sprint 5 - Planning
 
-**Fechas**: 17/11/26 - 01/12/26  
-**Objetivo**: Desarrollar el algoritmo de enrutamiento con pesos dinámicos basados en la proyección de sombras. Asimismo, se dotará al sistema de herramientas de consulta geoespacial y temporal (análisis estacional, filtrado por hora y evaluación por punto) para maximizar la precisión en la planificación de rutas.
+**Fechas**: 17/11/2026 - 01/12/2026<br>
+**Estado al 30/11/2026**: En curso. El sprint todavía no ha cerrado.<br>
+**Objetivo**: Desarrollar el algoritmo de enrutamiento con pesos dinámicos basados en la proyección de sombras y añadir consultas geoespaciales y temporales para planificar rutas.
 
-**HU seleccionadas**: HU-08, HU-09, HU-10, HU-13, HU-14, HU-15, HU-16  
+**HU seleccionadas inicialmente**: HU-08, HU-09, HU-10, HU-13, HU-14, HU-15, HU-16.
 
-**Tareas**:  
-- [x] Tarea 1 Implementar el análisis estacional de sombras y las consultas de sombra por punto y hora (HU-08, HU-09, HU-10) - @Min
-- [x] Tarea 2 Arreglar errores relacionados con el shader - @Víctor
-- [] Tarea 3 Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
-- [x] Tarea 4 Actualizar la documentación del proyecto e implementar la lógica de búsqueda de aparcamientos con sombra (HU-17). Mejorar la simulación solar (HU-06) - @Jose
-- [x] Tarea 5 Actualizar la documentación del proyecto - @Galileo
+**Tareas registradas**:
+- [x] Tarea 1. Implementar análisis estacional y consultas de sombra por punto y hora (HU-08, HU-09, HU-10) - @Min
+- [x] Tarea 2. Arreglar errores relacionados con el shader - @Víctor
+- [ ] Tarea 3. Desarrollar e integrar las historias de usuario de búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
+- [x] Tarea 4. Actualizar documentación, implementar búsqueda de aparcamientos con sombra (HU-17) y mejorar simulación solar (HU-06) - @Jose
+- [x] Tarea 5. Actualizar documentación del proyecto - @Galileo
 
+Las marcas reflejan el estado anotado en el Planning. No sustituyen la comprobación de criterios y evidencias de la [Definition of Done](Definition-of-Done).
 
-**Riesgos**: 
+## Riesgos del Sprint 5
 
-### Riesgos del Sprint 5
+La matriz siguiente conserva la evaluación local registrada en el Planning. Sus identificadores R01-R12 son históricos y no deben reutilizarse como IDs permanentes. Para seguimiento actual, usar el [Registro de riesgos](Riesgos) y enlazar los IDs RSK correspondientes.
 
-| ID | Riesgo | Probabilidad | Impacto | Medidas de mitigación |
+| ID local histórico | Riesgo | Probabilidad | Impacto | Medida preventiva registrada |
 |---|---|---|---|---|
-| R01 | Dependencia de la API de Overpass (caídas del servidor o límites de peticiones) | Alta | Alto | Descargar los datos una sola vez y servirlos localmente mediante un archivo `places.json` y `Fuse.js`, eliminando la dependencia en tiempo de ejecución. |
-| R02 | Problemas de rendimiento en móviles al renderizar el mapa WebView y el buscador al mismo tiempo | Media | Alto | Uso de *debounce* en las búsquedas y limitación del número de resultados devueltos por el backend a 10. |
-| R03 | Edificios flotando en el modelo 3D | Media | Medio | Ajustar las altitudes del terreno base o colocar una malla de suelo unificada que corrija la elevación de los edificios en la escena. |
-| R04 | Datos de los mapas desactualizados | Alta | Medio | Encontrar los escaneos más recientes de la ciudad de Madrid hechos por el ayuntamiento. |
-| R05 | Vulnerabilidad de seguridad o librerías maliciosas incluidas | Bajo | Alto | Revisar que las librerías utilizadas estén autenticadas y actualizadas, y mantener una copia de seguridad de datos para evitar que se corrompan. |
-| R06 | Retrasos en las entregas por sobrecarga del Sprint 4 | Media | Alto | Priorizar la entrega de las Historias de Usuario principales (rutas por sombra) y revisar el progreso periódicamente para detectar bloqueos. |
-| R07 | Ignorancia por el sobreuso de la IA | Alta | Bajo | Realizar cambios pequeños y progresivos para poder realizar un seguimiento constante de lo que realiza. |
-| R08 | Cuellos de botella en el cálculo de rutas de sombra | Media | Alto | Optimizar el algoritmo por tramos/segmentos clave y simplificar la precisión del cálculo gráfico durante el desplazamiento de la ruta. |
-| R09 | Incompatibilidad de formato al conectar el *sheeter* con el backend | Media | Medio | Definir estructuras de datos (DTOs/JSON) estandarizadas desde el inicio y realizar pruebas con datos de prueba (*mock*) antes de la integración final. |
-| R10 | Desalineación en la documentación de la API durante la implementación | Bajo | Medio | Mantener un documento vivo en Swagger/OpenAPI o Markdown e ir actualizándolo en paralelo a la creación de los *endpoints*. |
-| R11 | Falta de comunicación, duplicar el trabajo | Muy Alta | Medio | Hablar más con los compañeros de antemano, escribir todas las TASKS pendientes en el grupo de WhatsApp y asegurar que no hay ambigüedades en lo escrito. |
-| R12 | Baja el rendimiento debido a la cantidad desorbitada de información en el backend | Medio | Alto | Utilizar estructuras de datos eficientes para almacenar la información y crearla de manera dinámica una vez lo exige el usuario |
+| R01 | Dependencia de la API de Overpass | Alta | Alto | Mantener `places.json` local y usar Fuse.js en tiempo de ejecución. |
+| R02 | Rendimiento móvil al renderizar WebView y buscador | Media | Alto | Debounce y límite de diez resultados. |
+| R03 | Edificios flotando en el modelo 3D | Media | Medio | Ajustar altitudes o malla de suelo. |
+| R04 | Datos cartográficos desactualizados | Alta | Medio | Revisar las fuentes y fechas de los datos. |
+| R05 | Vulnerabilidad de seguridad o dependencia maliciosa | Baja | Alto | Revisar dependencias y conservar copia validada de datos. |
+| R06 | Retrasos por sobrecarga del Sprint 4 | Media | Alto | Priorizar rutas por sombra y revisar bloqueos. |
+| R07 | Sobreuso de IA sin comprensión del código | Alta | Bajo | Cambios pequeños y revisiones. |
+| R08 | Cuello de botella en cálculo de rutas | Media | Alto | Optimizar por tramos y medir la precisión. |
+| R09 | Incompatibilidad de formato entre *sheeter* y backend | Media | Medio | Acordar DTO/JSON y probar con fixtures. |
+| R10 | Documentación de API desactualizada | Baja | Medio | Actualizar el contrato junto con los endpoints. |
+| R11 | Falta de comunicación y tareas duplicadas | Muy alta | Medio | Registrar responsables y tareas antes de empezar. |
+| R12 | Rendimiento por volumen de datos | Media | Alto | Usar estructuras eficientes y carga bajo demanda. |
 
-## Sprint 5 - Review  
-**Problemas encontrados**:
-- Edificios no alineados al plano, por los cambios de elevación del terreno (**SOLUCIONADO**).
-- Mesh de vegetacion ralentizaba la aplicacion muy basto (**SOLUCIONADO**).
-- Falsos errores 404 de edificios 3d (**SOLUCIONADO**).
-**Completado**: 
-- Añadida vegetación 3d para sombras en capa paralela a edificios (permite ajuste de cantidad de sombra en la app).
- 
-**Demo**: 
+## Cambios de alcance registrados
 
-**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+La Tarea 4 incluye HU-17 y HU-06, aunque ninguna estaba en la selección inicial de HU. La documentación no registra la fecha real, la motivación ni la aprobación del cambio. La discrepancia queda identificada en esta actualización del 30/11/2026, no como fecha del cambio. Completar esos datos en la Review y decidir si se aceptan como trabajo del sprint o se trasladan.
 
-**Backlog actualizado**: ...
+| HU añadida a una tarea | Evidencia actual | Pendiente para la Review |
+|---|---|---|
+| HU-17 | Incluida en Tarea 4, marcada como completada en el Planning | Registrar fecha/motivo/aprobación, prueba de sombra real y decisión de aceptación. |
+| HU-06 | Incluida en Tarea 4, marcada como completada en el Planning | Registrar fecha/motivo/aprobación y resultado de la simulación con fecha y zona horaria. |
 
-## Sprint 5 - Retrospective  
+## Sprint 5 - Review
 
+**Pendiente de cierre.** La página anterior repetía los problemas y el resultado sobre vegetación de Sprint 4. Se retiran de esta Review para no atribuirlos a Sprint 5.
 
-**Qué mejorar**: 
+- **Demo**: Pendiente de registrar.
+- **Feedback**: Pendiente de registrar, indicando si se obtuvo o no.
+- **Versión/build y pruebas**: Pendiente de identificar.
+- **Resultado por HU**: Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
+- **Backlog**: Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
 
+## Sprint 5 - Retrospective
 
-
-**Reflexión**: 
+**Pendiente.** Completar después del cierre del sprint, el 01/12/2026. Registrar hechos observables, una mejora con responsable y fecha objetivo, y seguimiento de los riesgos RSK de la [página de riesgos](Riesgos).
