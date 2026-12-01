@@ -9,7 +9,7 @@
 **Tareas registradas**:
 - [x] Tarea 1. Implementar análisis estacional y consultas de sombra por punto y hora (HU-08, HU-09, HU-10) - @Min
 - [x] Tarea 2. Arreglar errores relacionados con el shader - @Víctor
-- [ ] Tarea 3. Desarrollar e integrar las historias de usuario de búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
+- [x] Tarea 3. Desarrollar e integrar las historias de usuario de búsqueda y cálculo de rutas optimizadas por sombra - @Ouyang
 - [x] Tarea 4. Actualizar documentación, implementar búsqueda de aparcamientos con sombra (HU-17) y mejorar simulación solar (HU-06) - @Jose
 - [x] Tarea 5. Actualizar documentación del proyecto - @Galileo
 
