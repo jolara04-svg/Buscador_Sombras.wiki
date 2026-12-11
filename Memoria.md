@@ -50,7 +50,15 @@
     > *"La cohesión del grupo es decente, pero todavía queda un montón por mejorar respecto a la organización de los contenidos, de la asignación de tareas y la comunicación entre integrantes del equipo. Cada uno debe tener clara la labor que tiene durante el sprint y qué problemas tiene que abordar."*
   * **Evolución real del equipo:** Gracias a tomar en serio estas retrospectivas al cierre de cada sprint, aplicamos el ciclo de **inspección y adaptación** propio de Scrum. Analizamos qué estaba fallando y corregimos el rumbo: empezamos a definir y autoasignarnos desde el primer día qué tareas concretas iba a abordar cada miembro en el tablero, mejorando además la comunicación interna. Esto reforzó la autoorganización del equipo y nos permitió trabajar de forma mucho más ordenada y productiva en los siguientes sprints.
 
-* **Herramientas utilizadas:** *(Herramientas de comunicación, gestión de tareas, control de versiones, etc.).*
+* **Herramientas y tecnologías utilizadas:**
+  * **Control de versiones y desarrollo colaborativo:** **GitHub** como repositorio central del proyecto, gestionando el código mediante ramas por funcionalidad, *Pull Requests* para revisar los cambios antes de integrarlos y *Releases* para las entregas formales.
+  * **Gestión de tareas y seguimiento Scrum:** **GitHub Projects** e **Issues** para mantener actualizados el *Product Backlog* y los *Sprint Backlogs*, permitiendo visualizar el estado de cada tarea en un tablero y coordinar quién la asumía en cada sprint.
+  * **Comunicación y documentación del equipo:** Además de las reuniones presenciales diarias en la facultad, utilizamos **WhatsApp** para la comunicación rápida del día a día, **Discord** para reuniones en remoto o sesiones conjuntas, y **Markdown** (junto con **Google Drive**) para redactar las actas de los eventos Scrum y la documentación del proyecto.
+  * **Stack tecnológico y entornos de ejecución:**
+    * **Backend y procesamiento de datos:** **Node.js** (v22.13+) para el servidor y la lógica de enrutamiento, apoyado por **Python** (con *NumPy*, *pygame*, *PyOpenGL*, *trimesh* y *osmium*) para el procesamiento de grafos geográficos de OpenStreetMap y el cálculo de exposición solar, además de **C++** para compilar el módulo nativo (*addon*) de sombras.
+    * **Frontend / Aplicación móvil y web:** **Expo (React Native)** con **TypeScript / JavaScript** y **Three.js** para la visualización 3D y la interfaz de usuario, probada tanto en navegador web como en emulador Android y dispositivos móviles físicos.
+    * **Gestión de paquetes, calidad y pruebas:** **npm** y **pip** para la gestión de dependencias, junto con herramientas de verificación estática y testing (`npm test`, `npm run lint` y `tsc`).
+    * **Entorno de desarrollo (IDE):** *(Añadir aquí vuestro editor principal, por ejemplo: Visual Studio Code)*.
 
 ### 2.2. Historias de Usuario
 *(Descripción completa de **todas** las historias de usuario que han existido, diferenciando las que entraron en el producto final de las que quedaron fuera. Debe ser consistente con el Product Backlog).*
