@@ -43,8 +43,7 @@
     * Víctor Sánchez Romero ([@visanc11](https://github.com/visanc11))
 > Tanto el *Product Owner* como el *Scrum Master* participan también activamente en las tareas de desarrollo del proyecto junto al resto de *Developers*.
 
-* **Organización y coordinación:** 
-    * **Organización, reuniones y aplicación de Scrum:**
+* **Organización, reuniones y aplicación de Scrum:** 
   * **Transparencia y seguimiento diario (*Daily Scrums*):** Uno de los pilares de Scrum es la comunicación continua y la transparencia sobre el estado del trabajo. Para cumplirlo de forma ágil, quedábamos presencialmente casi todos los días en la cafetería de la facultad. Estas reuniones rápidas funcionaban como nuestras *Daily Scrums*: servían para que todos supiéramos qué había avanzado cada compañero, detectar bloqueos a tiempo y coordinar los siguientes pasos sin perder tiempo.
   * **Planificación colaborativa y autoorganización (*Sprint Planning*):** El primer día de cada nuevo sprint realizábamos una reunión más extensa para organizar la iteración. En ella el *Product Owner* presentaba las prioridades, seleccionábamos las Historias de Usuario a abordar, consensuábamos las nuevas tecnologías que íbamos a incorporar y, siguiendo el principio de **autoorganización** de Scrum, cada miembro del equipo asumía voluntariamente las tareas técnicas que iba a desarrollar.
   * **Inspección y adaptación mediante las *Sprint Retrospectives*:** La clave de aplicar bien Scrum no es hacerlo perfecto desde el primer día, sino usar sus mecanismos para mejorar iteración tras iteración. Al principio del curso, durante los primeros sprints, nos costó organizarnos de forma eficiente y tener claro qué tareas asumía cada uno. De hecho, lo dejamos reflejado en la *Sprint Retrospective* del Sprint 2:
