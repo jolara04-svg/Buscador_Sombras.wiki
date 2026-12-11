@@ -51,7 +51,7 @@
   * **Evolución real del equipo:** Gracias a tomar en serio estas retrospectivas al cierre de cada sprint, aplicamos el ciclo de **inspección y adaptación** propio de Scrum. Analizamos qué estaba fallando y corregimos el rumbo: empezamos a definir y autoasignarnos desde el primer día qué tareas concretas iba a abordar cada miembro en el tablero, mejorando además la comunicación interna. Esto reforzó la autoorganización del equipo y nos permitió trabajar de forma mucho más ordenada y productiva en los siguientes sprints.
 
 * **Herramientas y tecnologías utilizadas:**
-  * **Control de versiones y desarrollo colaborativo:** **GitHub** como repositorio central del proyecto, gestionando el código mediante ramas por funcionalidad, *Pull Requests* para revisar los cambios antes de integrarlos y *Releases* para las entregas formales.
+  * **Control de versiones y desarrollo colaborativo:** **GitHub** como repositorio central del proyecto, integrando los avances de forma incremental sobre la rama principal (`main`) mediante *commits* frecuentes y creando *Releases* para las entregas formales.
   * **Gestión de tareas y seguimiento Scrum:** **GitHub Projects** e **Issues** para mantener actualizados el *Product Backlog* y los *Sprint Backlogs*, permitiendo visualizar el estado de cada tarea en un tablero y coordinar quién la asumía en cada sprint.
   * **Comunicación y documentación del equipo:** Además de las reuniones presenciales diarias en la facultad, utilizamos **WhatsApp** para la comunicación rápida del día a día, **Discord** para reuniones en remoto o sesiones conjuntas, y **Markdown** (junto con **Google Drive**) para redactar las actas de los eventos Scrum y la documentación del proyecto.
   * **Stack tecnológico y entornos de ejecución:**
