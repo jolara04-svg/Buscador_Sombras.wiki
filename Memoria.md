@@ -52,8 +52,8 @@
 
 * **Herramientas y tecnologías utilizadas:**
   * **Control de versiones y desarrollo colaborativo:** **GitHub** como repositorio central del proyecto, integrando los avances de forma incremental sobre la rama principal (`main`) mediante *commits* frecuentes y creando *Releases* para las entregas formales.
-  * **Gestión de tareas y seguimiento Scrum:** **GitHub Projects** e **Issues** para mantener actualizados el *Product Backlog* y los *Sprint Backlogs*, permitiendo visualizar el estado de cada tarea en un tablero y coordinar quién la asumía en cada sprint.
-  * **Comunicación y documentación del equipo:** Además de las reuniones presenciales diarias en la facultad, utilizamos **WhatsApp** para la comunicación rápida del día a día, **Discord** para reuniones en remoto o sesiones conjuntas, y **Markdown** (junto con **Google Drive**) para redactar las actas de los eventos Scrum y la documentación del proyecto.
+  * **Gestión de tareas y seguimiento Scrum:** **GitHub Projects** e **Issues** para mantener actualizados el *Product Backlog* y los *Sprint Backlogs*, permitiendo visualizar el estado de cada tarea en un tablero.
+  * **Comunicación y documentación del equipo:** Además de las reuniones presenciales diarias en la facultad, utilizamos **WhatsApp** para la comunicación rápida del día a día, y **Markdown** para redactar las actas de los eventos Scrum y la documentación del proyecto.
   * **Stack tecnológico y entornos de ejecución:**
     * **Backend y procesamiento de datos:** **Node.js** (v22.13+) para el servidor y la lógica de enrutamiento, apoyado por **Python** (con *NumPy*, *pygame*, *PyOpenGL*, *trimesh* y *osmium*) para el procesamiento de grafos geográficos de OpenStreetMap y el cálculo de exposición solar, además de **C++** para compilar el módulo nativo (*addon*) de sombras.
     * **Frontend / Aplicación móvil y web:** **Expo (React Native)** con **TypeScript / JavaScript** y **Three.js** para la visualización 3D y la interfaz de usuario, probada tanto en navegador web como en emulador Android y dispositivos móviles físicos.
