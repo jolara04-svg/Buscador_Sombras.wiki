@@ -35,9 +35,14 @@
 
 ### 2.1. Estructura y funcionamiento del equipo Scrum
 * **Roles del equipo:**
-  * **Product Owner:** *(Nombre)*
-  * **Scrum Master:** *(Nombre)*
-  * **Developers:** *(Nombres)*
+  * **Product Owner:** Galileo García Herraiz ([@galileogUCM](https://github.com/galileogUCM))
+  * **Scrum Master:** Ouyang Zhou Zhou ([@whymee-byte](https://github.com/whymee-byte))
+  * **Developers:**
+    * Min Guan ([@Min-Guan](https://github.com/Min-Guan))
+    * José Manuel Lara Domenech ([@jolara04-svg](https://github.com/jolara04-svg))
+    * Víctor Sánchez Romero ([@visanc11](https://github.com/visanc11))
+> Tanto el *Product Owner* como el *Scrum Master* participan también activamente en las tareas de desarrollo del proyecto junto al resto de *Developers*.
+
 * **Organización y coordinación:** *(Cómo se organizó el trabajo diario/semanal, reuniones celebradas y evolución de la dinámica del equipo).*
 * **Herramientas utilizadas:** *(Herramientas de comunicación, gestión de tareas, control de versiones, etc.).*
 
