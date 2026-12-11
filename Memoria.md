@@ -41,7 +41,7 @@
     * Min Guan ([@Min-Guan](https://github.com/Min-Guan))
     * José Manuel Lara Domenech ([@jolara04-svg](https://github.com/jolara04-svg))
     * Víctor Sánchez Romero ([@visanc11](https://github.com/visanc11))
-> Tanto el *Product Owner* como el *Scrum Master* participan también activamente en las tareas de desarrollo del proyecto junto al resto de *Developers*.
+    > Tanto el *Product Owner* como el *Scrum Master* participan también activamente en las tareas de desarrollo del proyecto junto al resto de *Developers*.
 
 * **Organización, reuniones y aplicación de Scrum:** 
   * **Transparencia y seguimiento diario (*Daily Scrums*):** Uno de los pilares de Scrum es la comunicación continua y la transparencia sobre el estado del trabajo. Para cumplirlo de forma ágil, quedábamos presencialmente casi todos los días en la cafetería de la facultad de Ciencias Matemáticas. Estas reuniones rápidas funcionaban como nuestras *Daily Scrums*: servían para que todos supiéramos qué había avanzado cada compañero, detectar bloqueos a tiempo y coordinar los siguientes pasos sin perder tiempo.
