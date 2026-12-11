@@ -60,17 +60,215 @@
     * **Gestión de paquetes, calidad y pruebas:** **npm** y **pip** para la gestión de dependencias, junto con herramientas de verificación estática y testing (`npm test`, `npm run lint` y `tsc`).
 
 ### 2.2. Historias de Usuario
-*(Descripción completa de **todas** las historias de usuario que han existido, diferenciando las que entraron en el producto final de las que quedaron fuera. Debe ser consistente con el Product Backlog).*
 
-#### Plantilla recomendada por Historia de Usuario:
-> **ID - Título de la Historia de Usuario**
-> * **Estado:** *(Incluida en producto final / Descartada)*
-> * **Descripción:** Como `[rol]`, quiero `[funcionalidad]` para `[beneficio]`.
-> * **Prioridad:** *(Alta / Media / Baja o valor numérico)*
-> * **Estimación:** *(Puntos de historia / horas)* — **Justificación:** *(Por qué se le asignó ese valor).*
-> * **Condiciones de aceptación:**
->   - [ ] Criterio 1
->   - [ ] Criterio 2
+A lo largo del desarrollo del proyecto **Buscador de Sombras** se definieron un total de **20 Historias de Usuario** (numeradas de `HU-01` a `HU-19`, incluyendo el desglose de `HU-03` en `HU-03.1` y `HU-03.2`).
+
+Para estimar el esfuerzo de cada historia utilizamos **tallas de camiseta (T-Shirt Sizing: S, M, L, XL)**, justificando cada asignación según su complejidad técnica, dependencias con el motor 3D o de enrutamiento y volumen de datos requerido.
+
+#### Resumen de estado y trazabilidad con el Product Backlog
+De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del proyecto:
+* **Historias completadas e integradas en el producto final (`Done` — 19 historias):** `HU-01`, `HU-02`, `HU-03.1`, `HU-03.2`, `HU-04`, `HU-05`, `HU-06`, `HU-07`, `HU-08`, `HU-09`, `HU-10`, `HU-11`, `HU-12`, `HU-13`, `HU-14`, `HU-15`, `HU-16`, `HU-17` y `HU-18`.
+* **Historias descartadas / fuera del alcance final (`Backlog` — 1 historia):** `HU-19` (*Reportar cambios en el mapa*), que permaneció en el *Backlog* sin asignarse a ningún sprint al tratarse de una funcionalidad de mantenimiento participativo pensada para una fase posterior al despliegue.
+
+---
+
+#### 1. Historias de Usuario incluidas en el producto final (`Done`)
+
+##### HU-01: Mapa con mi ubicación
+* **Issue en GitHub:** `#1` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 1, 2 y 3
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **ver mi ubicación en un mapa** para **orientarme**.
+* **Prioridad:** **Alta** — Es una funcionalidad núcleo; sin el visor de mapa interactivo y la geolocalización del usuario, las demás funcionalidades no pueden operar.
+* **Estimación (Tamaño):** **M** — Cargar un mapa base e integrar la API de geolocalización es una tarea de complejidad media; no requiere un backend complejo para empezar, pero implica gestionar permisos de ubicación y posibles fallos de conexión.
+* **Condiciones de aceptación:**
+  - [x] El mapa carga correctamente.
+  - [x] Muestra un indicador con la posición actual del usuario.
+  - [x] Permite realizar zoom y desplazamiento libre.
+
+##### HU-02: Visualización del campus
+* **Issue en GitHub:** `#2` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 2
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **visualizar el campus con edificios y árboles** para **orientarme**.
+* **Prioridad:** **Media** — Aporta gran valor visual para la orientación, pero depende de que la geolocalización y el visor base (`HU-01`) estén operativos primero.
+* **Estimación (Tamaño):** **L** — Cargar y gestionar capas personalizadas, activos visuales y modelos 3D en un mapa consume bastantes recursos de cómputo y requiere optimizaciones de rendimiento.
+* **Condiciones de aceptación:**
+  - [x] Se cargan los elementos representativos del campus (edificios principales y zonas de vegetación) en pantalla.
+  - [x] Al seleccionar o tocar un edificio, se muestra una etiqueta con su nombre oficial.
+
+##### HU-03.1: Navegación mediante coordenadas en el mapa 3D
+* **Issue en GitHub:** `#20` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 2
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **visualizar el municipio de Madrid dadas unas coordenadas adecuadas** para **orientarme**.
+* **Prioridad:** **Media** — Permite posicionar y validar áreas concretas del mapa de Madrid mediante coordenadas de forma directa, facilitando tanto la exploración como las pruebas del entorno 3D.
+* **Estimación (Tamaño):** **S** — Consiste en habilitar la entrada/recepción de coordenadas válidas y centrar la carga del fragmento (*chunk*) correspondiente sobre el visor ya implementado.
+* **Condiciones de aceptación:**
+  - [x] Poder introducir coordenadas adecuadas y que el mapa muestre la posición exacta en la que se encuentra junto con ese mismo *chunk*.
+
+##### HU-03.2: Navegación en el mapa 1 (Rotación y Zoom 3D)
+* **Issue en GitHub:** `#3` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 2 y Sprint 3
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **poder rotar y hacer zoom en el mapa 3D** para **explorar el campus desde distintos ángulos**.
+* **Prioridad:** **Alta** — Dado que el mapa incluye representación 3D (`HU-02`), la rotación y el control de cámara son imprescindibles para evitar que los edificios tapen la visibilidad de caminos o puntos de interés.
+* **Estimación (Tamaño):** **M** — Aunque los motores y librerías de mapas 3D incluyen gestos y controles de cámara nativos, el esfuerzo principal reside en configurar límites de cámara para evitar que el usuario se pierda fuera del área y suavizar las animaciones.
+* **Condiciones de aceptación:**
+  - [x] Existen controles táctiles/de ratón para rotación y zoom.
+  - [x] La vista cambia fluidamente en tiempo real sin recargar la página o pantalla.
+
+##### HU-04: Navegación en el mapa 2 (Alternancia 2D / 3D)
+* **Issue en GitHub:** `#4` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 2
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **alternar el mapa entre 2D y 3D** para **elegir la perspectiva más cómoda**.
+* **Prioridad:** **Media** — Mejora la usabilidad y la accesibilidad del visor, pero no impide el funcionamiento básico del mapa si se retrasa.
+* **Estimación (Tamaño):** **S** — Es una tarea acotada de interfaz de usuario y ajuste de inclinación/proyección de cámara.
+* **Condiciones de aceptación:**
+  - [x] Existe un botón visible para alternar entre vista 2D y 3D.
+  - [x] La vista cambia instantáneamente sin necesidad de recargar la pantalla.
+
+##### HU-05: Posición solar por fecha y hora
+* **Issue en GitHub:** `#5` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 2
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **ver la posición del sol para una fecha y hora determinada** para **ver la iluminación del campus**.
+* **Prioridad:** **Alta** — Es el motor astronómico base; sin el cálculo matemático de la posición solar no es posible proyectar sombras dinámicas ni simular el paso del tiempo.
+* **Estimación (Tamaño):** **M** — Existen librerías estándar (como *SunCalc*) que calculan el azimut y la elevación del sol según coordenadas GPS y hora, por lo que el esfuerzo se centra en vincular esa matemática con la fuente de luz del motor 3D.
+* **Condiciones de aceptación:**
+  - [x] El usuario puede seleccionar una fecha y hora mediante un selector.
+  - [x] El sistema calcula las coordenadas solares en la ubicación seleccionada.
+  - [x] La luz direccional del escenario 3D cambia de ángulo e intensidad simulando ese momento del día.
+
+##### HU-06: Simulación horaria del sol
+* **Issue en GitHub:** `#6` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 4 y ampliación en Sprint 5
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **simular el paso del tiempo** para **ver cómo cambia la posición del sol**.
+* **Prioridad:** **Media** — Mejora la experiencia de usuario de la `HU-05`, permitiendo observar la evolución temporal de la luz de forma animada en lugar de estática.
+* **Estimación (Tamaño):** **M** — Apoyándose en la `HU-05`, consiste en implementar un bucle temporal que incremente la hora progresivamente y actualice la iluminación en pantalla de forma continua.
+* **Condiciones de aceptación:**
+  - [x] La interfaz incluye un control con botón de reproducción (*play/pause*) y una barra deslizante (*slider*).
+  - [x] Al reproducir la animación, la iluminación del campus cambia de forma continua y fluida.
+
+##### HU-07: Proyección de sombras
+* **Issue en GitHub:** `#7` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 3 y Sprint 4
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **ver las proyecciones del sol por los árboles y edificios** para **ver zonas de sombra**.
+* **Prioridad:** **Alta** — Es la funcionalidad visual clave para peatones y ciclistas que buscan trayectos o zonas de descanso protegidas del sol.
+* **Estimación (Tamaño):** **L** — Calcular las sombras de múltiples edificios y árboles en tiempo real consume bastantes recursos gráficos, requiriendo optimización de *shaders* y geometría para mantener fluidez.
+* **Condiciones de aceptación:**
+  - [x] Los edificios y árboles 3D proyectan sombras dinámicas sobre el terreno y otras estructuras según la posición del sol.
+  - [x] La longitud y dirección de las sombras se ajustan automáticamente al cambiar de hora o fecha.
+
+##### HU-08: Consulta de sombra por hora
+* **Issue en GitHub:** `#8` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **seleccionar una hora determinada** para **ver dónde habrá sombra en ese momento**.
+* **Prioridad:** **Media** — Permite planificar con precisión una visita o trayecto puntual a una hora específica.
+* **Estimación (Tamaño):** **S** — Tarea reducida de interfaz que conecta la selección puntual del usuario con las funciones ya construidas en `HU-05` y `HU-07`.
+* **Condiciones de aceptación:**
+  - [x] El usuario puede elegir o ingresar una hora exacta.
+  - [x] El mapa congela la iluminación y muestra las sombras exactas correspondientes a esa hora específica.
+
+##### HU-09: Consulta de sombra por punto
+* **Issue en GitHub:** `#9` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **seleccionar un punto del mapa** para **ver a qué horas estará a la sombra**.
+* **Prioridad:** **Baja** — Es una funcionalidad analítica avanzada complementaria al flujo principal de navegación.
+* **Estimación (Tamaño):** **XL** — A diferencia de renderizar sombras en escena, requiere realizar un análisis geométrico de intersección con edificios y vegetación a lo largo de toda la franja horaria diurna para ese punto concreto.
+* **Condiciones de aceptación:**
+  - [x] Al seleccionar un punto, se muestran intervalos con hora local, estado y duración.
+  - [x] El estado se calcula con la posición solar y la máscara geométrica disponible de edificios y árboles.
+  - [x] Si no hay datos de cobertura o no está conectado el cálculo geométrico, se muestra «Sombra no calculable» para ese intervalo (nunca se presenta la falta de datos como sol directo).
+  - [x] Validado con un punto con sombra diurna conocida, uno expuesto y uno fuera de cobertura.
+
+##### HU-10: Evolución estacional de la sombra
+* **Issue en GitHub:** `#10` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **comparar la sombra en distintas estaciones** para **planificar rutas futuras**.
+* **Prioridad:** **Baja** — Función analítica y de planificación a largo plazo que aporta contexto adicional sin interrumpir la navegación básica.
+* **Estimación (Tamaño):** **M** — Se apoya por completo en el motor solar ya construido (`HU-05`), añadiendo selectores predefinidos de fechas representativas de cada estación.
+* **Condiciones de aceptación:**
+  - [x] Existe un selector de estación (primavera, verano, otoño, invierno).
+  - [x] Al cambiar la estación, la inclinación y posición del sol cambian automáticamente actualizando las sombras en el mapa.
+
+##### HU-11: Selección de origen y destino
+* **Issue en GitHub:** `#11` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 3
+* **Descripción:** Como **peatón / ciclista**, quiero **seleccionar una posición de origen y otra de destino** para **calcular la ruta entre ambos**.
+* **Prioridad:** **Alta** — Es la base imprescindible para cualquier sistema de cálculo de rutas.
+* **Estimación (Tamaño):** **M** — Tarea enfocada en la interacción de usuario sobre el mapa, obtención de ubicación actual y gestión de marcadores visuales diferenciados.
+* **Condiciones de aceptación:**
+  - [x] El usuario puede indicar los puntos A (origen) y B (destino) tocando directamente el mapa o pulsando "Usar mi ubicación actual".
+  - [x] Aparecen marcadores gráficos bien diferenciados para origen y destino.
+  - [x] Se incluye un botón para limpiar o intercambiar la selección de puntos.
+
+##### HU-12: Búsqueda de lugares
+* **Issue en GitHub:** `#12` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 3
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **buscar lugares por nombre** para **seleccionar destino, origen o zona de aparcamiento más fácilmente**.
+* **Prioridad:** **Alta** — Muy útil para usuarios que no conocen las coordenadas exactas y buscan por nombre de edificio, facultad, calle o aparcamiento.
+* **Estimación (Tamaño):** **M** — Requiere estructurar el índice/base de datos de nombres y coordenadas y conectarlo con un componente de búsqueda con autocompletado en tiempo real.
+* **Condiciones de aceptación:**
+  - [x] Barra de búsqueda con autocompletado en tiempo real al escribir el nombre de un lugar.
+  - [x] Al seleccionar un resultado, el mapa hace zoom y centra la cámara sobre la ubicación elegida.
+  - [x] Permite asignar directamente ese punto como Origen o Destino.
+
+##### HU-13: Ruta más rápida
+* **Issue en GitHub:** `#13` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 4 y Sprint 5
+* **Descripción:** Como **peatón / ciclista**, quiero **ver la ruta más rápida entre dos puntos** para **llegar cuanto antes**.
+* **Prioridad:** **Alta** — Es el comportamiento estándar fundamental que todo usuario espera de una aplicación de mapas al solicitar un trayecto.
+* **Estimación (Tamaño):** **L** — Requiere construir e integrar la red de caminos peatonal (grafo de navegación de OpenStreetMap) y aplicar un algoritmo de cálculo de camino mínimo.
+* **Condiciones de aceptación:**
+  - [x] El sistema calcula y dibuja en el mapa el camino con menor distancia/tiempo.
+  - [x] Muestra un panel con el tiempo estimado de llegada y la distancia total.
+
+##### HU-14: Ruta más sombreada
+* **Issue en GitHub:** `#14` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 4 y Sprint 5
+* **Descripción:** Como **peatón / ciclista**, quiero **ver la ruta más sombreada entre dos puntos** para **reducir el calor y la exposición solar recibidos**.
+* **Prioridad:** **Media** — Constituye la propuesta de valor diferenciadora del proyecto, aunque requiere tener operativos previamente el motor de rutas (`HU-13`) y el motor de sombras (`HU-07`).
+* **Estimación (Tamaño):** **XL** — Es la historia de mayor complejidad técnica: implica cruzar los tramos del grafo con el cálculo de exposición solar (módulo nativo/shaders) para penalizar los tramos al sol y recalcular el trayecto óptimo dentro de un presupuesto de tiempo estricto.
+* **Condiciones de aceptación:**
+  - [x] Dado origen, destino, fecha y hora, calcula y dibuja la ruta usando los tramos con cobertura conocida, mostrando longitud, duración estimada, metros sombreados, metros al sol y cobertura desconocida por separado.
+  - [x] Los tramos sin datos nunca se clasifican como sol ni como sombra.
+  - [x] Si es de noche, la preferencia de sombra es cero o no hay cobertura comparable, informa el motivo y ofrece la ruta rápida.
+  - [x] Rendimiento verificado (percentil 95 de 10 ejecuciones $\le 3\text{ s}$ entre API y renderizado).
+
+##### HU-15: Ruta equilibrada
+* **Issue en GitHub:** `#15` | **Estado:** Completada (`Done`) | **Sprints:** Sprint 4 y Sprint 5
+* **Descripción:** Como **peatón / ciclista**, quiero **ver la ruta que equilibre sombra y tiempo** para **reducir el calor y la exposición solar sin dar rodeos excesivos**.
+* **Prioridad:** **Media** — Mejora intermedia muy útil para el usuario, aunque no bloqueaba la entrega del núcleo de rutas.
+* **Estimación (Tamaño):** **L** — Reutiliza la arquitectura de `HU-14`, ajustando la función de coste para ponderar al 50 % la duración relativa y la fracción de metros al sol.
+* **Condiciones de aceptación:**
+  - [x] Minimiza $\text{score} = 0,5 \times \frac{\text{duración ruta}}{\text{duración rápida}} + 0,5 \times \frac{\text{metros al sol}}{\text{metros totales}}$.
+  - [x] Evalúa solo alternativas con cobertura conocida y comunica aparte la longitud desconocida.
+  - [x] Muestra comparación de duración, longitud y fracción al sol frente a la ruta rápida, cumpliendo el umbral de rendimiento ($\text{P95} \le 3\text{ s}$).
+  - [x] De noche coincide con la ruta rápida explicando que no hay exposición solar.
+
+##### HU-16: Preferencias de ruta
+* **Issue en GitHub:** `#16` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5
+* **Descripción:** Como **peatón / ciclista**, quiero **ajustar la importancia de la sombra frente a la distancia o el tiempo** para **elegir la ruta según mis preferencias**.
+* **Prioridad:** **Media** — Personaliza la experiencia permitiendo graduar dinámicamente el comportamiento entre `HU-13`, `HU-14` y `HU-15`.
+* **Estimación (Tamaño):** **M** — Consiste en incorporar un control deslizante (*slider*) en la interfaz y trasladar el peso seleccionado como parámetro al algoritmo de búsqueda de rutas.
+* **Condiciones de aceptación:**
+  - [x] Control deslizante que permite graduar la prioridad entre "Máxima Sombra" y "Menor Tiempo".
+  - [x] Al modificar el control, el sistema recalcula y actualiza la ruta proyectada en el mapa en tiempo real.
+
+##### HU-17: Aparcamiento con sombra
+* **Issue en GitHub:** `#17` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5 *(añadida fuera de la selección inicial)*
+* **Descripción:** Como **conductor**, quiero **saber qué zonas de aparcamiento tendrán sombra durante mi estancia** para **evitar que el coche se caliente**.
+* **Prioridad:** **Media** — Cubre el caso de uso principal para el perfil de conductor, ampliando la utilidad de la aplicación más allá del desplazamiento peatonal.
+* **Estimación (Tamaño):** **XL** — Exige evaluar el cálculo de proyección de sombras (`HU-07`) de manera iterativa sobre un rango horario completo en los polígonos definidos como zonas de aparcamiento.
+* **Condiciones de aceptación:**
+  - [x] El conductor puede seleccionar un aparcamiento y definir un rango horario de permanencia.
+  - [x] Muestra el porcentaje de sombra solo si existe geometría y datos de cobertura para todo el intervalo; en caso contrario muestra «Sombra no calculable».
+  - [x] Validado con un aparcamiento con sombra conocida, uno expuesto y uno fuera de cobertura.
+
+##### HU-18: Probabilidad de plaza libre
+* **Issue en GitHub:** `#18` | **Estado:** Completada (`Done`) | **Sprint:** Sprint 5
+* **Descripción:** Como **conductor**, quiero **conocer la probabilidad de que haya una plaza libre en una zona y franja horaria** para **decidir dónde dirigirme**.
+* **Prioridad:** **Baja** — Funcionalidad complementaria avanzada que no forma parte del núcleo de sombras y geolocalización.
+* **Estimación (Tamaño):** **XL** — Alta complejidad técnica y de datos al requerir historiales de ocupación, calibración de umbrales y un modelo predictivo validado.
+* **Condiciones de aceptación:**
+  - [x] Muestra probabilidad o categoría («Alta», «Media», «Baja») únicamente si procede de datos históricos y de un modelo documentado con umbrales acordados.
+  - [x] Ante ausencia de historial muestra «Sin datos suficientes» (nunca un porcentaje sintético).
+  - [x] Validado con muestras sin historial y muestras con ocupación conocida.
+
+---
+
+#### 2. Historias de Usuario descartadas / fuera del producto final (`Backlog`)
+
+##### HU-19: Reportar cambios en el mapa
+* **Issue en GitHub:** `#19` | **Estado:** No iniciada / Fuera del alcance final (`Backlog`) | **Sprint:** Sin sprint asignado
+* **Descripción:** Como **peatón / ciclista / conductor**, quiero **reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento)** para **que las recomendaciones de sombra sigan siendo precisas**.
+* **Prioridad:** **Baja** — Es un mecanismo de mantenimiento colaborativo que solo cobra sentido una vez que la aplicación está publicada y en uso continuo en producción.
+* **Estimación (Tamaño):** **L** — Implica diseñar el formulario de reporte en el cliente y construir un servicio backend con persistencia y panel de moderación para gestionar las incidencias.
+* **Motivo de exclusión:** Se mantuvo en el *Backlog* y se decidió dejarla fuera del producto final para priorizar la estabilidad, el rendimiento y la precisión geométrica del motor de rutas con sombra y los casos de uso principales dentro del tiempo del cuatrimestre.
+* **Condiciones de aceptación:**
+  - [ ] Formulario desplegable al pulsar sobre un punto del mapa que permite seleccionar el tipo de incidencia (ej. *"árbol podado"*, *"obras"*, *"edificio nuevo"*) y adjuntar un comentario.
+  - [ ] Almacenamiento del reporte en base de datos para su posterior revisión o moderación.
 
 ### 2.3. Sprint Reviews
 *(Pegar el contenido de las Sprint Reviews realizadas y añadir un análisis de cómo ha ido mejorando —o no— el incremento/resultado en cada sprint gracias a la experiencia adquirida).*
