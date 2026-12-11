@@ -205,7 +205,7 @@
 - **Criterios de aceptación**: La interfaz solo muestra una probabilidad o categoría («Alta», «Media» o «Baja») si procede de datos históricos de ocupación y de un modelo cuya fórmula, periodo de datos y validación estén documentados. Antes de aceptar la HU, se acuerdan y registran los umbrales de las categorías y el umbral de fiabilidad del modelo. La evaluación incluye una muestra sin historial, que debe mostrar «Sin datos suficientes» y no un porcentaje sintético, y muestras de validación con ocupación conocida, con resultado esperado y obtenido. Las solicitudes de búsqueda no se consideran por sí solas observaciones de plazas libres u ocupadas.
 - **Prioridad**: ***Baja***; dado que es una funcionalidad avanzada que no forma parte del núcleo de sombras y geolocalización.
 - **Tamaño**: ***XL***; dado que supone una elevada complejidad técnica y de datos, por la razón de que requiere consumir APIs externas, integrar sensores o construir un modelo predictivo basado en historiales de ocupación.
-- **Sprint**: Sin sprint confirmado
+- **Sprint**: Sprint 5
 - **Issue**: [#18](https://github.com/jolara04-svg/Buscador_Sombras/issues/18)
 
 ### HU-19: Reportar cambios en el mapa
