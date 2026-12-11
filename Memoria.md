@@ -58,7 +58,6 @@
     * **Backend y procesamiento de datos:** **Node.js** (v22.13+) para el servidor y la lógica de enrutamiento, apoyado por **Python** (con *NumPy*, *pygame*, *PyOpenGL*, *trimesh* y *osmium*) para el procesamiento de grafos geográficos de OpenStreetMap y el cálculo de exposición solar, además de **C++** para compilar el módulo nativo (*addon*) de sombras.
     * **Frontend / Aplicación móvil y web:** **Expo (React Native)** con **TypeScript / JavaScript** y **Three.js** para la visualización 3D y la interfaz de usuario, probada tanto en navegador web como en emulador Android y dispositivos móviles físicos.
     * **Gestión de paquetes, calidad y pruebas:** **npm** y **pip** para la gestión de dependencias, junto con herramientas de verificación estática y testing (`npm test`, `npm run lint` y `tsc`).
-    * **Entorno de desarrollo (IDE):** *(Añadir aquí vuestro editor principal, por ejemplo: Visual Studio Code)*.
 
 ### 2.2. Historias de Usuario
 *(Descripción completa de **todas** las historias de usuario que han existido, diferenciando las que entraron en el producto final de las que quedaron fuera. Debe ser consistente con el Product Backlog).*
