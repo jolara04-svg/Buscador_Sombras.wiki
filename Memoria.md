@@ -435,13 +435,71 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 
 ---
 
-## 5. Uso de IA Generativa
-*(Descripción detallada del uso de IA tanto para desarrollo de código como para gestión del proyecto).*
-* **Herramientas utilizadas:** *(Ej. ChatGPT, Claude, GitHub Copilot, Gemini, etc.).*
-* **Modo de empleo y casos de uso:**
-  * *En gestión del proyecto:* *(Ej. refinamiento de historias, análisis de riesgos, redacción).*
-  * *En desarrollo de código:* *(Partes concretas del código o tests generados/asistidos).*
-* **Diseño, refinamiento de prompts y diálogos:** *(Ejemplos concretos de prompts iniciales, cómo se iteraron/mejoraron y extractos o enlaces a los diálogos relevantes para obtener los resultados finales).*
+### 5. Uso de IA Generativa
+
+En este apartado se detalla cómo el equipo ha integrado la Inteligencia Artificial Generativa (IA) a lo largo del ciclo de vida del proyecto. La IA no ha sido utilizada como un mero sustituto del programador, sino como un copiloto que nos ha permitido acelerar el desarrollo, mejorar la documentación y debatir decisiones arquitectónicas, manteniendo siempre una revisión humana exhaustiva.
+
+#### 5.1. Herramientas utilizadas y enfoque general
+
+A lo largo del cuatrimestre, el equipo ha experimentado con diversas herramientas para maximizar la productividad y gestionar los límites de cuota (tokens). Las herramientas principales han sido:
+*   **Jcode (con GPT) y Codex (GPT-4)**: Utilizados para la generación de código y la discusión de implementaciones.
+*   **Gemini CLI / Gemini Pro Web**: Utilizados para la implementación de código, refactorización y análisis de errores complejos.
+*   **DeepSeek y Claude Code**: Empleados como asistentes de conversación para la mejora de la redacción documental, discusión de ideas y refinamiento de *prompts*.
+
+**Modos de empleo principales:**
+1.  **Para Documentación**: Se le proporcionaba a la IA el contenido bruto y la proto-estructura de las secciones (como esta memoria o los Sprint Plannings), y se le pedía que mejorara la redacción, la cohesión y la claridad expositiva. También se utilizó para hacer *brainstorming* de riesgos.
+2.  **Para el Código**: Se empleaba la IA para implementar las funcionalidades de las HUs y sus subtareas. Al principio se solicitaba que el código incluyera comentarios explicativos. Dependiendo del miembro del equipo, se configuraba la herramienta para que pidiera aprobación del *diff* (revisión manual) o se le daba vía libre.
+3.  **Para Discusión y Optimización**: Se mantenían conversaciones con la IA para discutir cómo organizar ciertas funcionalidades, cómo optimizar algoritmos complejos o para validar si una decisión de gestión era correcta.
+
+#### 5.2. Evolución del Prompt Engineering
+
+Al inicio del proyecto, los *prompts* eran ambiguos (ej. *"hazme un visor 3D"*). Esto provocaba que la IA se perdiera leyendo archivos innecesarios, entrara en bucles o generara código incorrecto (como poner los chunks rotados o invertidos). 
+
+A lo largo de los sprints, el equipo maduró en la creación de *prompts* aplicando las siguientes técnicas:
+*   **Uso de IAs para mejorar el prompt**: Usar herramientas como DeepSeek o ChatGPT en modo conversación para discutir y refinar el *prompt* antes de enviárselo a la IA generadora de código (como Gemini CLI), evitando gastar tokens de manera innecesaria.
+*   **Acotar el contexto**: Indicar explícitamente qué archivos debía leer y cuáles ignorar.
+*   **Definir los archivos a modificar**: Indicar exactamente qué funciones o archivos debía tocar y cuáles no.
+
+**Ejemplo de *Prompt* Refinado (Contexto: Implementación del backend de parkings):**
+> *"Vamos a implementar la funcionalidad de aparcamiento. REGLAS ESTRICTAS: 1. Lee ÚNICAMENTE backend/extract-places.js y backend/server.js. 2. NO modifiques nada del frontend. 3. NO toques los endpoints de chunks 3D existentes. 4. Muéstrame el plan y el diff antes de aplicar cambios. TAREA: Añade el filtro `amenity=parking` en Overpass..."*
+
+#### 5.3. Retos enfrentados y soluciones
+
+El uso intensivo de IA presentó cuatro desafíos fundamentales que tuvimos que gestionar como equipo:
+
+1.  **Comprensión del código (Caja Negra)**: Entender a nivel macro (meta) qué estaba haciendo la IA para poder depurar errores y defender el código.
+    *   *Solución*: Configuramos las herramientas (Gemini CLI, Jcode) para que pidieran confirmación de cada *diff* antes de aplicarlo. Además, tras una sugerencia del profesor, empezamos a exigir en cada *prompt* que la IA incluyera comentarios explicativos en cada bloque de código.
+2.  **Ritmo de desarrollo y adaptación**: El uso de IA imprimía un ritmo de programación tan alto que resultaba abrumador para el miembro del equipo que era más reticente a su uso.
+3.  **Alucinaciones de la IA**: En ocasiones, el modelo inventaba funciones, rompía código existente o proponía soluciones que generaban nuevos bugs (como el colapso del WebGL por intentar renderizar demasiados chunks).
+    *   *Solución*: Implementación de *prompts* más restrictivos, revisión cuidadosa de los *diffs* y uso de la IA para diagnosticar los errores que ella misma (u otros modelos) habían causado.
+4.  **Gestión de tokens y cuotas**: La limitación de peticiones en las cuentas gratuitas o la gestión de suscripciones de pago fue un cuello de botella.
+    *   *Solución*: Uso de técnicas de *prompt engineering* eficientes (enviar solo el archivo estrictamente necesario), combinado con la creación de varias cuentas para tener respaldo si se agotaba la cuota de un proveedor.
+
+#### 5.4. Contribución individual en el uso de IA
+
+A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su flujo de trabajo personal.
+
+**Galileo (Product Owner)**
+*[Espacio para que Galileo añada su experiencia: ej. uso de IA para la definición de la visión del producto, creación de los primeros prompts para el visor 3D, etc.]*
+
+**Ouyang (Scrum Master)**
+*[Espacio para que Ouyang añada su experiencia: ej. uso de IA para la organización del repositorio, estructuración de la Wiki, etc.]*
+
+**Min**
+*[Espacio para que Min añada su experiencia: ej. uso de IA para investigar la extracción de datos de OSM, redacción de HUs, etc.]*
+
+**José Manuel**
+Más del 90% del código que he aportado al proyecto ha sido generado con asistencia de IA. Comencé utilizando *jcode* con GPT y posteriormente migré a *Gemini CLI* para la implementación en el código. Utilicé *DeepSeek* principalmente para consultar dudas de implementación y para mejorar la redacción y disposición de la documentación.
+
+Mi *workflow* para el código consistía en:
+1.  Comentar con DeepSeek la idea inicial de cómo pensaba implementar la funcionalidad, evaluando sus correcciones técnicas.
+2.  Diseñar un *prompt* eficiente y pasárselo a DeepSeek para que me indicara cómo mejorarlo y si existía riesgo de que Gemini CLI se bloqueara.
+3.  Enviar el *prompt* a Gemini CLI (a menudo pidiendo primero un plan sin modificar código) y aceptar o denegar los *diffs* propuestos.
+
+Para la documentación, redactaba todas mis ideas y la proto-estructura de la sección, y le pedía a la IA que mejorara la redacción y la claridad.
+
+**Víctor**
+*[Espacio para que Víctor añada su experiencia: ej. aunque inicialmente no usaba IA, explicar cómo la usó para los shaders o la integración del backend, etc.]*
 
 ---
 
