@@ -499,7 +499,7 @@ Mi *workflow* para el código consistía en:
 Para la documentación, redactaba todas mis ideas y la proto-estructura de la sección, y le pedía a la IA que mejorara la redacción y la claridad.
 
 **Víctor**
-*[Espacio para que Víctor añada su experiencia: ej. aunque inicialmente no usaba IA, explicar cómo la usó para los shaders o la integración del backend, etc.]*
+*[Espacio para que Víctor añada su experiencia (aunque no usó IA)]*
 
 ---
 
