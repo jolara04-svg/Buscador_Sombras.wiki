@@ -442,12 +442,12 @@ En este apartado se detalla cómo el equipo ha integrado la Inteligencia Artific
 #### 5.1. Herramientas utilizadas y enfoque general
 
 A lo largo del cuatrimestre, el equipo ha experimentado con diversas herramientas para maximizar la productividad y gestionar los límites de cuota (tokens). Las herramientas principales han sido:
-*   **Jcode (con GPT) y Codex (GPT-4)**: Utilizados para la generación de código y la discusión de implementaciones.
+*   **Jcode (con GPT), Codex (GPT-4) y Claude Code**: Utilizados para la generación de código y la discusión de implementaciones.
 *   **Gemini CLI / Gemini Pro Web**: Utilizados para la implementación de código, refactorización y análisis de errores complejos.
-*   **DeepSeek y Claude Code**: Empleados como asistentes de conversación para la mejora de la redacción documental, discusión de ideas y refinamiento de *prompts*.
+*   **DeepSeek**: Empleado como asistente de conversación para la mejora de la redacción documental, discusión de ideas y refinamiento de *prompts*.
 
 **Modos de empleo principales:**
-1.  **Para Documentación**: Se le proporcionaba a la IA el contenido bruto y la proto-estructura de las secciones (como esta memoria o los Sprint Plannings), y se le pedía que mejorara la redacción, la cohesión y la claridad expositiva. También se utilizó para hacer *brainstorming* de riesgos.
+1.  **Para Documentación**: Se le proporcionaba a la IA el contenido bruto y la proto-estructura de las secciones (como esta sección o la de los Sprint Plannings), y se le pedía que mejorara la redacción, la cohesión y la claridad expositiva. También se utilizó para hacer *brainstorming* de riesgos.
 2.  **Para el Código**: Se empleaba la IA para implementar las funcionalidades de las HUs y sus subtareas. Al principio se solicitaba que el código incluyera comentarios explicativos. Dependiendo del miembro del equipo, se configuraba la herramienta para que pidiera aprobación del *diff* (revisión manual) o se le daba vía libre.
 3.  **Para Discusión y Optimización**: Se mantenían conversaciones con la IA para discutir cómo organizar ciertas funcionalidades, cómo optimizar algoritmos complejos o para validar si una decisión de gestión era correcta.
 
