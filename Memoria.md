@@ -339,7 +339,7 @@ Este fue un sprint mucho más productivo. Planificamos un mayor número de HUs y
 | Añadir el código de pruebas unitarias | `@Galileo` |
 
 **Evolución hacia el siguiente Planning:** 
-*   **Cambio de alcance sobrevenido:** A mitad de sprint, el profesor introdujo las pruebas unitarias como nuevo requisito. **Gracias a la agilidad de Scrum**, pudimos adaptar el Planning, renegociar las prioridades y auto-asignar esta nueva tarea a un compañero para no frenar el desarrollo.
+*   **Cambio de alcance sobrevenido:** A mitad de sprint, el profesor introdujo las pruebas unitarias como nuevo requisito. **Gracias a la agilidad de Scrum**, pudimos adaptar el Planning, renegociar las prioridades y un compañero se auto-asignó esta nueva tarea para no frenar el desarrollo.
 *   **Lecciones de la Review y deuda técnica:** El sprint terminó con la HU de proyección de sombras no cerrada al 100%, ya que persistía un error visual (edificios flotando). En el Planning del Sprint 4, el equipo priorizó como primera tarea la resolución de este bug para dejar la funcionalidad estable. Además, vimos que las pruebas unitarias debían ser implementadas por el desarrollador de la funcionalidad, y que la gestión de riesgos necesitaba una revisión profunda.
 
 ---
