@@ -283,10 +283,101 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 * **Sprint N Retrospective:** *(Contenido + evolución)*
 
 ### 2.5. Sprint Plannings
-*(Pegar el contenido de los Sprint Plannings y explicar cómo se aplicó lo aprendido en las Reviews y Retrospectives para mejorar la planificación y refinar las estimaciones).*
-* **Sprint 1 Planning:** *(Contenido + análisis)*
-* **Sprint 2 Planning:** *(Contenido + análisis)*
-* **Sprint N Planning:** *(Contenido + análisis)*
+
+En esta sección se recoge la evolución de las reuniones de planificación (Sprint Planning) a lo largo del proyecto. El objetivo no es solo documentar las tareas asignadas, sino reflejar cómo el equipo fue madurando en la definición del alcance, en la estimación de esfuerzo y en la auto-organización para repartir el trabajo.
+
+> **Nota sobre la metodología:** En nuestros Plannings, el equipo acordaba el conjunto de objetivos y tareas para la iteración, y posteriormente, siguiendo los principios de auto-organización de Scrum, cada miembro asumía (se auto-asignaba) las tareas en las que iba a trabajar según su disponibilidad y preferencia.
+
+#### 2.5.1. Sprint 1: Los cimientos y la organización inicial
+El primer sprint estuvo dedicado a la organización del equipo y a definir los preliminares antes de empezar a programar. Acordamos usar Node.js para unificar el stack y configuramos parcialmente el repositorio. En este punto, las Historias de Usuario (HUs) se definieron de forma deficiente: no contaban con criterios de aceptación, algunas eran demasiado amplias, y no estaban ni priorizadas ni estimadas, por lo que no cumplían el criterio INVEST.
+
+**Tareas del Sprint 1:**
+
+| Tarea | Responsable(s) |
+| :--- | :--- |
+| Definir Historias de Usuario iniciales (#1) | `@todos` |
+| Asignar roles Scrum (#2) | `@todos` |
+| Elegir lenguajes y tecnologías (#3) | `@todos` |
+| Configurar repositorio (#4) | `@jolara04-svg`, `@Min-Guan`, `@whymee-byte` |
+
+**Evolución hacia el siguiente Planning:** 
+Tras la *Review* del Sprint 1, identificamos dos problemas graves de planificación: las HUs no cumplían el criterio INVEST (por la falta de criterios de aceptación, estimaciones y priorización) y teníamos la información dispersa en Google Docs, lo que dificultó la presentación. Para el Sprint 2, planificamos como prioridad migrar toda la gestión a GitHub y refinar las HUs.
+
+---
+
+#### 2.5.2. Sprint 2: Inexperiencia y estimaciones fallidas
+En el segundo sprint definimos los roles del equipo, investigamos las tecnologías y empezamos a programar. Al inicio, el equipo tenía poca experiencia; acordamos las tareas de investigación y los miembros se las auto-asignaron. 
+
+**Tareas del Sprint 2:**
+
+| Tarea | Responsable |
+| :--- | :--- |
+| Revisión de las H.U. y requisitos de aceptación + prioridad de las tareas | `@MinGuan` |
+| Investigar sobre tecnologías del backend | `@JoseManuel` |
+| Encontrar una versión actualizada del mapa y dividirla en chunks para guardarla en la base de datos | `@GalileoGarcia` |
+| Crear un visualizador con un código limpio, a ser posible a mano, o supervisando a la IA | `@VictorSánchez` |
+| Organización del proyecto de github, manejar las historias de usuario ya cumplidas por los criterios de aceptación | `@Ouyang` |
+
+**Evolución hacia el siguiente Planning:** 
+*   **Ajuste de alcance:** Medimos mal el tamaño de las tareas de investigación, terminándolas en la primera semana. Gracias a la flexibilidad que nos daba la **metodología ágil**, pudimos renegociar el alcance sobre la marcha y añadir un prototipo funcional (calculadora solar, visor 3D y mapa 2D) a mitad de sprint, en lugar de dejar a los miembros inactivos.
+*   **Lecciones de la Review:** Tras este sprint, nos propusimos ser más ambiciosos para el Sprint 3, ya que vimos que podíamos asumir más carga de trabajo.
+*   **Colisiones:** Tuvimos nuestro primer problema de auto-organización cuando dos personas se auto-asignaron la misma tarea. Para el siguiente sprint, nos aseguramos de que cada tarea tuviera un único responsable claro.
+
+---
+
+#### 2.5.3. Sprint 3: Productividad y adaptación al cambio
+Este fue un sprint mucho más productivo. Planificamos un mayor número de HUs y los miembros del equipo se auto-asignaron tareas de forma mucho más precisa desde la reunión inicial.
+
+**Tareas del Sprint 3:**
+
+| Tarea | Responsable |
+| :--- | :--- |
+| Integrar geolocalización del usuario (HU-01) | `@Min` |
+| Implementar shaders y lógica de proyección de sombras (HU-07) | `@Víctor` |
+| Carga dinámica de múltiples chunks y navegación 3D mediante teclas WASD (HU-3.2) | `@Ouyang` |
+| Mejora de la UI, integración de buscador y de los setters de origen y destino (HU-11, HU-12) | `@Jose` |
+| Añadir el código de pruebas unitarias | `@Galileo` |
+
+**Evolución hacia el siguiente Planning:** 
+*   **Cambio de alcance sobrevenido:** A mitad de sprint, el profesor introdujo las pruebas unitarias como nuevo requisito. **Gracias a la agilidad de Scrum**, pudimos adaptar el Planning, renegociar las prioridades y auto-asignar esta nueva tarea a un compañero para no frenar el desarrollo.
+*   **Lecciones de la Review y deuda técnica:** El sprint terminó con la HU de proyección de sombras no cerrada al 100%, ya que persistía un error visual (edificios flotando). En el Planning del Sprint 4, el equipo priorizó como primera tarea la resolución de este bug para dejar la funcionalidad estable. Además, vimos que las pruebas unitarias debían ser implementadas por el desarrollador de la funcionalidad, y que la gestión de riesgos necesitaba una revisión profunda.
+
+---
+
+#### 2.5.4. Sprint 4: Sobrestimación de la capacidad del equipo
+En este sprint intentamos abarcar mucho más de lo que podíamos, especialmente en la parte de cálculo de rutas con sombra. Seguíamos teniendo la dinámica de auto-asignación, pero surgió un problema estructural en la planificación: las tareas de gestión y documentación se veían como algo separado de las tareas de desarrollo, recayendo casi siempre en el mismo miembro del equipo.
+
+**Tareas del Sprint 4:**
+
+| Tarea | Responsable |
+| :--- | :--- |
+| Revisar, corregir y actualizar la gestión de riesgos del proyecto | `@Min` |
+| Conectar el shader con el backend (y corregir edificios flotantes) | `@Víctor` |
+| Desarrollar e integrar las historias de usuario orientadas a la búsqueda y cálculo de rutas optimizadas por sombra | `@Ouyang` |
+| Implementación de simulación solar (HU-06) | `@Jose` |
+| Solucionar los errores de proyección gráfica 3D (completar HU-07) | `@Galileo` |
+
+**Evolución hacia el siguiente Planning:**
+*   **Lecciones de la Review y deuda técnica:** El sprint volvió a cerrar con una HU incompleta: la simulación solar (HU-06) presentaba fallos al settear la hora de inicio y fin. Conscientes de la importancia de la calidad, en el Planning del Sprint 5 priorizamos la corrección de estos bugs al principio de la iteración. Asimismo, descubrimos que la complejidad de las rutas por sombra era muy superior a la estimada, y el profesor nos indicó que debíamos repartir la carga de gestión equitativamente.
+*   **Colisiones de nuevo:** Volvimos a tener un problema de duplicidad de tareas entre dos compañeros, lo que reforzó la necesidad de planificar con mayor claridad.
+
+---
+
+#### 2.5.5. Sprint 5: Madurez, equilibrio y realismo
+Como último sprint, el Planning se centró en equilibrar la carga de trabajo, cerrar las HUs pendientes y resolver la deuda técnica arrastrada. En este punto, el equipo ya había interiorizado las lecciones de las revisiones anteriores. Conseguimos implementar un *workflow* en el que, al auto-asignarse las tareas, cada integrante asumía de forma equitativa tanto el desarrollo de la funcionalidad como la gestión y documentación correspondiente a su propio trabajo, en lugar de separar ambas responsabilidades.
+
+**Tareas del Sprint 5:**
+
+| Tarea | Responsable |
+| :--- | :--- |
+| Implementar análisis estacional y consultas de sombra por punto y hora (HU-08, HU-09, HU-10) | `@Min` |
+| Arreglar errores relacionados con el shader | `@Víctor` |
+| Desarrollar e integrar las historias de usuario de búsqueda y cálculo de rutas optimizadas por sombra | `@Ouyang` |
+| Actualizar documentación, implementar búsqueda de aparcamientos con sombra (HU-17) y corregir errores de simulación solar (HU-06) | `@Jose` |
+| Actualizar documentación del proyecto | `@Galileo` |
+
+**Evolución y cierre:** 
+Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pendientes y a este nuevo *workflow* de auto-organización maduro, las estimaciones de tamaño de las HUs fueron muy precisas y pudimos completarlas con éxito dentro del tiempo planificado. Esto demostró que la planificación había evolucionado desde la improvisación inicial hasta una gestión ágil, realista y equilibrada del tiempo, los recursos y el reparto de responsabilidades.
 
 ### 2.6. Product Backlog
 *(Trazabilidad completa de la evolución del Product Backlog: qué historias entraron, cuáles salieron, qué modificaciones sufrieron y qué motivó cada cambio).*
