@@ -488,7 +488,7 @@ A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su 
 **Min**
 *[Espacio para que Min añada su experiencia: ej. uso de IA para investigar la extracción de datos de OSM, redacción de HUs, etc.]*
 
-**José Manuel**
+**José Manuel**: 
 Más del 90% del código que he aportado al proyecto ha sido generado con asistencia de IA. Comencé utilizando *jcode* con GPT y posteriormente migré a *Gemini CLI* para la implementación en el código. Utilicé *DeepSeek* principalmente para consultar dudas de implementación y para mejorar la redacción y disposición de la documentación.
 
 Mi *workflow* para el código consistía en:
