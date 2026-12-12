@@ -453,7 +453,7 @@ A lo largo del cuatrimestre, el equipo ha experimentado con diversas herramienta
 
 #### 5.2. Evolución del Prompt Engineering
 
-Al inicio del proyecto, los *prompts* eran ambiguos (ej. *"hazme un visor 3D"*). Esto provocaba que la IA se perdiera leyendo archivos innecesarios, entrara en bucles o generara código incorrecto (como poner los chunks rotados o invertidos). 
+Al inicio del proyecto, los *prompts* eran ambiguos. Esto provocaba que la IA se perdiera leyendo archivos innecesarios, entrara en bucles o generara código incorrecto (como poner los chunks rotados o invertidos). 
 
 A lo largo de los sprints, el equipo maduró en la creación de *prompts* aplicando las siguientes técnicas:
 *   **Uso de IAs para mejorar el prompt**: Usar herramientas como DeepSeek o ChatGPT en modo conversación para discutir y refinar el *prompt* antes de enviárselo a la IA generadora de código (como Gemini CLI), evitando gastar tokens de manera innecesaria.
