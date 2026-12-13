@@ -272,91 +272,203 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 
 ### 2.3. Sprint Reviews
 
-### Sprint 1
+#### 2.3.1. Sprint 1: Establecimiento de las bases del proyecto
 
-**Completado**:
+**Completado:**
+
 - Backlog inicial de HU redactado.
 - Roles Scrum asignados.
 - Lenguajes y tecnologías decididos.
 - Repositorio configurado.
 
-**Backlog actualizado**:
+**Backlog actualizado:**
+
 - HU revisadas.
 
 ---
 
-### Sprint 2
+#### 2.3.2. Sprint 2: Primera versión funcional del producto
 
-**Completado**:
+**Completado:**
 
-- Tenemos disponible un escaneo del municipio de Madrid con los edificios en 3D
-- El backend contiene la información de los mapas divididos en chuncks y permite que a la hora de que el usuario solicite unas coordenadas pueda devolver el acorde lugar sin cargar el mapa entero.
-- Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D
+- Tenemos disponible un escaneo del municipio de Madrid con los edificios en 3D.
+- El backend contiene la información de los mapas divididos en chunks y permite que, cuando el usuario solicite unas coordenadas, pueda devolver el lugar correspondiente sin cargar el mapa entero.
+- Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D.
 
-**Demo**:
+**Demo:**
 
-**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
 
-**Backlog actualizado**:
+**Backlog actualizado:**
 
 - Algunas historias de usuario eran demasiado grandes y fueron desmenuzadas en otras más accesibles para este segundo sprint.
 
 ---
 
-### Sprint 3
+#### 2.3.3. Sprint 3: Integración de funcionalidades y mejora de la interfaz
 
-**Problemas encontrados**:
+**Problemas encontrados:**
+
 - Edificios no alineados al plano, por los cambios de elevación del terreno (**Pendiente de solución**).
-- No se muestra la Facultad de Informática en un chunk
-- Errores de la alineación de las sombras (**SOLUCIONADO**)
-- Zoom descontrolado y errores al inclinar la cámara (**SOLUCIONADO**)
+- No se muestra la Facultad de Informática en un chunk.
+- Errores de la alineación de las sombras (**SOLUCIONADO**).
+- Zoom descontrolado y errores al inclinar la cámara (**SOLUCIONADO**).
 
-**Completado**:
-- Geolocalización: Integración de la librería `expo-location` y configuración de permisos para centrar el mapa en la posición del usuario.
-- Proyección de sombras: Implementación de shaders para la proyección de sombras.
-- Búsqueda y UI: Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
-- Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
+**Completado:**
 
-**Demo**:
+- **Geolocalización:** Integración de la librería `expo-location` y configuración de permisos para centrar el mapa en la posición del usuario.
+- **Proyección de sombras:** Implementación de shaders para la proyección de sombras.
+- **Búsqueda y UI:** Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
+- **Visualización 3D:** Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
 
-**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+**Demo:**
 
-**Backlog actualizado**: Se ha añadido la HU-3.2
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
+
+**Backlog actualizado:** Se ha añadido la HU-3.2.
 
 ---
 
-### Sprint 4
+#### 2.3.4. Sprint 4: Optimización del entorno 3D e incorporación de vegetación
 
-**Problemas encontrados**:
+**Problemas encontrados:**
+
 - Edificios no alineados al plano, por los cambios de elevación del terreno (**SOLUCIONADO**).
-- Mesh de vegetacion ralentizaba la aplicacion muy basto (**SOLUCIONADO**).
-- Falsos errores 404 de edificios 3d (**SOLUCIONADO**).
+- La malla de vegetación ralentizaba considerablemente la aplicación (**SOLUCIONADO**).
+- Falsos errores 404 de edificios 3D (**SOLUCIONADO**).
 
-**Completado**:
-- Añadida vegetación 3d para sombras en capa paralela a edificios (permite ajuste de cantidad de sombra en la app).
+**Completado:**
 
-**Demo**:
+- Añadida vegetación 3D para sombras en una capa paralela a los edificios, permitiendo el ajuste de la cantidad de sombra en la aplicación.
 
-**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+**Demo:**
 
-**Backlog actualizado**: ...
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
+
+**Backlog actualizado:** ...
 
 ---
 
-### Sprint 5
+#### 2.3.5. Sprint 5: Revisión y cierre del producto
 
-**Pendiente de cierre.** La página anterior repetía los problemas y el resultado sobre vegetación de Sprint 4. Se retiran de esta Review para no atribuirlos a Sprint 5.
+**Pendiente de cierre.**
 
-- **Demo**: Pendiente de registrar.
-- **Feedback**: Pendiente de registrar, indicando si se obtuvo o no.
-- **Versión/build y pruebas**: Pendiente de identificar.
-- **Resultado por HU**: Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
-- **Backlog**: Reconciliado en [Backlog de producto](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
+- **Demo:** Pendiente de registrar.
+- **Feedback:** Pendiente de registrar, indicando si se obtuvo o no.
+- **Versión/build y pruebas:** Pendiente de identificar.
+- **Resultado por HU:** Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
+- **Backlog:** Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
+
+---
+
 ### 2.4. Sprint Retrospectives
-*(Pegar el contenido de las Sprint Retrospectives y analizar cómo ha evolucionado el uso de Scrum y la productividad del grupo a lo largo del cuatrimestre).*
-* **Sprint 1 Retrospective:** *(Contenido + evolución)*
-* **Sprint 2 Retrospective:** *(Contenido + evolución)*
-* **Sprint N Retrospective:** *(Contenido + evolución)*
+
+#### 2.4.1. Sprint 1: Primeros pasos y necesidades de coordinación
+
+**Qué fue bien:**
+
+Crear nuestro repositorio de proyecto en GitHub y hacer las historias de usuario correctamente.
+
+**Qué mejorar:**
+
+Coordinación y centralización del proyecto.
+
+**Acciones:**
+
+- ***Centralizar el tablero de trabajo:*** Utilizar GitHub de forma exclusiva para el seguimiento de tareas, vinculando las Historias de Usuario e Issues directamente al repositorio.
+- ***Implementar sincronizaciones breves (Dailies):*** Realizar reuniones periódicas de 10-15 minutos para revisar el estado del tablero, identificar bloqueos y coordinar dependencias entre tareas.
+
+**Reflexión:**
+
+Estructurar el repositorio y definir las Historias de Usuario correctamente nos dio un excelente punto de partida técnico y funcional. Sin embargo, para sostener este ritmo necesitamos que el trabajo en equipo sea más fluido. Centralizar la comunicación y las herramientas nos permitirá alinearnos mejor, reaccionar rápido ante imprevistos y aprovechar al máximo la base que ya construimos.
+
+---
+
+#### 2.4.2. Sprint 2: Productividad inicial y dificultades organizativas
+
+**Qué fue bien:**
+
+La eficiencia de este sprint fue bastante buena. Hemos podido hacer muchas más cosas de las que inicialmente teníamos planteadas. Solo queríamos encontrar las herramientas adecuadas para el proyecto y decidir qué tecnologías usar en el frontend y backend.
+
+Al final, no solo acabamos con un backend funcional, sino que también tenemos una versión demo de nuestro proyecto que nos permite visualizar el mapa de Madrid dividido en chunks, además de tener integrado el mapa de OpenStreetView en 2D y poder modificar la posición del sol dependiendo del día y la hora que se escoja, aunque la parte de la sombra proyectada todavía esté en proceso.
+
+Nos mantenemos firmes con el método Scrum, presentando en cada iteración un producto funcional con ligeras modificaciones que lo van mejorando.
+
+**Qué mejorar:**
+
+La cohesión del grupo es decente, pero todavía queda mucho por mejorar respecto a la organización de los contenidos, la asignación de tareas y la comunicación entre integrantes del equipo.
+
+Cada uno debe tener clara la labor que tiene durante el sprint y qué problemas tiene que abordar. Los commits tienen que ir de manera ordenada en sus respectivas ramas y no todos los pull requests deben estar en el main para que se pueda ver de manera lineal la progresión de nuestro proyecto.
+
+**Reflexión:**
+
+Para el próximo Sprint y durante las clases de Ingeniería del Software deberíamos traernos todos el ordenador y así poder trabajar con la máxima eficiencia, identificando los problemas que nos han surgido y asignando a un desarrollador su resolución mientras los demás trabajan en funcionalidades nuevas.
+
+Como hemos visto que tenemos tiempo de sobra para acabar con los objetivos que nos hemos propuesto, podríamos proponer un Sprint Goal más ambicioso o aumentar la calidad de nuestro producto con más funcionalidades.
+
+---
+
+#### 2.4.3. Sprint 3: Mejora de la planificación y detección de carencias
+
+**Qué fue bien:**
+
+En este Sprint, la planificación fue notablemente más realista en comparación con iteraciones anteriores. Logramos una comunicación y coordinación mejores, lo que permitió dividir las tareas de manera que pudimos evitar colisiones en los commits.
+
+Gracias a esta organización, hemos conseguido terminar más tareas y sentar las bases para poder comenzar con el diseño del buscador de rutas y otras historias de usuario.
+
+**Qué mejorar:**
+
+En las clases presenciales de IS1 dedicadas al proyecto, deberíamos organizarnos mejor para aumentar la productividad.
+
+Asimismo, debemos mejorar la división de tareas orientadas a la documentación para que este trabajo no se concentre en la fase final de la iteración y poder garantizar calidad en la entrega.
+
+Por último, y como punto más crítico, comenzamos a trabajar con las pruebas unitarias demasiado tarde en el desarrollo, lo que ha supuesto que para el final del Sprint todavía no tengamos hecha ninguna prueba para controlar que nuestro programa funcione de la manera adecuada y que no haya bugs que estorben su uso o que el usuario pueda aprovechar malintencionadamente.
+
+**Reflexión:**
+
+De cara al próximo Sprint, debemos continuar con la organización y eficiencia que hemos alcanzado en esta iteración, pero añadir código de pruebas.
+
+También podríamos realizar una revisión paulatina de nuestro contenido para tener registrado en la wiki cualquier paso que hayamos dado, pese a lo diminuto que sea. Así podremos detectar futuros errores de manera más sencilla y reflejar el avance real de nuestro proyecto.
+
+Para el siguiente Sprint debemos darle el toque final a la proyección de sombras y también mejorar la interfaz para que el mapa se vea más armónico. Podemos empezar a abordar historias de usuario relacionadas con el movimiento de los usuarios, como asignar pesos a las sombras en el mapa 2D, el cálculo de la vía óptima, la introducción de destinos y rutas, etc.
+
+---
+
+#### 2.4.4. Sprint 4: Consolidación técnica y persistencia de problemas de comunicación
+
+**Qué fue bien:**
+
+En este sprint la visión ha sido más clara y el resultado ha sido una mejora de las funcionalidades clave más clara y tangible.
+
+La implicación y el empeño del equipo de desarrollo y los encargados del apartado gráfico 3D nos han permitido no solo integrar con éxito el cálculo de rutas por sombra y conectar el *shader*, sino también resolver bloqueos técnicos importantes como los edificios desalineados por la elevación y el rendimiento de la malla de vegetación, cuya implementación está en revisión para no sobresaturar el programa con demasiados datos.
+
+Además, actualizar la matriz de riesgos y documentar la API a tiempo ha aportado mucha solidez y orden al proyecto.
+
+**Qué mejorar:**
+
+- **Comunicación proactiva con el cliente/usuario:** Dado que aún no hemos recibido *feedback* en la *Review*, debemos ser más insistentes con las pruebas unitarias para validar las nuevas funcionalidades de sombra cuanto antes y no arrastrar posibles cambios a futuros sprints.
+
+- **Control y trazabilidad en el uso de herramientas de IA:** Mantener la disciplina acordada en los riesgos (hacer *commits* pequeños y revisiones constantes) para comprender al 100% el código generado, evitando falsos errores como los 404 detectados en los modelos 3D.
+
+- **Entendimiento mutuo entre integrantes del equipo:** Debemos asegurarnos de que todos los integrantes del equipo entienden qué tarea específica se les ha asignado, para evitar ambigüedades que causarían un desorden en el equipo de desarrollo, lo que provoca un freno inevitable en el desarrollo de la aplicación y un posible retraso al no poder completar las funcionalidades a tiempo.
+
+**Reflexión:**
+
+Este sprint ha supuesto un punto de inflexión técnico para el proyecto. Hemos pasado de lidiar con problemas base de representación espacial a tener un producto funcional donde el valor principal —el cálculo de rutas optimizadas por sombra teniendo en cuenta tanto edificios como vegetación— ya es una realidad palpable, aunque temprana.
+
+De cara al próximo sprint, nuestro enfoque principal debe centrarse en pulir la experiencia de usuario en dispositivos móviles y conseguir validación externa para asegurar que el producto final cumple con las expectativas reales. Podríamos hacer que personas ajenas al desarrollo de la aplicación probasen las funcionalidades y reportasen los bugs y las dificultades que encuentren.
+
+En cuanto a la integración de los miembros, hemos vuelto a tropezar con la misma piedra, la falta de comunicación efectiva. En este caso, ha causado que se realice una misma tarea dos veces por dos integrantes distintos.
+
+Estos fallos internos son muy perjudiciales, por lo que en los próximos Sprints deberemos prestar mucha más atención a dejar las tareas claras y asignarlas a cada integrante.
+
+---
+
+#### 2.4.5. Sprint 5: Evaluación final del equipo y cierre del proyecto
+
+**Pendiente.** Completar después del cierre del sprint, el 01/12/2026. Registrar hechos observables, una mejora con responsable y fecha objetivo, y seguimiento de los riesgos RSK de la [página de riesgos](Riesgos).
+
+---
 
 ### 2.5. Sprint Plannings
 
