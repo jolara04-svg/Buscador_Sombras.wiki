@@ -271,11 +271,87 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
   - [ ] Almacenamiento del reporte en base de datos para su posterior revisión o moderación.
 
 ### 2.3. Sprint Reviews
-*(Pegar el contenido de las Sprint Reviews realizadas y añadir un análisis de cómo ha ido mejorando —o no— el incremento/resultado en cada sprint gracias a la experiencia adquirida).*
-* **Sprint 1 Review:** *(Contenido + análisis)*
-* **Sprint 2 Review:** *(Contenido + análisis)*
-* **Sprint N Review:** *(Contenido + análisis)*
 
+### Sprint 1
+
+**Completado**:
+- Backlog inicial de HU redactado.
+- Roles Scrum asignados.
+- Lenguajes y tecnologías decididos.
+- Repositorio configurado.
+
+**Backlog actualizado**:
+- HU revisadas.
+
+---
+
+### Sprint 2
+
+**Completado**:
+
+- Tenemos disponible un escaneo del municipio de Madrid con los edificios en 3D
+- El backend contiene la información de los mapas divididos en chuncks y permite que a la hora de que el usuario solicite unas coordenadas pueda devolver el acorde lugar sin cargar el mapa entero.
+- Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D
+
+**Demo**:
+
+**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+
+**Backlog actualizado**:
+
+- Algunas historias de usuario eran demasiado grandes y fueron desmenuzadas en otras más accesibles para este segundo sprint.
+
+---
+
+### Sprint 3
+
+**Problemas encontrados**:
+- Edificios no alineados al plano, por los cambios de elevación del terreno (**Pendiente de solución**).
+- No se muestra la Facultad de Informática en un chunk
+- Errores de la alineación de las sombras (**SOLUCIONADO**)
+- Zoom descontrolado y errores al inclinar la cámara (**SOLUCIONADO**)
+
+**Completado**:
+- Geolocalización: Integración de la librería `expo-location` y configuración de permisos para centrar el mapa en la posición del usuario.
+- Proyección de sombras: Implementación de shaders para la proyección de sombras.
+- Búsqueda y UI: Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
+- Visulización 3D: Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
+
+**Demo**:
+
+**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+
+**Backlog actualizado**: Se ha añadido la HU-3.2
+
+---
+
+### Sprint 4
+
+**Problemas encontrados**:
+- Edificios no alineados al plano, por los cambios de elevación del terreno (**SOLUCIONADO**).
+- Mesh de vegetacion ralentizaba la aplicacion muy basto (**SOLUCIONADO**).
+- Falsos errores 404 de edificios 3d (**SOLUCIONADO**).
+
+**Completado**:
+- Añadida vegetación 3d para sombras en capa paralela a edificios (permite ajuste de cantidad de sombra en la app).
+
+**Demo**:
+
+**Feedback recibido**: De momento el usuario de la applicación no nos ha dicho nada.
+
+**Backlog actualizado**: ...
+
+---
+
+### Sprint 5
+
+**Pendiente de cierre.** La página anterior repetía los problemas y el resultado sobre vegetación de Sprint 4. Se retiran de esta Review para no atribuirlos a Sprint 5.
+
+- **Demo**: Pendiente de registrar.
+- **Feedback**: Pendiente de registrar, indicando si se obtuvo o no.
+- **Versión/build y pruebas**: Pendiente de identificar.
+- **Resultado por HU**: Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
+- **Backlog**: Reconciliado en [Backlog de producto](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
 ### 2.4. Sprint Retrospectives
 *(Pegar el contenido de las Sprint Retrospectives y analizar cómo ha evolucionado el uso de Scrum y la productividad del grupo a lo largo del cuatrimestre).*
 * **Sprint 1 Retrospective:** *(Contenido + evolución)*
