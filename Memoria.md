@@ -731,7 +731,7 @@ A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su 
 
 Mi *workflow* con IA ha sido el siguiente:
 
-1. **Redacción previa por mi cuenta:** Elaboraba inicialmente el contenido de documentación y de gestión de riesgos de forma autónoma, incluyendo aspectos como las historias de usuario (con sus criterios de evaluación, prioridad y tamaño).
+1. **Redacción previa por mi cuenta:** Elaboraba inicialmente el contenido de documentación y de gestión de riesgos de forma autónoma, incluyendo aspectos como las historias de usuario (con sus criterios de evaluación, prioridad, tamaño, etc.).
 2. **Revisión y corrección con Gemini:** Pasaba esos textos a **Gemini** para mejorar la coherencia, la ortografía, la gramática y la claridad de la redacción.
 3. **Discusión, implementación y revisión de código con Jcode (GPT):** Para las funcionalidades de código en las que he trabajado con IA, primero consultaba y comentaba con **Jcode (con GPT)** las posibles formas de implementación hasta comprender la idea general. Una vez clara, le pedía que generara el código y después lo repasaba para comprobar que hacía realmente lo que yo quería y ajustar cualquier detalle si era necesario.
 
