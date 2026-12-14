@@ -613,11 +613,36 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 * **Sprint N Backlog:** *(Tareas desglosadas y relación con el Planning N)*
 
 ### 2.8. Descripción del contenido del repositorio en GitHub
-*(Explicación detallada de cómo se han aprovechado las herramientas de GitHub durante el desarrollo).*
-* **Estructura de ramas y Releases:** *(Flujo de trabajo con ramas, Pull Requests y enlace a la Release final).*
-* **Issues:** *(Cómo se usaron para tareas, bugs o historias).*
-* **GitHub Projects:** *(Tableros Kanban/Scrum utilizados, columnas y automatizaciones).*
-* **Wiki / Otros:** *(Documentación adicional, hipervínculos a elementos externos, etc.).*
+**Repository (Repositorio): **
+  - Centralización del código fuente del proyecto.
+  - Organización del frontend, backend y pruebas.
+  - Trabajo colaborativo y control de versiones.
+**GitHub Wiki: **
+  - Centralización de la documentación del proyecto.
+  - Definición de los roles y responsabilidades del equipo.
+  - Documentación del Product Backlog y las historias de usuario.
+  - Registro de las Planning, Reviews y Retrospectives de cada sprint.
+  - Gestión de riesgos y documentación técnica.
+  - Definición de la Definition of Done (DoD).
+**GitHub Issues: **
+  - Representación de las historias de usuario como elementos de trabajo.
+  - Asignación de responsabilidades a los integrantes.
+  - Seguimiento del estado de las funcionalidades.
+  - Vinculación entre las historias de usuario y su implementación.
+**GitHub Projects (Tablero Kanban): **
+  - Visualización del estado general del proyecto.
+  - Organización y seguimiento de las tareas de cada sprint.
+  - Identificación del trabajo pendiente, en desarrollo y terminado.
+  - Apoyo a la planificación y coordinación del equipo.
+**Commits: **
+  - Registro incremental de los cambios realizados.
+  - Identificación de las aportaciones individuales.
+  - Seguimiento de la evolución técnica del producto.
+  - Localización de errores y consulta de versiones anteriores.
+**Branches (Ramas): **
+  - Desarrollo independiente de funcionalidades.
+  - Trabajo simultáneo entre distintos integrantes.
+  - Prevención de conflictos al integrar modificaciones, aunque su utilización no siempre fue sistemática.
 
 ---
 
