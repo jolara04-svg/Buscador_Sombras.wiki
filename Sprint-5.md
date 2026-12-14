@@ -48,11 +48,12 @@ La Tarea 4 incluye HU-17 y HU-06, aunque ninguna estaba en la selección inicial
 **Pendiente de cierre.** La página anterior repetía los problemas y el resultado sobre vegetación de Sprint 4. Se retiran de esta Review para no atribuirlos a Sprint 5.
 
 - **Demo**: Pendiente de registrar.
-- **Feedback**: Pendiente de registrar, indicando si se obtuvo o no.
-- **Versión/build y pruebas**: Pendiente de identificar.
-- **Resultado por HU**: Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
-- **Backlog**: Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
+- **Feedback**: Sí se obtuvo gracias a las RTFs especialmente en el README, la inicialización del programa, las pruebas unitarias insuficientes y el fallo del cálculo de la ruta óptima que ya están resueltos
+- **Versión/build y pruebas**: Se hicieron más pruebas que están dentro de la carpeta test
+- **Resultado por HU**: Se cerraron todas las historias de usuario excepto 1, que por su dificultad de implementación se descartará finalmente.
+- **Backlog**: Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Todavía se necesita añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
 
 ## Sprint 5 - Retrospective
 
-**Pendiente.** Completar después del cierre del sprint, el 01/12/2026. Registrar hechos observables, una mejora con responsable y fecha objetivo, y seguimiento de los riesgos RSK de la [página de riesgos](Riesgos).
+**Pendiente.** 
+
