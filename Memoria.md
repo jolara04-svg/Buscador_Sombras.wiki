@@ -727,8 +727,13 @@ A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su 
 **Ouyang (Scrum Master)**
 *[Espacio para que Ouyang añada su experiencia: ej. uso de IA para la organización del repositorio, estructuración de la Wiki, etc.]*
 
-**Min**
-*[Espacio para que Min añada su experiencia: ej. uso de IA para investigar la extracción de datos de OSM, redacción de HUs, etc.]*
+**Min:** En el proyecto he empleado la IA principalmente como apoyo para redactar y revisar documentación y gestión de riesgos, así como para debatir e implementar partes del código con **Jcode (con GPT)**, manteniendo siempre una supervisión propia sobre el resultado.
+
+Mi *workflow* con IA ha sido el siguiente:
+
+1. **Redacción previa por mi cuenta:** Elaboraba inicialmente el contenido de documentación y de gestión de riesgos de forma autónoma, incluyendo aspectos como las historias de usuario (con sus criterios de evaluación, prioridad y tamaño).
+2. **Revisión y corrección con Gemini:** Pasaba esos textos a **Gemini** para mejorar la coherencia, la ortografía, la gramática y la claridad de la redacción.
+3. **Discusión, implementación y revisión de código con Jcode (GPT):** Para las funcionalidades de código en las que he trabajado con IA, primero consultaba y comentaba con **Jcode (con GPT)** las posibles formas de implementación hasta comprender la idea general. Una vez clara, le pedía que generara el código y después lo repasaba para comprobar que hacía realmente lo que yo quería y ajustar cualquier detalle si era necesario.
 
 **José Manuel**: 
 Más del 90% del código que he aportado al proyecto ha sido generado con asistencia de IA. Comencé utilizando *jcode* con GPT y posteriormente migré a *Gemini CLI* para la implementación en el código. Utilicé *DeepSeek* principalmente para consultar dudas de implementación y para mejorar la redacción y disposición de la documentación.
