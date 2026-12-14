@@ -649,12 +649,28 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 ## 3. Otras tareas de gestión del proyecto
 
 ### 3.1. Gestión de Riesgos
-* **Metodología de seguimiento:** *(Cómo y cada cuánto se revisaron los riesgos).*
+* **Metodología de seguimiento:** 
+
+En todos los sprints, a excepción del primero, a alguien del equipo se le asignó la tarea de pensar en posibles riesgos, junto a su probabilidad e impacto y una breve propuesta a medida de mitigación. 
+
+Los riesgos más significativos fueron recogidos en la página *Riesgos* de la wiki, junto con aquellos señalados durante las RTFs.
+
+Según la página de riesgos, el procedimiento de gestión es el siguiente:
+
+> 1. En cada Planning, revisar los riesgos activos que afectan a las historias seleccionadas y asignar un responsable nominal.
+> 2. Para cada riesgo que se acepte en el sprint, confirmar probabilidad, impacto, señal de activación, acción preventiva y contingencia.
+> 3. Durante el sprint, el responsable actualiza el estado y registra cualquier activación con fecha y enlace a issue, prueba o commit.
+> 4. En la Review, documentar si el riesgo ocurrió y qué evidencia muestra el resultado.
+> 5. En la Retrospective, decidir si el riesgo sigue abierto, se mitiga, se acepta temporalmente o se cierra. Un riesgo solo se cierra con evidencia verificable.
+> 6. No reciclar IDs. Si el tipo de riesgo cambia, crear un ID nuevo y enlazarlo con el anterior.
+
 * **Tabla y análisis de riesgos:**
 
-| ID | Riesgo | Gravedad y Justificación | Impacto y Justificación | Plan de Acción / Contingencia | ¿Se materializó? / Seguimiento |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| R-01 | *(Ej. Retraso en aprendizaje de tecnología)* | *(Alta: justificación)* | *(Alto: justificación)* | *(Acciones concretas si ocurre)* | *(Estado actual)* |
+| ID | Riesgo | Gravedad y Justificación | Probabilidad y Justificación | Impacto y Justificación | Plan de Acción / Contingencia | ¿Se materializó? / Seguimiento |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| RSK-01 | El addon C/Python/OpenGL puede fallar en una instalación limpia, en Linux sin pantalla o al mover el proyecto. El código usa pygame.display.set_mode y deriva rutas de `__FILE__`. | Intolerable: Probabilidad alta e impacto crítico. | Alta: Este riesgo se materializa en el momento en el que se mueva algo de sitio o cambien las condiciones de contorno | Crítico: Inhabilita una de las funciones importatnes y el fallo en el addon puede arrastrar el backend. | Desactivar la recomendación de ruta sombreada y ofrecer solo una ruta rápida si está disponible, mostrando el motivo. No declarar el motor portable. | No se ha materializado. |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| RSK-02 | La vista `ShadowMap.tsx` usa elementos HTML y un ciclo WebGL no adaptado al render nativo. Puede cerrar la app en Android/iOS. | Intolerable: Probabilidad alta e impacto crítico. | Alta: No es esperable que algo no adaptado a móviles funciones correctamente en éstos. | Crítico: SombrApp se ha planteado como una aplicación para móviles, y la materialización de este riesgo recortaría gravemente la funcionalidad o imposibilitaría su normal funcionamiento. | Ocultar temporalmente esa vista nativa y mantener la vista 2D básica con un mensaje claro. | No se ha materializado. |
 
 ### 3.2. Revisiones Técnicas Formales (RTF)
 * **RTFs realizadas a otros grupos:**
