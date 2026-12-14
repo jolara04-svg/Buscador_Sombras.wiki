@@ -295,11 +295,11 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 - El backend contiene la información de los mapas divididos en chunks y permite que, cuando el usuario solicite unas coordenadas, pueda devolver el lugar correspondiente sin cargar el mapa entero.
 - Tenemos una primera versión funcional de nuestro programa con tanto un visor 2D (mapa integrado) como un visor 3D.
 
-**Demo:**
+**Demo:** Es la primera versión funcional de nuestro programa
 
 **Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
 
-**Backlog actualizado:**
+**Backlog actualizado:** 
 
 - Algunas historias de usuario eran demasiado grandes y fueron desmenuzadas en otras más accesibles para este segundo sprint.
 
@@ -321,9 +321,9 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 - **Búsqueda y UI:** Implementación del buscador local con Fuzzy Search y rediseño de la interfaz.
 - **Visualización 3D:** Mejora del visor 3D para cargar más chunks simultáneamente y desplazamiento por el entorno mediante teclas WASD.
 
-**Demo:**
+**Demo:** De la demo ya tenemos la versión 3D en funcionamiento aunque con algunos errores, también tenemos implementado la visualización de varios chunks a mismo tiempo e está implementado el OpenStreetView como mapa 2D
 
-**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada, ya que no nos han hecho ningún RTV.
 
 **Backlog actualizado:** Se ha añadido la HU-3.2.
 
@@ -343,9 +343,9 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 
 **Demo:**
 
-**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada.
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada, ni tampoo hemos recibido ninguna RTV.
 
-**Backlog actualizado:** ...
+**Backlog actualizado:** ninguno, se piensa trabajar con las historias presentes
 
 ---
 
@@ -358,6 +358,9 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 - **Versión/build y pruebas:** Pendiente de identificar.
 - **Resultado por HU:** Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
 - **Backlog:** Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
+- **Todo esto se realizará después de la Sprint 5 antes del cierre del proyecto**
+
+**Feedback recibido(Gracias a las RTVs):** Se especificará en el apartado 3 pero a gran escala, aclaramos las instrucciones que había en el readme para inicializar nuestro programa, pegamos una vuelta a la asignación de pesos de la sombra, e hicimos más pruebas unitarias para ver que nuestro código realmente funciona.
 
 ---
 
