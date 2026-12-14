@@ -365,7 +365,13 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 ---
 #### 2.3.6 Review final generalizada de todo nuestro proyecto:
 
-Para concluir este apartado, se realizará un análisis de cómo ha ido cambiando nuestra metodología, eficiencia, historias de usuario abarcadas y corrección de errores a lo largo de estos 5 sprints. En general tuvimos una mejora positiva en el número de historias de usuarios abarcadas durante cada sprint, al principio nos costaba más empezar el proyecto debido a la inexperiencia de todos los integrantes, pero muy rápidamente nos dimos cuenta de que habíamos subestimado nuestra capacidad de desarrollo especialmente con la ayuda de la IA generativa. Esto nos hizo conseguir un gran avance especialmente durante los sprints 3 y 4 donde hemos conseguido consolidar todas las historias relacionadas con la visualización en ambas dimensiones y también el cálculo de las rutas y el shader. A lo largo de los sprints no hemos tenido un demasiados feedbacks ni pegas respecto al funcionamiento de nuestra aplicación excepto algunas anotaciones del profesor sobre el uso del Github y la wiki o el tablero que se corrigieron y se detallará más en el apartado 2.8 . Respecto a los errores sí que fueron aumentando durante los sprints, muy seguramente debido a que cada vez tenemos más contenido que revisar, lo que hace que sea más común que nos den errores, a veces del código mal planteado o funcionalidades bugeadas, pero esencialmente errores de compatibilidad entre Windows, Android y iOS que fuimos resolviendo pero que no garantizamos compatibilidad con todos los dispositivos existentes. En resumen creemos haber hecho un buen trabajo a la hora de manejar a tiempo la entrega de las funcionalidades como habíamos previsto aunque se podría mejorar la implementación para que no surjan tantos errores durante las revisiones.
+Para concluir este apartado, se realizará un análisis de cómo ha ido cambiando nuestra metodología, eficiencia, historias de usuario abarcadas y corrección de errores a lo largo de estos 5 sprints.
+
+En general tuvimos una mejora positiva en el número de historias de usuarios abarcadas durante cada sprint, al principio nos costaba más empezar el proyecto debido a la inexperiencia de todos los integrantes, pero muy rápidamente nos dimos cuenta de que habíamos subestimado nuestra capacidad de desarrollo especialmente con la ayuda de la IA generativa. Esto nos hizo conseguir un gran avance especialmente durante los sprints 3 y 4 donde hemos conseguido consolidar todas las historias relacionadas con la visualización en ambas dimensiones y también el cálculo de las rutas y el shader.
+
+A lo largo de los sprints no hemos tenido un demasiados feedbacks ni pegas respecto al funcionamiento de nuestra aplicación excepto algunas anotaciones del profesor sobre el uso del Github y la wiki o el tablero que se corrigieron y se detallará más en el apartado 2.8 . Respecto a los errores sí que fueron aumentando durante los sprints, muy seguramente debido a que cada vez tenemos más contenido que revisar, lo que hace que sea más común que nos den errores, a veces del código mal planteado o funcionalidades bugeadas, pero esencialmente errores de compatibilidad entre Windows, Android y iOS que fuimos resolviendo pero que no garantizamos compatibilidad con todos los dispositivos existentes.
+
+ En resumen creemos haber hecho un buen trabajo a la hora de manejar a tiempo la entrega de las funcionalidades como habíamos previsto aunque se podría mejorar la implementación para que no surjan tantos errores durante las revisiones.
 
 ### 2.4. Sprint Retrospectives
 
@@ -472,7 +478,24 @@ Estos fallos internos son muy perjudiciales, por lo que en los próximos Sprints
 
 #### 2.4.5. Sprint 5: Evaluación final del equipo y cierre del proyecto
 
+**¿Qué ha ido bien?**
+Hemos conseguido avanzar en la integración del mapa 2D y la visualización 3D de las sombras, mejorando su alineación y representación. Hemos incorporado funcionalidades que mejoran la experiencia del usuario, como la geolocalización, el buscador de lugares y la selección de origen y destino. Hemos conseguido resolver problemas técnicos relacionados con la proyección de sombras y la carga dinámica de edificios y hemos incorporado pruebas automatizadas tanto en el backend como en la aplicación móvil, sentando las bases para detectar posibles errores en futuras modificaciones.
+- Todas estas modificaciones fueron introducidas gracias al feedback propuesto por los otros equipos.
+
+**Reflexión: **  Durante este último sprint nos hemos dividido mejor las tareas los que antes se encargaban del desarrollo cambiaron a hacer la especificación del github y viceversa. Seguimos teniendo un problema bastante grave de comunicación, pero hemos estado mejorando respecto al Sprint 4. El principal problema era que dejamos los RTFs para muy tarde lo que hizo que no tuviéramos tiempo de realizar los cambios necesario entre otras cosas.
+
 **Pendiente.** Completar después del cierre del sprint, el 01/12/2026. Registrar hechos observables, una mejora con responsable y fecha objetivo, y seguimiento de los riesgos RSK de la [página de riesgos](Riesgos).
+
+---
+#### 2.4.6 Retrospective final del proyecto entero:
+
+A lo largo de los cinco sprints hemos experimentado una evolución considerable tanto a nivel técnico como organizativo. Durante las primeras iteraciones, nuestras principales dificultades estuvieron relacionadas con la coordinación del equipo, la asignación de tareas y la centralización del trabajo. A medida que avanzaba el proyecto, conseguimos realizar planificaciones más realistas, mejorar la distribución de responsabilidades y aumentar nuestra productividad, lo que nos permitió abordar funcionalidades cada vez más complejas.
+
+Sin embargo, la comunicación entre los integrantes del equipo ha sido el problema más recurrente durante todo el proyecto. Aunque conseguimos mejorar considerablemente en el Sprint 3, en el Sprint 4 volvimos a experimentar dificultades que provocaron la duplicación de tareas. Durante el último sprint conseguimos mejorar el reparto del trabajo mediante el intercambio de responsabilidades entre los integrantes, aunque seguimos sin resolver completamente este problema.
+
+Como aspecto positivo, destacamos nuestra capacidad de adaptación, la implicación del equipo y la resolución progresiva de los problemas técnicos. También hemos aprendido a aprovechar las recomendaciones de otros equipos para mejorar la calidad del producto.
+
+En conclusión, consideramos que hemos evolucionado favorablemente como equipo, aunque nuestra evolución técnica ha sido más constante que la organizativa. De cara a futuros proyectos, debemos mantener una comunicación más constante y efectiva, definir claramente las responsabilidades individuales y distribuir de manera equilibrada las tareas de desarrollo, documentación, pruebas y revisión a lo largo de cada sprint.
 
 ---
 
