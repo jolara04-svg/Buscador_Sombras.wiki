@@ -781,7 +781,7 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 
 **No cubierto y limitaciones:**
 
-- Componentes gráficos de React Native y UI visual (`Mapa2D.tsx`, `AppTabs`, pantallas de Expo Router distintas de `index.tsx`). Esto es coherente con el riesgo **RSK-02** de la sección 3.1.
+- Componentes gráficos de React Native y UI visual (`Mapa2D.tsx`, `AppTabs`, pantallas de Expo Router distintas de `index.tsx`). Esto es coherente con el riesgo **RSK-02** de la sección 3.1. [sección 3.1.](#31-gestión-de-riesgos)
 - Three.js con `expo-gl` en hardware real.
 - Pruebas E2E de frontend + backend + datos.
 - Lógica específica de parkings: no se identificaron tests específicos en la auditoría.
