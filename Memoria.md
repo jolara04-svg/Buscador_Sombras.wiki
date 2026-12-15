@@ -613,7 +613,7 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 * **Sprint N Backlog:** *(Tareas desglosadas y relación con el Planning N)*
 
 ### 2.8. Descripción del contenido del repositorio en GitHub
-** Repository (Repositorio): **
+**Repository (Repositorio):**
   - Centralización del código fuente del proyecto.
   - Organización del frontend, backend y pruebas.
   - Trabajo colaborativo y control de versiones.
