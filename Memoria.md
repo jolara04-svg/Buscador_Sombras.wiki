@@ -615,34 +615,35 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 ### 2.8. Descripción del contenido del repositorio en GitHub
 **Repository (Repositorio):**
   - Centralización del código fuente del proyecto.
-  - Organización del frontend, backend y pruebas.
-  - Trabajo colaborativo y control de versiones.
-**GitHub Wiki: **
+  - Organización del frontend, backend y pruebas unitarias.
+  - Trabajo cooperativo, entre todos y uso del control de versiones aunque con como máximo 2 ramas simultáneas
+**GitHub Wiki:**
   - Centralización de la documentación del proyecto.
   - Definición de los roles y responsabilidades del equipo.
   - Documentación del Product Backlog y las historias de usuario.
   - Registro de las Planning, Reviews y Retrospectives de cada sprint.
   - Gestión de riesgos y documentación técnica.
+  - Historias de usuario expandidas
   - Definición de la Definition of Done (DoD).
-**GitHub Issues: **
+**GitHub Issues:**
   - Representación de las historias de usuario como elementos de trabajo.
   - Asignación de responsabilidades a los integrantes.
   - Seguimiento del estado de las funcionalidades.
-  - Vinculación entre las historias de usuario y su implementación.
-**GitHub Projects (Tablero Kanban): **
+  - Vinculación entre las historias de usuario, su implementación y cuando se consideran done.
+**GitHub Projects (Tablero Kanban):**
   - Visualización del estado general del proyecto.
   - Organización y seguimiento de las tareas de cada sprint.
   - Identificación del trabajo pendiente, en desarrollo y terminado.
   - Apoyo a la planificación y coordinación del equipo.
-**Commits: **
+**Commits:**
   - Registro incremental de los cambios realizados.
   - Identificación de las aportaciones individuales.
   - Seguimiento de la evolución técnica del producto.
-  - Localización de errores y consulta de versiones anteriores.
-**Branches (Ramas): **
+  - Consulta de versiones anteriores para hacer regresión si una nueva funcionalidad o implementación no nos convence.
+**Branches (Ramas):**
   - Desarrollo independiente de funcionalidades.
   - Trabajo simultáneo entre distintos integrantes.
-  - Prevención de conflictos al integrar modificaciones, aunque su utilización no siempre fue sistemática.
+  - Prevención de conflictos al integrar modificaciones, aunque su utilización fue escasa y no siempre fue sistemática.
 
 ---
 
