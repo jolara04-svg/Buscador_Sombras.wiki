@@ -692,13 +692,142 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
 ---
 
 ## 4. Código y Pruebas
-* **Arquitectura y estado del código:** *(Breve explicación de la estructura del código fuente y confirmación de que compila y funciona sin errores en la Release).*
-* **Pruebas Unitarias (Unit Testing):**
-  * **Herramienta/Framework utilizado:** *(Ej. JUnit, PyTest, Jest, etc.).*
-  * **Diseño y cobertura:** *(Qué partes del código están cubiertas, porcentaje de cobertura si se midió y criterios de diseño de casos de prueba).*
-  * **Modo de empleo en el desarrollo:** *(Cuándo y cómo se ejecutaban: antes de hacer merge, CI/CD con GitHub Actions, etc.).*
-  * **Estrategia de creación y utilización:** *(Cómo se planificaron y desarrollaron a la par que las funcionalidades).*
 
+### 4.1. Arquitectura y estado del código
+
+El código fuente se organiza en dos módulos principales:
+
+- **`backend/`**: servidor Node.js + Express. Contiene `server.js` (API REST, manifiestos y tiles 3D), `extract-places.js` (extracción de lugares de OpenStreetMap), `bajachunks.py` (descarga/procesado de chunks) y las carpetas:
+  - `experiments/`: prototipos de enrutamiento con sombras (`compact-routing.mjs`, `rolling-routing.mjs`, `routing.mjs`, `core.mjs`, etc.).
+  - `routing/`: servicios de cálculo de rutas y adaptadores (`route-service.mjs`, `coordinate-routes.mjs`, `snap-points.mjs`, `victor-adapter.mjs`, `victor-worker.cjs`, `routes.cjs`).
+  - `scripts/`: scripts auxiliares (`python-config.cjs`).
+  - `shaders/`: addon nativo C++ para cálculo de sombras (`binding.gyp`, `src/`, `lib/binding.js`, `test/test.js`).
+  - `test/`: pruebas unitarias e integración del backend.
+
+- **`mobile-app/`**: aplicación React Native (Expo) con TypeScript. Contiene:
+  - `src/app/`: pantallas y enrutado con Expo Router.
+  - `src/components/`: componentes visuales y lógica de negocio (mapas 2D, visor 3D, sombras, chunks).
+  - `src/constants/`: configuración y constantes.
+  - `src/hooks/`: hooks personalizados de React.
+  - `src/types/`: definiciones de tipos TypeScript.
+  - `scripts/`: scripts auxiliares de prueba (`test-chunk-stream.cjs`, `test-map-gesture.cjs`, `test-shadow-map.cjs`).
+  - `tests/`: pruebas unitarias de la app móvil.
+
+En la raíz del proyecto se incluyen `README.md`, `LICENSE`, `.gitignore`, `TESTING.txt` y documentación de apoyo (`ACLARACION.md`, `README CAMBIOS VICTOR.md`). Las notas de ejecución de pruebas se recogen en `TESTING.txt`.
+
+**Estado de compilación y funcionamiento:**  
+La entrega final se realiza mediante una **Release en GitHub** sobre la rama `main` con el tag `v1.0.0`.  
+**Enlace a la Release:** *[pendiente de crear y enlazar; ver también 1. Introducción]*.  
+**Verificación de compilación TypeScript:** *`npx tsc --noEmit` en `mobile-app` — [pendiente de confirmar]*.  
+**Verificación de arranque:** backend (`node server.js`) y app (`npx expo start -c`) — *[pendiente de confirmar en la Release]*.
+
+---
+
+### 4.2. Pruebas Unitarias (Unit Testing)
+
+#### 4.2.1. Herramienta/Framework utilizado
+
+Se ha utilizado **`node:test`** junto con **`node:assert/strict`**, el framework de pruebas nativo de Node.js. La elección se justifica por:
+
+- No requiere dependencias externas ni configuración adicional.
+- Es coherente con el stack del proyecto (Node.js).
+- Permite ejecutar los tests con un comando simple: `node --test`.
+- Es rápido y suficiente para el alcance del proyecto.
+
+Además, para probar módulos TypeScript de `mobile-app` sin montar React Native, varios tests transpilan el archivo `.ts` en memoria con `typescript` (`ts.transpileModule`) y cargan el módulo resultante. Para las pruebas de integración HTTP del backend se usa Express y un servidor temporal; para las pruebas de geometría y materiales 3D se usa Three.js.
+
+#### 4.2.2. Diseño y cobertura
+
+Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **unidad de programa** compilable más pequeña: en el backend, funciones y módulos de enrutamiento y sombras; en `mobile-app`, funciones, clases y algunos componentes con lógica de estado. El diseño se ha centrado en esas unidades de programa, no en los componentes visuales. La cobertura es **cualitativa**: se cubre la lógica matemática, de estado, de enrutamiento y de API; no se cubren los componentes gráficos de React Native ni las pruebas E2E. No se midió un porcentaje de cobertura con una herramienta dedicada.
+
+**Unidades cubiertas:**
+
+- Enrutamiento y grafos: `createCompactRouter`, `createRouteService`, `createRollingPlanner`, `createVictorRouteService`, `dijkstra`, `makeAdjacency`, `evaluateEdge`, `maskAt`, `atlasAt`, `snapRoutePoints`.
+- Servidor y API: endpoints `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search`, `/api/routes`.
+- Addon nativo C++: `shadowcalc.initialize`, `shadowcalc.isInitialized`.
+- Lógica móvil: `ChunkStream`, `getMapGesture`, `calculateSunPosition`, `buildShadowTimeline`, `seasonal-solar`, `shadow-map-projection`, `shadersSombras`, `shadow-settings`, `route-api`, `route-comparison`, `route-map-overlay` y la pantalla principal `src/app/index.tsx` (UI simulada).
+
+**Funcionalidades cubiertas:**
+
+- Cálculo de posición solar y simulación astronómica (solsticios, equinoccios, hemisferios, ecuador).
+- Franjas de sombra y líneas temporales.
+- Enrutamiento óptimo ponderado por sombra y distancia.
+- Carga, deduplicación y desalojo de chunks 3D.
+- Gestos táctiles del mapa.
+- Estacionalidad (HU-10) y opacidad de capas (HU-08).
+- Búsqueda de lugares y API backend.
+- Selección de origen/destino en UI simulada.
+
+**Tabla resumen de archivos de test:**
+
+| Archivo de test | Herramienta | Unidad/componente | Funcionalidad cubierta | Tipo |
+| :--- | :--- | :--- | :--- | :--- |
+| `backend/test/compact-routing.test.js` | `node:test` | `createCompactRouter`, `makeAdjacency`, `dijkstra` | Enrutamiento CSR y comparación con Dijkstra (HU-13, HU-14) | Unitaria / integración |
+| `backend/test/coordinate-routing.test.js` | `node:test` | `createRouteService`, `snapRoutePoints` | Rutas por coordenadas, caché, cobertura, snap points (HU-13, HU-14, HU-15) | Unitaria / integración |
+| `backend/test/rolling-routing.test.js` | `node:test` | `createRollingPlanner` | Planificación temporal deslizante (HU-14, HU-15) | Unitaria |
+| `backend/test/server.test.js` | `node:test` + Express | Endpoints API | `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search` | Integración HTTP |
+| `backend/test/shadow-routing.test.js` | `node:test` | `maskAt`, `atlasAt`, `evaluateEdge`, `dijkstra`, `buildGraph`, `combineShadowSources` | Sombras, atlas, Dijkstra (HU-07, HU-14) | Unitaria |
+| `backend/test/victor-routing.test.js` | `node:test` | `createVictorRouteService`, `createNativeRouteClient`, `installVictorRoutes` | Adaptador Victor, proceso nativo, HTTP (HU-14, HU-15) | Unitaria / integración |
+| `backend/shaders/test/test.js` | `node:test` | `shadowcalc` (addon C++) | Inicialización, argumentos, errores nativos (HU-07) | Unitaria |
+| `mobile-app/tests/chunk-stream.test.cjs` | `node:test` | `ChunkStream`, `getChunkMarkerKey` | Carga, deduplicación, desalojo, capas (HU-02, HU-03.2) | Unitaria |
+| `mobile-app/tests/map-gesture.test.cjs` | `node:test` | `getMapGesture` | Gestos táctiles (HU-03.1, HU-03.2) | Unitaria |
+| `mobile-app/tests/point-shadow-query.test.cjs` | `node:test` | `calculateSunPosition`, `buildShadowTimeline` | Posición solar, franjas, formato (HU-05, HU-08, HU-09) | Unitaria |
+| `mobile-app/tests/point-shadow-view-model.test.cjs` | `node:test` | View model de punto | Formato de fecha, duración y etiquetas (HU-09) | Unitaria |
+| `mobile-app/tests/route-calculation.test.cjs` | `node:test` | `route-api`, `route-comparison`, `route-map-overlay` | Rutas, comparación, overlay (HU-13, HU-14, HU-15) | Unitaria / integración |
+| `mobile-app/tests/route-selection.test.cjs` | `node:test` | `src/app/index.tsx` | Selección destino/origen, GPS, búsqueda, respuestas fuera de orden (HU-11, HU-12) | Integración / UI simulada |
+| `mobile-app/tests/seasonal-solar.test.cjs` | `node:test` | `seasonal-solar.ts` | Estaciones, fechas, menú, matrices de sombra (HU-10) | Unitaria |
+| `mobile-app/tests/shadow-map.test.cjs` | `node:test` | `shadow-map-projection`, `shadersSombras`, `shadow-settings`, `shadow-map-sources` | Proyección, viewport, materiales, opacidad (HU-07, HU-08) | Unitaria |
+| `mobile-app/tests/solar-simulation.test.cjs` | `node:test` | `calculateSunPosition` | Cálculo solar (5 casos de caja blanca) (HU-05, HU-06) | Unitaria |
+
+**No cubierto y limitaciones:**
+
+- Componentes gráficos de React Native y UI visual (`Mapa2D.tsx`, `AppTabs`, pantallas de Expo Router distintas de `index.tsx`). Esto es coherente con el riesgo **RSK-02** de la sección 3.1.
+- Three.js con `expo-gl` en hardware real.
+- Pruebas E2E de frontend + backend + datos.
+- Lógica específica de parkings: no se identificaron tests específicos en la auditoría.
+- Los tests de shaders no se ejecutaron en local por falta de dependencias nativas (`bindings` / addon `shadowcalc`); quedan como pendientes de evidencia.
+- No hay CI/CD con GitHub Actions; no hay porcentaje de cobertura medido con herramienta dedicada.
+
+#### 4.2.3. Modo de empleo en el desarrollo
+
+Los tests se ejecutan manualmente, con `node --test`, en cada carpeta:
+
+```powershell
+cd backend
+node --test test/*.test.js
+
+cd mobile-app
+node --test tests/*.test.cjs
+
+cd backend/shaders
+node --test test/test.js
+
+**Evidencia de ejecución:**
+
+- **Backend:** 45 pruebas, 45 superadas, 0 fallos, ~631 ms.
+- **Mobile-app:** 60 pruebas, 60 superadas, 0 fallos, ~1.062 ms.
+- **Total ejecutado y superado:** 105 pruebas (45 backend + 60 mobile-app).
+
+**Cuándo se ejecutaban:**
+
+- Antes de commits que tocaban lógica solar, sombras, chunks, rutas o la pantalla principal.
+- Como pruebas de regresión tras refactorizaciones (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`).
+- No había CI/CD con GitHub Actions; la ejecución era manual. La verificación de tipos (`npx tsc --noEmit`), el lint y los tests se ejecutan localmente.
+
+**Evidencias visuales:** *[pendiente de adjuntar capturas de las salidas de backend y mobile-app]*.
+
+---
+
+#### 4.2.4. Estrategia de creación y utilización
+
+- Los tests se introdujeron en el **Sprint 3** (commit `03aad80`, 2/11/2026), tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. Los tests específicos de HU-06 se añadieron al desarrollarse la simulación solar en los Sprints 4 y 5.
+- Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver 2.5.3).
+- La estrategia evolucionó de tests aislados a **pruebas de regresión**; se añadieron casos nuevos cuando aparecieron bugs (simulación solar, parkings, rutas).
+- No fue TDD puro: fueron tests **a posteriori** y de regresión, aunque en algunos casos se escribieron antes de cerrar la HU.
+- **Definition of Done (DoD):** aunque no se formalizó una DoD única hasta las fases finales, las pruebas se integraron como criterio de cierre implícito: una funcionalidad no se consideraba terminada si los tests existentes no pasaban o si no se había añadido al menos una prueba para la nueva función crítica. Ejemplos:
+  - HU-06 (simulación solar): se consideró terminada cuando los 5 tests de `solar-simulation.test.cjs` pasaron en verde.
+  - Corrección de bugs de la simulación (Sprint 5): los tests existentes sirvieron para verificar que los cambios en el reinicio de estado y en los frames no rompían el cálculo solar.
+- **Nota sobre la RTF (M-05):** la retrospectiva del Sprint 3 decía que al final del sprint todavía no había pruebas; sin embargo, el commit `03aad80` demuestra que se incorporaron el 2/11/2026, antes del cierre del 3/11/2026. Esta sección aclara esa discrepancia (ver 3.2, RTF recibida).
 ---
 
 ### 5. Uso de IA Generativa
