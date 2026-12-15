@@ -681,20 +681,28 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
 | RSK-05 | La disponibilidad de aparcamiento se deriva de solicitudes acumuladas, no de observaciones fiables de ocupación. El POST acepta IDs arbitrarios y persiste de forma síncrona. | Alta: Probabilidad alta e impacto alto | Alta: No tenemos usuarios para que funcione. | Alto: La funcionalidad no se tiene por que devuelve basura. | Etiquetar la consulta como experimental y devolver «Sombra no calculable» cuando no exista geometría verificada. | No se ha materializado. |
 | RSK-06 | Un bloqueo único del cliente nativo puede rechazar peticiones concurrentes y ocultar errores de diagnóstico. | Medio: Probabilidad media e imapacto alto. | Media: Es algo que no debería pasar, pero que no es descabellado que pase | Alto: Los errores asociados aparentan ser complicados de arreglar. | Reintento controlado o respuesta explícita de servicio ocupado. No mantener una petición cliente cancelada como si hubiera cancelado el proceso servidor. | No se ha materializado. |
 | RSK-07 | La app móvil puede ignorar la URL configurada del backend en las operaciones de parking, y quedarse apuntando a localhost:3000. | Alta: Probabilidad alta e impacto alto. | Alta: Ya hemos tenido problemas con la versión móvil y localhost. | Alto: Se produce una pérdida de funcionalidad no esencial. | Mostrar URL y causa de conexión en el error, sin borrar datos de la pantalla ni registrar una solicitud falsa. | No se ha materializado. |
-| RSK-08 | Errores de orientación, falta de datos o diferencia entre edificios y árboles pueden producir sombras o rutas engañosas. | Media: Probabilidad media e imacto alto. | Media: Podemos tener los datos al revés, y que la IA los haya invertido en el frontend sin decir nada. Es plausible que pase, pero no esperable. | Alto: Las rutas, una parte importante de la funcionalidad, estará mal. | Desactivar la capa o ruta cuya precisión no esté verificada y mostrar una advertencia localizada. | No se ha materializado. (El addon sólo considera un chunk) |
+| RSK-08 | Errores de orientación, falta de datos o diferencia entre edificios y árboles pueden producir sombras o rutas engañosas. | Media: Probabilidad media e imacto alto. | Media: Es un error perfectamente posible. Es plausible que pase, pero no esperable. | Alto: Las rutas, una parte importante de la funcionalidad, estará mal. | Desactivar la capa o ruta cuya precisión no esté verificada y mostrar una advertencia localizada. | Nos lo han señalado en las RTFs, y explica un par de cosas. |
 | RSK-09 | La documentación, las issues y el trabajo de sprint pueden desincronizarse, haciendo que una issue cerrada se interprete como aceptación. | Alta: Probabilidad alta e impacto medio. | Alta: Al haber que tocar en varios sitios, la probabilidad de un despiste aumenta considerablemente. | Medio: No es un arreglo particularmente difícil. | Reconciliar backlog e issues antes de la Review y publicar las diferencias como pendientes, sin reescribir los cierres históricos. |
 | RSK-10 | La dependencia de fuentes externas, CDNs o datos geoespaciales incompletos puede degradar el mapa y la búsqueda. | Media: Probabilidad media e impacto medio. | Media:  | Medio: Se degrada la calidad del servicio, pero no gravemente. | Servir la última copia local conocida, mostrar su fecha y permitir reintentar la actualización. | No se ha materializado. |
 
 ### 3.2. Revisiones Técnicas Formales (RTF)
 * **RTFs realizadas a otros grupos:**
   * *Preparación y metodología seguida para auditar el proyecto del otro grupo.*
-    Para la realización de las RTFs, se ha ejectuado el código del otro grupo, y se ha escogido, bajo el criterio del equipo revisor, que partes revisar más a fondo. Se han revisado dichas partes y se han comunicado los fallos encontrados al otro grupo.
+    Para la realización de las RTFs, se ha ejectuado el código del otro grupo, y se ha escogido, bajo el criterio del equipo revisor, que partes revisar más a fondo, tanto del código como de la documentación. Se han revisado dichas partes y se han comunicado los fallos encontrados al otro grupo.
+    + Grupo 1: *[Espacio para comentar las acciones de los revisores]*
+    + Grupo 8: 
+      El encargado de la revisión enfermó e hizo lo que pudo. Se revisó la documentación de los sprints y los riesgos, y se expuso lo encontrado en la reunión presencial.
   * *Enlace o anexo con el documento completo de las RTFs realizadas.*
+    + Grupo 1: <https://github.com/acueva03/PROYECTO-APP-SALUD/blob/main/doc/Revisados/ACTA%20REUNI%C3%93N%20CON%20GRUPO%208.md>
+    + Grupo 8: <https://github.com/ddavid07/UniMovil/blob/main/docs/meetings/2026-11-30-rtf-unimovil-grupo-7.md>
+    > Enlaces temporales; habría que subir los documetos y enlazarlos.
 * **RTFs recibidas de otros grupos:**
   * *Análisis de los defectos/mejoras detectados por los revisores.*
   * *Acciones correctivas llevadas a cabo en nuestro proyecto.*
   * *Enlace o anexo con el documento completo de las RTFs recibidas.*
-
+    + Grupo 5: <https://github.com/RENFE-IS-1/RENFE-IS-1/wiki/revisiones_tecnicas_formales#23-sombrapp-pedro-y-rodrigo>
+    + Grupo 6: <https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/rtf/Informe_RTF_Buscador_de_Sombras.pdf>
+    > Enlaces temporales; habría que subir los documetos y enlazarlos.
 ---
 
 ## 4. Código y Pruebas
