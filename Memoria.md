@@ -801,6 +801,7 @@ node --test tests/*.test.cjs
 
 cd backend/shaders
 node --test test/test.js
+```
 
 **Evidencia de ejecución:**
 
