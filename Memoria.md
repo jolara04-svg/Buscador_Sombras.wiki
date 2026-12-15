@@ -883,7 +883,13 @@ A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su 
 *[Espacio para que Galileo añada su experiencia: ej. uso de IA para la definición de la visión del producto, creación de los primeros prompts para el visor 3D, etc.]*
 
 **Ouyang (Scrum Master)**
-*[Espacio para que Ouyang añada su experiencia: ej. uso de IA para la organización del repositorio, estructuración de la Wiki, etc.]*
+Todo el código que he aportado a este proyecto fue generado con la IA, especialmente la parte de resolución de errores de compilación y visualización y el cálculo de las rutas más rápidas,  destacaría que con su ayuda, hemos podido avanzar mucho más rápido de lo que antes se había podido,  expandiendo un poco la idea de corrección de errores, he implementado la IA para que en base a mi lógica pueda encontrarme fallas, o posibles riesgos que no hallaos tenido en cuenta, o incluso cosas tan sencillas como inicializar nuestro proyecto. A la hora de utilizar Scrum y el criterio INVEST correctamente también me he basado un poco en ella para preguntarle situaciones concretas como deberíamos proceder teniendo en cuenta esta metodología como por ejemplo: Como organizarías la wiki para que muestre transparencia y simplicidad?
+
+Mi *workflow* con el uso de la IA ha sido :
+
+1. **Pensar en una idea de implementación:** Tener una idea en mente de lo que quiero conseguir que se implemente en mi proyecto y una estructura clara de cómo lo podría implementar. Una vez hecho eso preguntarle a la IA si esto era factible.
+2. **Implementación:** Con la idea clara, se la describía a *Chatgpt* para que me escribiera ese código y me lo commitee a la carpeta local.
+3. **Discusión de errores y posibles fallos: ** Una vez, la nueva funcionalidad ya esté adaptada a nuestro programa y redactada, le pedía de nuevo a *Chatgpt* o a otra inteligencia artificial como *Claude* que se asegure de que no haya errores y lo ejecuto yo para probarlo. Si me sale algún error que no me esperaba, se lo comento de nuevo al GPT inicial que hizo el código y el error exacto que me aparecía y le ordena que me lo intente solucionar y leo un poco por encima porque surgió.
 
 **Min:** En el proyecto he empleado la IA principalmente como apoyo para redactar y revisar documentación y gestión de riesgos, así como para debatir e implementar partes del código con *Jcode* (con *GPT*), manteniendo siempre una supervisión propia sobre el resultado.
 
