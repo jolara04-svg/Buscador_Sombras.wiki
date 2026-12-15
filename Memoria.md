@@ -889,7 +889,7 @@ Mi *workflow* con el uso de la IA ha sido :
 
 1. **Pensar en una idea de implementación:** Tener una idea en mente de lo que quiero conseguir que se implemente en mi proyecto y una estructura clara de cómo lo podría implementar. Una vez hecho eso preguntarle a la IA si esto era factible.
 2. **Implementación:** Con la idea clara, se la describía a *Chatgpt* para que me escribiera ese código y me lo commitee a la carpeta local.
-3. **Discusión de errores y posibles fallos: ** Una vez, la nueva funcionalidad ya esté adaptada a nuestro programa y redactada, le pedía de nuevo a *Chatgpt* o a otra inteligencia artificial como *Claude* que se asegure de que no haya errores y lo ejecuto yo para probarlo. Si me sale algún error que no me esperaba, se lo comento de nuevo al GPT inicial que hizo el código y el error exacto que me aparecía y le ordena que me lo intente solucionar y leo un poco por encima porque surgió.
+3. **Discusión de errores y posibles fallos:** Una vez, la nueva funcionalidad ya esté adaptada a nuestro programa y redactada, le pedía de nuevo a *Chatgpt* o a otra inteligencia artificial como *Claude* que se asegure de que no haya errores y lo ejecuto yo para probarlo. Si me sale algún error que no me esperaba, se lo comento de nuevo al GPT inicial que hizo el código y el error exacto que me aparecía y le ordena que me lo intente solucionar y leo un poco por encima porque surgió.
 
 **Min:** En el proyecto he empleado la IA principalmente como apoyo para redactar y revisar documentación y gestión de riesgos, así como para debatir e implementar partes del código con *Jcode* (con *GPT*), manteniendo siempre una supervisión propia sobre el resultado.
 
