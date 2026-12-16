@@ -741,6 +741,7 @@ La entrega final se realiza mediante una **Release en GitHub** sobre la rama `ma
 **Enlace a la Release:** *[pendiente de crear y enlazar; ver también 1. Introducción]*.  
 **Verificación de compilación TypeScript:** *`npx tsc --noEmit` en `mobile-app` — [pendiente de confirmar]*.  
 **Verificación de arranque:** backend (`node server.js`) y app (`npx expo start -c`) — *[pendiente de confirmar en la Release]*.
+**Limitación importante:** durante el desarrollo, la validación funcional se realizó principalmente sobre la **versión web** de la aplicación. La ejecución en **dispositivo móvil** (Expo Go / Android) requería cambios adicionales (build de desarrollo, adaptación de `expo-gl`/WebView y de la vista `ShadowMap` nativa) que no se completaron antes de la entrega. Por tanto, la versión móvil **no debe considerarse validada** en esta Release.
 
 ---
 
