@@ -937,10 +937,28 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Rol(es) desempeñado(s):** *(Ej. Scrum Master / Desarrollador Backend)*
 * **Tareas realizadas:** *(Listado detallado de funcionalidades implementadas, tests creados, documentación redactada y tareas de gestión).*
 * **Contribución global al proyecto:** *(Valoración y resumen de su aportación al equipo).*
+* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+
+### Miembro 2: Ouyang Zhou Zhou
+* **Rol(es) desempeñado(s):** Scrum Master y equipo de desarrollo.
+* **Tareas realizadas:** 
+* **Contribución global al proyecto:** 
+* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
 ### Miembro 2: [Nombre y Apellidos]
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
+* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-*(Repetir bloque para cada integrante del grupo).*
+### Miembro 2: [Nombre y Apellidos]
+* **Rol(es) desempeñado(s):** 
+* **Tareas realizadas:** 
+* **Contribución global al proyecto:** 
+* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+
+### Miembro 2: [Nombre y Apellidos]
+* **Rol(es) desempeñado(s):** 
+* **Tareas realizadas:** 
+* **Contribución global al proyecto:** 
+* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
