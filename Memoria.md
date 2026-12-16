@@ -830,7 +830,7 @@ node --test test/test.js
 **Cuándo se ejecutaban:**
 
 - Antes de commits que tocaban lógica solar, sombras, chunks, rutas o la pantalla principal.
-- Como pruebas de regresión tras refactorizaciones (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`).
+- Como comprobación de que los cambios no rompían funcionalidades ya existentes (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`), volviendo a ejecutar los tests que ya estaban escritos.
 - No había un sistema automático que ejecutara las comprobaciones cada vez que se subía código a GitHub. Cada miembro del equipo ejecutaba los tests, la comprobación de tipos (`npx tsc --noEmit`) y el lint en su propio ordenador antes de hacer un commit importante.
 
 **Evidencias visuales:** *[pendiente de adjuntar capturas de las salidas de backend y mobile-app]*.
