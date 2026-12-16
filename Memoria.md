@@ -929,6 +929,7 @@ Para la documentación, redactaba todas mis ideas y la proto-estructura de la se
 **Víctor**
 Yo apenas he utilizado la IA (de hecho, no tengo ni la suscripción gratuita). Por tanto, mi experiencia ha sido principalmente pegarme contra las IAs de los demás. En palabras de José:
 > El uso de IA imprimía un ritmo de programación tan alto que resultaba abrumador para el miembro del equipo que era más reticente a su uso.
+
 Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo en C), por lo que los compañeros con IA me han metido prisa e inccluso llegaron a hacer mi parte (el trabajo de dos semanas) en poco tiempo. Mi experiencia con la IA ha sido guiar al compañero para no perder el conocimiento del poco código que sé lo que hace.
 
 ---
