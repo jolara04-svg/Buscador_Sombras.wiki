@@ -947,19 +947,19 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-### Miembro 2: [Nombre y Apellidos]
+### Miembro 3: [Min Guan]
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-### Miembro 2: [Nombre y Apellidos]
+### Miembro 4: [José Manuel Lara Domenech]
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-### Miembro 2: [Nombre y Apellidos]
+### Miembro 2: [Víctor Sánchez Romero]
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
