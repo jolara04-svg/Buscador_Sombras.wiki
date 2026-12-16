@@ -840,7 +840,7 @@ node --test test/test.js
 
 #### 4.2.4. Estrategia de creación y utilización
 
-- Los tests se introdujeron en el **Sprint 3** (commit `03aad80`, 2/11/2026), tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. Los tests específicos de HU-06 se añadieron al desarrollarse la simulación solar en los Sprints 4 y 5.
+- Los tests se introdujeron en el **Sprint 3**, tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. Los tests específicos de HU-06 se añadieron al desarrollarse la simulación solar en los Sprints 4 y 5.
 - Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver 2.5.3).
 - La estrategia evolucionó de tests aislados a **pruebas de regresión**; se añadieron casos nuevos cuando aparecieron bugs (simulación solar, parkings, rutas).
 - No fue TDD puro: fueron tests **a posteriori** y de regresión, aunque en algunos casos se escribieron antes de cerrar la HU.
