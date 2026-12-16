@@ -840,12 +840,12 @@ node --test test/test.js
 
 #### 4.2.4. Estrategia de creación y utilización
 
-- Los tests se introdujeron en el **Sprint 3**, tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. Los tests específicos de HU-06 se añadieron al desarrollarse la simulación solar en los Sprints 4 y 5.
-- Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver 2.5.3).
+- Los tests se introdujeron en el **Sprint 3**, tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. 
+- Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver [2.5.3](#253-sprint-plannings-)).
 - La estrategia evolucionó de tests aislados a **pruebas de regresión**; se añadieron casos nuevos cuando aparecieron bugs (simulación solar, parkings, rutas).
 - No fue TDD puro: fueron tests **a posteriori** y de regresión, aunque en algunos casos se escribieron antes de cerrar la HU.
 - **Definition of Done (DoD):** aunque no se formalizó una DoD única hasta las fases finales, las pruebas se integraron como criterio de cierre implícito: una funcionalidad no se consideraba terminada si los tests existentes no pasaban o si no se había añadido al menos una prueba para la nueva función crítica. Ejemplos:
-  - HU-06 (simulación solar): se consideró terminada cuando los 5 tests de `solar-simulation.test.cjs` pasaron en verde.
+  - HU-06 (simulación solar): se consideró terminada cuando los tests de `solar-simulation.test.cjs` pasaron en verde.
   - Corrección de bugs de la simulación (Sprint 5): los tests existentes sirvieron para verificar que los cambios en el reinicio de estado y en los frames no rompían el cálculo solar.
 - **Nota sobre la RTF (M-05):** la retrospectiva del Sprint 3 decía que al final del sprint todavía no había pruebas; sin embargo, el commit `03aad80` demuestra que se incorporaron el 2/11/2026, antes del cierre del 3/11/2026. Esta sección aclara esa discrepancia (ver 3.2, RTF recibida).
 ---
