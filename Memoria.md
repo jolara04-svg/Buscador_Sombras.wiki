@@ -841,7 +841,7 @@ node --test test/test.js
 #### 4.2.4. Estrategia de creación y utilización
 
 - Los tests se introdujeron en el **Sprint 3**, tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. 
-- Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver [2.5.3](#253-sprint-plannings-)).
+- Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver [2.5.3](#253-sprint-3-productividad-y-adaptación-al-cambio)).
 - La estrategia evolucionó de tests aislados a **pruebas de regresión**; se añadieron casos nuevos cuando aparecieron bugs (simulación solar, parkings, rutas).
 - No fue TDD puro: fueron tests **a posteriori** y de regresión, aunque en algunos casos se escribieron antes de cerrar la HU.
 - **Definition of Done (DoD):** aunque no se formalizó una DoD única hasta las fases finales, las pruebas se integraron como criterio de cierre implícito: una funcionalidad no se consideraba terminada si los tests existentes no pasaban o si no se había añadido al menos una prueba para la nueva función crítica. Ejemplos:
