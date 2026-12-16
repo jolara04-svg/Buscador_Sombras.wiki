@@ -970,7 +970,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - **Origen y destino (HU-11):** implementación de los setters de origen y destino y de su integración con el mapa y la búsqueda.
   - **Simulación solar (HU-06):** implementación de la lógica de simulación con número fijo de frames y duración de 10 segundos, corrección de errores de estado y ajuste de la animación.
   - **Parkings y probabilidad (HU-17, HU-18):** implementación de las funcionalidades relacionadas con parkings y con la probabilidad de disponibilidad, incluyendo el toggle de visualización, la llamada al backend y el renderizado de marcadores en el mapa.
-  - **Pruebas unitarias:** creación y mantenimiento de `mobile-app/tests/solar-simulation.test.cjs`, con casos de caja blanca para `calculateSunPosition`. El proyecto cuenta con más tests en `backend/test/`, `backend/shaders/test/` y `mobile-app/tests/`; colaboré en la ejecución y verificación de esas suites. En el Sprint 5, por falta de tiempo, no pude completar los tests de las HUs de parkings, por lo que queda documentado como limitación en 4.2.2.
+  - **Pruebas unitarias:** creación y mantenimiento de `mobile-app/tests/solar-simulation.test.cjs`, con casos de caja blanca para `calculateSunPosition`. El proyecto cuenta con más tests en `backend/test/`, `backend/shaders/test/` y `mobile-app/tests/`; colaboré en la ejecución y verificación de esas suites. En el Sprint 5, por falta de tiempo, no pude completar los tests de las HUs de parkings; **Min me ayudó con esa parte**.
 
   **Gestión:**
   - **Configuración inicial del repositorio:** participación en la puesta en marcha del repositorio y de la estructura inicial del proyecto.
@@ -978,7 +978,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - **Retrospectivas:** aportaciones puntuales en alguna de las retrospectivas del equipo.
 
 - **Contribución global al proyecto:**
-  Mi aportación se ha centrado en la definición del stack del backend, el mapa 2D y la alternancia de vistas, el buscador y los setters de origen/destino, la simulación solar y las funcionalidades de parkings y probabilidad. También he contribuido a la configuración inicial del repositorio, a la gestión de riesgos y a alguna retrospectiva. En la parte de pruebas, además de los tests de simulación solar, colaboré en la verificación de las suites existentes. He trabajado de forma coordinada con el resto del equipo, asumiendo tareas de implementación, revisión y documentación según las necesidades de cada sprint.
+  Mi aportación se ha centrado en la definición del stack del backend, el mapa 2D y la alternancia de vistas, el buscador y los setters de origen/destino, la simulación solar y las funcionalidades de parkings y probabilidad. También he contribuido a la configuración inicial del repositorio, a la gestión de riesgos y a alguna retrospectiva. En la parte de pruebas, además de los tests de simulación solar, colaboré en la verificación de las suites existentes y conté con el apoyo de Min para los tests de parkings en el Sprint 5. He trabajado de forma coordinada con el resto del equipo, asumiendo tareas de implementación, revisión y documentación según las necesidades de cada sprint.
 
 - **Contribución a la memoria:**
   - Redacción de la sección **4. Código y Pruebas** (arquitectura del código, pruebas unitarias, tabla de tests, evidencia de ejecución, estrategia y limitaciones).
