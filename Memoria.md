@@ -954,10 +954,36 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
 ### Miembro 4: [José Manuel Lara Domenech]
-* **Rol(es) desempeñado(s):** 
-* **Tareas realizadas:** 
-* **Contribución global al proyecto:** 
-* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+
+- **Rol(es) desempeñado(s):** Developer.
+
+- **Tareas realizadas:**
+
+  **Código y funcionalidades:**
+  - **Elección del stack del backend:** propuse usar **Node.js con Express** para el backend, stack que finalmente se adoptó.
+  - **Backend (Node.js + Express):** colaboración en `backend/server.js` y en los endpoints de búsqueda de lugares (`/api/search`) y parkings (`/api/parkings`, `/api/parkings/:id/request`). Integración de Fuse.js para la búsqueda difusa y de la lógica de probabilidad de aparcamiento con persistencia en `parking_stats.json`.
+  - **Extracción de datos de OpenStreetMap:** elaboración y ajuste de `backend/extract-places.js` para extraer calles, plazas, universidades, museos, parques, estaciones y aparcamientos de Madrid, con filtros de coordenadas, deduplicación y generación de `places.json`.
+  - **Mapa 2D de la app (HU-02):** implementación del mapa 2D en `mobile-app`, junto con el toggle inicial entre 2D y 3D.
+  - **Mejoras de interfaz:** varias mejoras de UI a lo largo del proyecto (disposición de controles, estilos, adaptación a móvil).
+  - **Toggle 2D / 3D / 2D con sombras:** incorporación del control para alternar entre las tres vistas del mapa.
+  - **Buscador (HU-12):** implementación del buscador de lugares en `mobile-app/src/app/index.tsx`, con debounce, desplegable de resultados, navegación por teclado, botón de borrado y conexión con el backend.
+  - **Origen y destino (HU-11):** implementación de los setters de origen y destino y de su integración con el mapa y la búsqueda.
+  - **Simulación solar (HU-06):** implementación de la lógica de simulación con número fijo de frames y duración de 10 segundos, corrección de errores de estado y ajuste de la animación.
+  - **Parkings y probabilidad (HU-17, HU-18):** implementación de las funcionalidades relacionadas con parkings y con la probabilidad de disponibilidad, incluyendo el toggle de visualización, la llamada al backend y el renderizado de marcadores en el mapa.
+  - **Pruebas unitarias:** creación y mantenimiento de `mobile-app/tests/solar-simulation.test.cjs`, con casos de caja blanca para `calculateSunPosition`. El proyecto cuenta con más tests en `backend/test/`, `backend/shaders/test/` y `mobile-app/tests/`; colaboré en la ejecución y verificación de esas suites. En el Sprint 5, por falta de tiempo, no pude completar los tests de las HUs de parkings, por lo que queda documentado como limitación en 4.2.2.
+
+  **Gestión:**
+  - **Configuración inicial del repositorio:** participación en la puesta en marcha del repositorio y de la estructura inicial del proyecto.
+  - **Gestión de riesgos:** contribución a la identificación y revisión de riesgos.
+  - **Retrospectivas:** aportaciones puntuales en alguna de las retrospectivas del equipo.
+
+- **Contribución global al proyecto:**
+  Mi aportación se ha centrado en la definición del stack del backend, el mapa 2D y la alternancia de vistas, el buscador y los setters de origen/destino, la simulación solar y las funcionalidades de parkings y probabilidad. También he contribuido a la configuración inicial del repositorio, a la gestión de riesgos y a alguna retrospectiva. En la parte de pruebas, además de los tests de simulación solar, colaboré en la verificación de las suites existentes. He trabajado de forma coordinada con el resto del equipo, asumiendo tareas de implementación, revisión y documentación según las necesidades de cada sprint.
+
+- **Contribución a la memoria:**
+  - Redacción de la sección **4. Código y Pruebas** (arquitectura del código, pruebas unitarias, tabla de tests, evidencia de ejecución, estrategia y limitaciones).
+  - Redacción de la sección **5. Uso de IA Generativa** (herramientas, evolución del prompt engineering, retos y contribución individual).
+  - Redacción de la sección **2.5. Sprint Plannings** (evolución de la planificación a lo largo de los sprints).
 
 ### Miembro 2: [Víctor Sánchez Romero]
 * **Rol(es) desempeñado(s):** 
