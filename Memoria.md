@@ -936,7 +936,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 
 ## 6. Descripción del trabajo realizado por cada miembro del grupo
 
-### Miembro 1: [Nombre y Apellidos]
+### Miembro 1: Galileo García Herraiz
 * **Rol(es) desempeñado(s):** *(Ej. Scrum Master / Desarrollador Backend)*
 * **Tareas realizadas:** *(Listado detallado de funcionalidades implementadas, tests creados, documentación redactada y tareas de gestión).*
 * **Contribución global al proyecto:** *(Valoración y resumen de su aportación al equipo).*
@@ -948,13 +948,13 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-### Miembro 3: [Min Guan]
+### Miembro 3: Min Guan
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
-### Miembro 4: [José Manuel Lara Domenech]
+### Miembro 4: José Manuel Lara Domenech
 
 - **Rol(es) desempeñado(s):** Developer.
 
@@ -986,7 +986,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - Redacción de la sección **5. Uso de IA Generativa** (herramientas, evolución del prompt engineering, retos y contribución individual).
   - Redacción de la sección **2.5. Sprint Plannings** (evolución de la planificación a lo largo de los sprints).
 
-### Miembro 2: [Víctor Sánchez Romero]
+### Miembro 5: Víctor Sánchez Romero
 * **Rol(es) desempeñado(s):** 
 * **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
