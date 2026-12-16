@@ -847,7 +847,7 @@ node --test test/test.js
 - **Definition of Done (DoD):** aunque no se formalizó una DoD única hasta las fases finales, las pruebas se integraron como criterio de cierre implícito: una funcionalidad no se consideraba terminada si los tests existentes no pasaban o si no se había añadido al menos una prueba para la nueva función crítica. Ejemplos:
   - HU-06 (simulación solar): se consideró terminada cuando los tests de `solar-simulation.test.cjs` pasaron en verde.
   - Corrección de bugs de la simulación (Sprint 5): los tests existentes sirvieron para verificar que los cambios en el reinicio de estado y en los frames no rompían el cálculo solar.
-- **Nota sobre la RTF (M-05):** la retrospectiva del Sprint 3 decía que al final del sprint todavía no había pruebas; sin embargo, el commit `03aad80` demuestra que se incorporaron el 2/11/2026, antes del cierre del 3/11/2026. Esta sección aclara esa discrepancia (ver 3.2, RTF recibida).
+- **Nota sobre la RTF (M-05):** la retrospectiva del Sprint 3 decía que al final del sprint todavía no había pruebas; sin embargo, el commit `03aad80` demuestra que se incorporaron el 2/11/2026, antes del cierre del 3/11/2026. Esta sección aclara esa discrepancia (ver [3.2](32-revisiones-técnicas-formales-(RTF)), RTF recibida).
 ---
 
 ### 5. Uso de IA Generativa
