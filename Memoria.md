@@ -842,7 +842,7 @@ node --test test/test.js
 - Los tests se introdujeron en el **Sprint 3**, tras la sugerencia del profesor de incorporar pruebas unitarias al flujo de desarrollo. 
 - Inicialmente se centralizaron en una persona; tras la **Review** se corrigió el enfoque: **cada desarrollador debe implementar las pruebas de la funcionalidad que desarrolla** (ver [2.5.3](#253-sprint-3-productividad-y-adaptación-al-cambio)).
 - Los tests se escribieron inicialmente de forma aislada, uno por unidad. Cuando el código se modificaba o refactorizaba, se volvían a ejecutar los tests existentes para comprobar que no se había roto nada; además, se añadían casos nuevos cuando aparecían errores (por ejemplo, en la simulación solar, los parkings o las rutas). 
-- No fue TDD puro: fueron tests **a posteriori** y de regresión, aunque en algunos casos se escribieron antes de cerrar la HU.
+- No se siguió TDD (Test-Driven Development, desarrollo guiado por pruebas) de forma estricta: en la mayoría de los casos los tests se escribieron después de implementar la funcionalidad.
 - **Definition of Done (DoD):** aunque no se formalizó una DoD única hasta las fases finales, las pruebas se integraron como criterio de cierre implícito: una funcionalidad no se consideraba terminada si los tests existentes no pasaban o si no se había añadido al menos una prueba para la nueva función crítica. Ejemplos:
   - HU-06 (simulación solar): se consideró terminada cuando los tests de `solar-simulation.test.cjs` pasaron en verde.
   - Corrección de bugs de la simulación (Sprint 5): los tests existentes sirvieron para verificar que los cambios en el reinicio de estado y en los frames no rompían el cálculo solar.
