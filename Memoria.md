@@ -806,6 +806,7 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 - Componentes gráficos de React Native y UI visual (`Mapa2D.tsx`, `AppTabs`, pantallas de Expo Router distintas de `index.tsx`). Esto es coherente con el riesgo **RSK-02** de la [sección 3.1.](#31-gestión-de-riesgos)
 - Three.js con `expo-gl` en hardware real.
 - Pruebas E2E de frontend + backend + datos.
+- La ejecución en dispositivo móvil real (Expo Go/Android/iOS) no se validó completamente. El desarrollo y las pruebas funcionales se centraron en la versión web; la versión móvil requiere una build de desarrollo y adaptaciones adicionales (por ejemplo, en `ShadowMap` nativo y en la carga de chunks con `expo-gl`). Esto es coherente con el riesgo **RSK-02** de la sección 3.1.
 
 #### 4.2.3. Modo de empleo en el desarrollo
 
