@@ -805,7 +805,6 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 - Componentes gráficos de React Native y UI visual (`Mapa2D.tsx`, `AppTabs`, pantallas de Expo Router distintas de `index.tsx`). Esto es coherente con el riesgo **RSK-02** de la [sección 3.1.](#31-gestión-de-riesgos)
 - Three.js con `expo-gl` en hardware real.
 - Pruebas E2E de frontend + backend + datos.
-- No había un sistema automático que ejecutara las comprobaciones cada vez que se subía código a GitHub. Cada miembro del equipo ejecutaba los tests, la comprobación de tipos (`npx tsc --noEmit`) y el lint en su propio ordenador antes de hacer un commit importante.
 
 #### 4.2.3. Modo de empleo en el desarrollo
 
@@ -832,7 +831,7 @@ node --test test/test.js
 
 - Antes de commits que tocaban lógica solar, sombras, chunks, rutas o la pantalla principal.
 - Como pruebas de regresión tras refactorizaciones (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`).
-- No había CI/CD con GitHub Actions; la ejecución era manual. La verificación de tipos (`npx tsc --noEmit`), el lint y los tests se ejecutan localmente.
+- No había un sistema automático que ejecutara las comprobaciones cada vez que se subía código a GitHub. Cada miembro del equipo ejecutaba los tests, la comprobación de tipos (`npx tsc --noEmit`) y el lint en su propio ordenador antes de hacer un commit importante.
 
 **Evidencias visuales:** *[pendiente de adjuntar capturas de las salidas de backend y mobile-app]*.
 
