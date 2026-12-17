@@ -710,9 +710,14 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
     + Backlog incompleto: Faltaban las estimaciones de muchas historias de usuario.
     + Enlaces a un repositorio antiguo.
   * *Acciones correctivas llevadas a cabo en nuestro proyecto.*
-    Se han tomado medidas para la centralización de la información importante y arreglado los enlaces. Se ha rellenado la página de riesgos. Se han realizado estimaciones de las historias de usuario.  Se han corregido los criterios de aceptación de HU-15 y HU-18.
-
-    Los defectos técnicos aún están pendientes de corrección.
+    + Se han arreglado los enlaces al repositorio antiguo.
+    + Se ha actualizado el README para explicar mejor la instalación.
+    + Se han documentado los requisitos del addon nativo.
+    + Cuando faltan datos de aparcamiento, se muestra un mensaje de error.
+    + Se ha actualizado la documentación, tanto técnica como de Scrum.
+    + Se ha actualizado el backlog.
+    + Se han retirado los elementos de la plantilla del *frontend*
+    + Se ha eliminado el `print` que volcaba la matriz de `shader.py`.
   * *Enlace o anexo con el documento completo de las RTFs recibidas.*
     + Grupo 5: <https://github.com/RENFE-IS-1/RENFE-IS-1/wiki/revisiones_tecnicas_formales#23-sombrapp-pedro-y-rodrigo>
     + Grupo 6: <https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/rtf/Informe_RTF_Buscador_de_Sombras.pdf>
@@ -1017,6 +1022,6 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Contribución global al proyecto:** 
   Mi aportación se centra en una parte concreta del código, la del cálculo de sombras. He desarrollado la mayoría el motor de sombras del backend.
 * **Contribución a la memoria:**
-  + La totalidad de la sección **3. Otras tareas de gestión del proyecto**, a excepción de las descripciones de los riesgos, las medidad de mitigación y las citas.
+  + La sección **3. Otras tareas de gestión del proyecto**, en base al material de los compañeros.
   + Mi parte de la sección **5.4. Contribución individual en el uso de IA**
   + Mi parte de la sección **6. Descripción del trabajo realizado por cada miembro del grupo**
