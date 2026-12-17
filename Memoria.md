@@ -695,7 +695,8 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
 * **RTFs realizadas a otros grupos:**
   * *Preparación y metodología seguida para auditar el proyecto del otro grupo.*
     Para la realización de las RTFs, se ha ejectuado el código del otro grupo, y se ha escogido, bajo el criterio del equipo revisor, que partes revisar más a fondo, tanto del código como de la documentación. Se han revisado dichas partes y se han comunicado los fallos encontrados al otro grupo.
-    + Grupo 1: *[Espacio para comentar las acciones de los revisores]*
+    + Grupo 1: 
+      Se hicieron pruebas del código, buscando discrepancias entre la funcionalidad descrita por las historias de usuario cerradas y la funcionalidad real. Éstas fueron expuestas ante el equipo revisado y recopiladas en el acta. Tabién se revisaron las historias de usuario por sí mismas.
     + Grupo 8: 
       El encargado de la revisión enfermó e hizo lo que pudo. Se revisó la documentación de los sprints y los riesgos, y se expuso lo encontrado en la reunión presencial.
   * *Enlace o anexo con el documento completo de las RTFs realizadas.*
