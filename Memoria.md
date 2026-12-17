@@ -944,27 +944,43 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 
 ### Miembro 1: Galileo García Herraiz
 * **Rol(es) desempeñado(s):** *(Ej. Scrum Master / Desarrollador Backend)*
-* **Tareas realizadas:** *(Listado detallado de funcionalidades implementadas, tests creados, documentación redactada y tareas de gestión).*
 * **Contribución global al proyecto:** *(Valoración y resumen de su aportación al equipo).*
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
 ### Miembro 2: Ouyang Zhou Zhou
 * **Rol(es) desempeñado(s):** Scrum Master y equipo de desarrollo.
-* **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
+
+  - **Cálculo de la ruta óptima (HU-14, HU-15).** Diseño e implementación del algoritmo de Dijkstra adaptado al cálculo de rutas peatonales, permitiendo priorizar la distancia, la sombra o un equilibrio entre ambas mediante un sistema de pesos con comparación del alternativas propuestas `RouteControls.tsx`, `route-api.ts` y `route-comparison.ts`.
+  - **Integración con el módulo de sombras.** Integración del sistema de cálculo de sombras desarrollado por `Víctor` con el algoritmo de rutas, permitiendo calcular los metros de exposición solar de cada tramo.
+  - **Optimización del rendimiento.** Mejora de la eficiencia del algoritmo mediante estructuras de datos compactas, reutilización de memoria, almacenamiento en caché y reducción de consultas innecesarias al módulo de sombras.
+  - ** Mejora de la carga y navegación del mapa 3D.** Mejora del sistema de carga dinámica de fragmentos del mapa (`chunks`), gestión de elementos cercanos y adaptación de los gestos de desplazamiento, zoom e inclinación de la cámara.
+  - **Corrección de errores en los mapas 2D y 3D.** Solución de problemas de alineación entre ambas vistas, errores de proyección y actualización de las sombras al modificar la posición solar..
+  - **Corrección de errores generales de la aplicación.** Solución de incidencias relacionadas con peticiones duplicadas, resultados desactualizados del buscador, permisos de geolocalización, errores de conexión con el backend y reinicio del estado de la simulación solar.
+  - **Corrección de errores en (HU-17, HU-18).** En base al código de `Jose` y `Min`se han corregido algunos errores relacionados con la detección de que no hay aparcamiento.
+  - **Revisiones técnicas y documentación.** Análisis y corrección de las incidencias detectadas durante las revisiones técnicas, actualización del `README.md`, elaboración de `REVISIONES_TECNICAS.md` y documentación de las soluciones implementadas.
+  - **Verificación general del proyecto.** Ejecución y comprobación de las suites de pruebas del proyecto, con un resultado final de 123 pruebas superadas (63 del backend y 60 del frontend), además de la verificación de TypeScript y ESLint sin errores, especialmente durante el Sprint 6.
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+
+  **Gestión:**
+  - **Issues:**He conectado las historias de usuario redactadas por `Min` al tablero e Issues, y movilizado las tareas y marcarlas como done si se terminan en un Sprint.
+  - **Restrospective & Reviews:** He contribuido a la redacción de los retrospectives y reviews de los primeros sprints.
+  - **Riesgos:** aportaciones puntuales en la redacción de posibles riesgos.
+  - **RTFs:** He aportado a la realización del RTF a la app SaludOS  y redactado el acta, mientras que he recibido los cambios y modificado a última hora, los errores más grandes que nos han encontrado en las RTFs hacia nuestro proyecto.
+
+* **Contribución a la memoria:** 
+  - Sección 2.8: **Descripción del contenido del repositorio en GitHub.** (Cómo habéis usado Issues, Projects, Wiki, PRs).
+  - Sección 2.3: **Sprint Reviews.** He copiado la info de los Sprints, y redactado la valoración general del progreso funcional.
+  - Sección 2.4: **Sprint Retrospectives.**  He copiado la info de los Sprints, y redactado la valoración general de la integración entre desarrolladores y cómo ha evolucionado.
 
 ### Miembro 3: Min Guan
 * **Rol(es) desempeñado(s):** 
-* **Tareas realizadas:** 
 * **Contribución global al proyecto:** 
 * **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
 
 ### Miembro 4: José Manuel Lara Domenech
 
 - **Rol(es) desempeñado(s):** Developer.
-
-- **Tareas realizadas:**
 
   **Código y funcionalidades:**
   - **Elección del stack del backend:** propuse usar **Node.js con Express** para el backend, stack que finalmente se adoptó.
