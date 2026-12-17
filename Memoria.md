@@ -613,42 +613,48 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 * **Sprint N Backlog:** *(Tareas desglosadas y relación con el Planning N)*
 
 ### 2.8. Descripción del contenido del repositorio en GitHub
-**Repository (Repositorio):**
-  - Centralización del código fuente del proyecto.
-  - Organización del frontend, backend y pruebas unitarias.
-  - Trabajo cooperativo, entre todos y uso del control de versiones aunque con como máximo 2 ramas simultáneas
 
-**GitHub Wiki:**
-  - Centralización de la documentación del proyecto.
-  - Definición de los roles y responsabilidades del equipo.
-  - Documentación del Product Backlog y las historias de usuario.
-  - Registro de las Planning, Reviews y Retrospectives de cada sprint.
-  - Gestión de riesgos y documentación técnica.
-  - Historias de usuario expandidas
-  - Definición de la Definition of Done (DoD).
+**[Repository (Repositorio)](https://github.com/jolara04-svg/Buscador_Sombras):**
+- Centralización del [código fuente del proyecto](https://github.com/jolara04-svg/Buscador_Sombras/tree/main).
+- Organización del [frontend](https://github.com/jolara04-svg/Buscador_Sombras/tree/main/mobile-app), [backend](https://github.com/jolara04-svg/Buscador_Sombras/tree/main/backend) y pruebas unitarias ([aplicación](https://github.com/jolara04-svg/Buscador_Sombras/tree/main/mobile-app/tests) y [servidor](https://github.com/jolara04-svg/Buscador_Sombras/tree/main/backend/test)).
+- Trabajo cooperativo entre todos y uso del control de versiones, aunque con un máximo de [2 ramas simultáneas](https://github.com/jolara04-svg/Buscador_Sombras/branches).
 
-**GitHub Issues:**
-  - Representación de las historias de usuario como elementos de trabajo.
-  - Asignación de responsabilidades a los integrantes.
-  - Seguimiento del estado de las funcionalidades.
-  - Vinculación entre las historias de usuario, su implementación y cuando se consideran done.
+**[GitHub Wiki](https://github.com/jolara04-svg/Buscador_Sombras/wiki):**
+- Centralización de la [documentación del proyecto](https://github.com/jolara04-svg/Buscador_Sombras/wiki/_pages).
+- Definición de los [roles y responsabilidades del equipo](https://github.com/jolara04-svg/Buscador_Sombras/wiki#equipo-y-roles).
+- Documentación del [Product Backlog](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Backlog-de-producto) y las [historias de usuario](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Historias-de-usuario).
+- Registro de las Planning, Reviews y Retrospectives de cada sprint ([Sprint 1](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-1), [Sprint 2](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-2), [Sprint 3](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-3), [Sprint 4](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-4) y [Sprint 5](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-5)).
+- [Gestión de riesgos](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Riesgos) y documentación técnica ([funciones y API](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Documentaci%C3%B3n-t%C3%A9cnica-Clasificaci%C3%B3n-de-Funciones-y-API) y [addon nativo](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Documentaci%C3%B3n-t%C3%A9cnica-Addon-nativo)).
+- [Historias de usuario expandidas](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Historias-de-usuario).
+- Definición de la [Definition of Done (DoD)](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Definition-of-Done).
 
-**GitHub Projects (Tablero Kanban):**
-  - Visualización del estado general del proyecto.
-  - Organización y seguimiento de las tareas de cada sprint.
-  - Identificación del trabajo pendiente, en desarrollo y terminado.
-  - Apoyo a la planificación y coordinación del equipo.
+**[GitHub Issues](https://github.com/jolara04-svg/Buscador_Sombras/issues?q=is%3Aissue):**
+- Representación de las historias de usuario como elementos de trabajo ([ejemplo de la HU-15](https://github.com/jolara04-svg/Buscador_Sombras/issues/15)).
+- [Asignación de responsabilidades a los integrantes](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Sprint-5).
+- Seguimiento del estado de las funcionalidades ([abiertas](https://github.com/jolara04-svg/Buscador_Sombras/issues?q=is%3Aissue+is%3Aopen) y [cerradas](https://github.com/jolara04-svg/Buscador_Sombras/issues?q=is%3Aissue+is%3Aclosed)).
+- Vinculación entre las historias de usuario, su [implementación](https://github.com/jolara04-svg/Buscador_Sombras/commit/f27a97dda8adea8a5416be8818c361efba4a111c) y cuando se consideran [done](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Definition-of-Done).
 
-**Commits:**
-  - Registro incremental de los cambios realizados.
-  - Identificación de las aportaciones individuales.
-  - Seguimiento de la evolución técnica del producto.
-  - Consulta de versiones anteriores para hacer regresión si una nueva funcionalidad o implementación no nos convence.
+**[GitHub Projects (Tablero Kanban)](https://github.com/users/jolara04-svg/projects/2):**
+- Visualización del [estado general del proyecto](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Backlog-de-producto).
+- Organización y seguimiento de las tareas de cada sprint.
+- Identificación del trabajo pendiente, en desarrollo y terminado.
+- Apoyo a la [planificación y coordinación del equipo](https://github.com/jolara04-svg/Buscador_Sombras/wiki/Memoria#25-sprint-plannings).
 
-**Branches (Ramas):**
-  - Desarrollo independiente de funcionalidades.
-  - Trabajo simultáneo entre distintos integrantes.
-  - Prevención de conflictos al integrar modificaciones, aunque su utilización fue escasa y no siempre fue sistemática.
+**[Commits](https://github.com/jolara04-svg/Buscador_Sombras/commits/main/):**
+- Registro incremental de los cambios realizados.
+- Identificación de las [aportaciones individuales](https://github.com/jolara04-svg/Buscador_Sombras/graphs/contributors).
+- Seguimiento de la evolución técnica del producto.
+- Consulta de [versiones anteriores](https://github.com/jolara04-svg/Buscador_Sombras/tree/0ac4d3dc61d869b5472a3f4c63d95b9e5386f10f) para hacer regresión si una nueva funcionalidad o implementación no nos convence.
+
+**[Branches (Ramas)](https://github.com/jolara04-svg/Buscador_Sombras/branches):**
+- Desarrollo independiente de funcionalidades ([Claude-3d-Webgl](https://github.com/jolara04-svg/Buscador_Sombras/tree/Claude-3d-Webgl)).
+- Trabajo simultáneo entre distintos integrantes.
+- Prevención de conflictos al integrar modificaciones, aunque su utilización fue escasa y no siempre fue sistemática.
+
+**[Pull requests](https://github.com/jolara04-svg/Buscador_Sombras/pulls?q=is%3Apr):**
+- Trabajamos principalmente en la rama [`main`](https://github.com/jolara04-svg/Buscador_Sombras/tree/main) y decidimos no utilizar pull requests. Nuestro proyecto tenía estructura lineal, por capas, es decir, si no terminas la primera capa no puedes empezar la siguiente ya que necesitas que la anterior funcione, por eso no nos hemos encontrado en la necesidad de hacer pull requests.
+- En compensación con eso, hacíamos [pruebas](https://github.com/jolara04-svg/Buscador_Sombras/blob/main/TESTING.txt) de errores y posibles mejoras en todas las nuevas capas que íbamos añadiendo y cada integrante del equipo trabajaba en una funcionalidad aparte de esa misma capa.
+
 
 ---
 
