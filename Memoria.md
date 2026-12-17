@@ -1009,7 +1009,14 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - Redacción de la sección **2.5. Sprint Plannings** (evolución de la planificación a lo largo de los sprints).
 
 ### Miembro 5: Víctor Sánchez Romero
-* **Rol(es) desempeñado(s):** 
+* **Rol(es) desempeñado(s):** Desarrollador
 * **Tareas realizadas:** 
+  + Creación de los shaders que calculan las sombras y de la conexión al servidor.
+  + Documentación del addon nativo.
+  + Depuración del addon nativo (junto a Ouyang)
 * **Contribución global al proyecto:** 
-* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+  Mi aportación se centra en una parte concreta del código, la del cálculo de sombras. He desarrollado la mayoría el motor de sombras del backend.
+* **Contribución a la memoria:**
+  + La totalidad de la sección **3. Otras tareas de gestión del proyecto**, a excepción de las descripciones de los riesgos, las medidad de mitigación y las citas.
+  + Mi parte de la sección **5.4. Contribución individual en el uso de IA**
+  + Mi parte de la sección **6. Descripción del trabajo realizado por cada miembro del grupo**
