@@ -25,9 +25,14 @@
 ---
 
 ## 1. Introducción
-* **Descripción del proyecto:** *(Breve resumen de en qué consiste el sistema desarrollado y su propósito).*
-* **Enlace a la Release definitiva:** *(Añadir enlace a la Release limpia creada en GitHub para la entrega).*
-* **Evolución general:** *(Visión global de cómo ha ido evolucionando el producto y el proceso de trabajo a lo largo del cuatrimestre).*
+
+**SombrApp** es una aplicación para explorar Madrid y parte de su entorno, consultar lugares y planificar desplazamientos a pie con información sobre la exposición solar. Su objetivo es ayudar a peatones y ciclistas a comparar rutas rápidas y alternativas que reduzcan el recorrido al sol, y ofrecer a conductores información relacionada con aparcamientos cercanos.
+
+**Objetivos y alcance.** El producto integra un mapa 2D y un visor 3D con edificios y vegetación, geolocalización, búsqueda de lugares, selección de origen y destino, simulación solar por fecha y hora y opciones de ruta con distintos pesos de tiempo y sombra. El backend sirve datos cartográficos por fragmentos y expone servicios de búsqueda, rutas y aparcamiento. La cobertura de mapas y de sombras es limitada: los tramos sin datos deben tratarse como desconocidos, no como exposición solar confirmada. La disponibilidad de plazas de aparcamiento no está respaldada por un historial de ocupación validado. Aunque la aplicación se diseñó para web y móvil, la validación funcional de entrega se centró principalmente en web y la ejecución móvil nativa no quedó validada.
+
+**Evolución durante el cuatrimestre.** En el Sprint 1 se fijaron el backlog inicial, los roles, las tecnologías y el repositorio. En el Sprint 2 se prepararon los datos del mapa en chunks y se obtuvo una primera versión con vistas 2D y 3D. En el Sprint 3 se incorporaron geolocalización, búsqueda, selección de origen/destino, carga de varios chunks, navegación 3D y las primeras pruebas. En el Sprint 4 se trabajó en la representación de sombras, la vegetación 3D y la estabilidad gráfica, resolviendo problemas de alineación y rendimiento. El Sprint 5 reunió las consultas solares por hora, punto y estación, el refinamiento de las rutas ponderadas, el trabajo relacionado con aparcamientos, pruebas y documentación. La HU-19, de reportes comunitarios del mapa, quedó fuera del alcance de entrega para priorizar las funcionalidades principales. La publicación de la versión final se realiza como cierre del proyecto el 18 de diciembre de 2026.
+
+**Release definitiva:** [SombrApp v1.0.0](https://github.com/jolara04-svg/Buscador_Sombras/releases/tag/v1.0.0).
 
 ---
 
@@ -600,20 +605,71 @@ Como último sprint, el Planning se centró en equilibrar la carga de trabajo, c
 Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pendientes y a este nuevo *workflow* de auto-organización maduro, las estimaciones de tamaño de las HUs fueron muy precisas y pudimos completarlas con éxito dentro del tiempo planificado. Esto demostró que la planificación había evolucionado desde la improvisación inicial hasta una gestión ágil, realista y equilibrada del tiempo, los recursos y el reparto de responsabilidades.
 
 ### 2.6. Product Backlog
-*(Trazabilidad completa de la evolución del Product Backlog: qué historias entraron, cuáles salieron, qué modificaciones sufrieron y qué motivó cada cambio).*
 
-| Versión / Momento | ID Historia | Acción (Añadida / Modificada / Eliminada) | Motivo del cambio |
-| :--- | :--- | :--- | :--- |
-| Inicio / Sprint 1 | HU-01 | Añadida | Requisito inicial del cliente |
-| Sprint 2 | HU-04 | Eliminada | Falta de tiempo / Cambio de alcance |
+El backlog se inició en el Sprint 1 y se refinó durante el desarrollo con criterios de aceptación, prioridad y tamaño. Las páginas de Planning y Review no conservan una instantánea completa del tablero en cada fecha, por lo que la tabla resume únicamente los cambios que sí aparecen en los registros. No consta que se eliminara una historia del backlog: la HU-19 se mantuvo allí, pero se dejó fuera del producto de entrega.
 
-*(Incluir también enlaces o capturas del estado del Backlog en cada etapa).*
+| Momento | Historia o cambio registrado | Motivo y efecto en el alcance |
+| :--- | :--- | :--- |
+| Sprint 1 | Creación y revisión del backlog inicial. | Se establecieron las necesidades iniciales del producto. Las actas disponibles no detallan la fecha de alta de cada HU. |
+| Sprints 2-3 | La HU-03 se desglosó en HU-03.1 (mapa por coordenadas) y HU-03.2 (rotación y zoom del mapa 3D). | La documentación indica que algunas historias eran demasiado grandes y se dividieron en partes más manejables. La ficha de HU-03.2 la relaciona con los Sprints 2 y 3, mientras que la Review del Sprint 3 registra su incorporación; se conserva esa discrepancia sin asignar una fecha de alta no documentada. |
+| Sprint 5 | La HU-17, aparcamiento con sombra, apareció en la Tarea 4 aunque no estaba en la selección inicial de HU. | Añadió al trabajo del sprint el caso de uso de aparcamiento para conductores. La historia expresa ese objetivo, pero el registro no deja constancia de la fecha, aprobación ni motivo concreto del cambio de alcance. |
+| Sprint 5 | La HU-06 se incluyó en la Tarea 4 para corregir el reinicio del estado temporal y la fluidez de la animación. | No fue una historia nueva: su funcionalidad principal ya existía. El trabajo añadido fue de corrección y ajuste, fuera de la selección inicial del Sprint 5. |
+| Sprint 5 y entrega | La HU-19, reportar cambios en el mapa, quedó sin asignar a un sprint y fuera del alcance final. | Se pospuso porque es una función de mantenimiento colaborativo que requiere uso continuado, persistencia y moderación, mientras el equipo priorizaba rutas, sombras, cobertura y estabilidad. La HU permanece en el backlog, no se elimina. |
+| Sprint 5 | La HU-18 no figura en la selección inicial del Planning; las páginas del backlog y de la memoria no coinciden sobre su asignación a Sprint 5. | La discrepancia se mantiene explícita. No se infiere que cumpliera los criterios de aceptación por el cierre de su issue. |
+
+**Reconciliación de estados.** El [Backlog de producto](Backlog-de-producto) conserva una reconciliación fechada el 30/11/2026. En GitHub, las issues #9, #17 y #18 constan cerradas desde el 11/12/2026, mientras que la #19 sigue abierta. El cierre administrativo de una issue no demuestra por sí solo que se verificaran todos sus criterios de aceptación. En particular, el Planning del Sprint 5 registra cambios de alcance para HU-17 y HU-06 sin documentar aprobación y motivo, y el estado de HU-18 no está trazado de forma consistente entre páginas. La aceptación funcional debe contrastarse con la evidencia de la [Definition of Done](Definition-of-Done).
 
 ### 2.7. Sprint Backlog
-*(Pegar el contenido de los Sprint Backlogs utilizados y relacionarlos explícitamente con lo acordado en su correspondiente Sprint Planning).*
-* **Sprint 1 Backlog:** *(Tareas desglosadas y relación con el Planning 1)*
-* **Sprint 2 Backlog:** *(Tareas desglosadas y relación con el Planning 2)*
-* **Sprint N Backlog:** *(Tareas desglosadas y relación con el Planning N)*
+
+Los siguientes listados reproducen las tareas anotadas en cada página y enlazan con su Planning correspondiente. Las marcas de estado son las transcritas de esos registros y no sustituyen la comprobación de aceptación definida en la [Definition of Done](Definition-of-Done).
+
+#### Sprint 1 (21/09/2026-04/10/2026)
+**Planning:** [Sprint 1](Sprint-1). **Objetivo:** establecer las bases del proyecto, organizar el equipo, seleccionar tecnologías y configurar el repositorio.
+
+- [x] Definir las historias de usuario iniciales (#1), equipo completo.
+- [x] Asignar los roles Scrum (#2), equipo completo.
+- [x] Elegir lenguajes y tecnologías (#3), equipo completo.
+- [x] Configurar el repositorio (#4), `@jolara04-svg`, `@Min-Guan` y `@whymee-byte`.
+
+#### Sprint 2 (05/10/2026-18/10/2026)
+**Planning:** [Sprint 2](Sprint-2). **Objetivo:** lograr una primera versión funcional en la que se pudiera visualizar el mapa.
+
+- [x] Revisar las HU, sus criterios de aceptación y prioridades, `@MinGuan`.
+- [x] Investigar tecnologías para el backend, `@JoseManuel`.
+- [x] Localizar una versión actualizada del mapa, dividirla en chunks y preparar su carga progresiva, `@GalileoGarcia`.
+- [x] Crear un visualizador con código limpio, manualmente o supervisando la IA, `@VictorSánchez`.
+- [x] Organizar el proyecto de GitHub y actualizar las historias según sus criterios de aceptación, `@Ouyang`.
+
+#### Sprint 3 (20/10/2026-03/11/2026)
+**Planning:** [Sprint 3](Sprint-3). **Objetivo:** implementar sombras y búsqueda, selección de ruta, geolocalización y navegación/carga de varios chunks en 3D.
+
+- [x] Integrar geolocalización del usuario (HU-01), `@Min`.
+- [x] Implementar shaders y proyección de sombras (HU-07), `@Víctor`.
+- [x] Añadir carga dinámica de varios chunks y navegación 3D con WASD (HU-03.2), `@Ouyang`.
+- [x] Mejorar la interfaz e integrar buscador y selección de origen/destino (HU-11, HU-12), `@Jose`.
+- [x] Añadir código de pruebas unitarias, `@Galileo`.
+
+#### Sprint 4 (03/11/2026-17/11/2026)
+**Planning:** [Sprint 4](Sprint-4). **Objetivo:** integrar rutas ponderadas por sombra, conectar shader y backend, resolver problemas gráficos 3D y revisar riesgos y documentación de API.
+
+- [x] Revisar y actualizar la gestión de riesgos, `@Min`.
+- [x] Conectar el shader con el backend, `@Víctor`.
+- [-] Desarrollar e integrar historias de búsqueda y cálculo de rutas optimizadas por sombra, `@Ouyang`.
+- [x] Implementar la simulación solar (HU-06), `@Jose`.
+- [x] Solucionar errores de proyección gráfica 3D y completar HU-07, `@Galileo`.
+
+La Review del Sprint 4 también registra la incorporación de vegetación 3D en una capa paralela a los edificios y la resolución de problemas de alineación y rendimiento. Se presenta como resultado registrado en la Review, no como una tarea adicional del Planning.
+
+#### Sprint 5 (17/11/2026-01/12/2026)
+**Planning:** [Sprint 5](Sprint-5). **Objetivo:** desarrollar el enrutamiento con pesos dinámicos basados en sombras y consultas geoespaciales y temporales. **Selección inicial:** HU-08, HU-09, HU-10, HU-13, HU-14, HU-15 y HU-16.
+
+- [x] Implementar análisis estacional y consultas de sombra por punto y hora (HU-08, HU-09, HU-10), `@Min`.
+- [x] Corregir errores relacionados con el shader, `@Víctor`.
+- [x] Desarrollar e integrar búsqueda y cálculo de rutas optimizadas por sombra, `@Ouyang`.
+- [x] Actualizar documentación, implementar el trabajo de aparcamiento con sombra (HU-17) y mejorar la simulación solar (HU-06), `@Jose`.
+- [x] Actualizar la documentación del proyecto, `@Galileo`.
+
+La Tarea 4 incorporó HU-17 y correcciones de HU-06 después de la selección inicial, tal como se explica en [2.6](#26-product-backlog). La página del Sprint 5 indica que su Review seguía pendiente al 30/11/2026. La entrega de la Release v1.0.0 se publica el 18/12/2026, después de las fechas planificadas del sprint; por ello, no se reescriben retrospectivamente sus marcas de Planning como resultados de Review.
 
 ### 2.8. Descripción del contenido del repositorio en GitHub
 
@@ -937,7 +993,8 @@ El uso intensivo de IA presentó cuatro desafíos fundamentales que tuvimos que 
 A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su flujo de trabajo personal.
 
 **Galileo (Product Owner)**
-*[Espacio para que Galileo añada su experiencia: ej. uso de IA para la definición de la visión del producto, creación de los primeros prompts para el visor 3D, etc.]*
+
+En el equipo se emplearon las herramientas de IA generativa descritas en la sección 5.1. En mi caso, utilicé IA como apoyo en todas las tareas de programación en las que trabajé. No la utilicé para redactar planificaciones de sprints ni para definir la visión del producto. En algunas decisiones técnicas sí la consulté para explorar y comparar alternativas. Mi experiencia fue la de un apoyo para implementar y valorar opciones, no la de delegar en la IA la decisión sobre qué solución incorporar: la elección debe responder a las necesidades del proyecto y ser revisada con el equipo.
 
 **Ouyang (Scrum Master)**
 Todo el código que he aportado a este proyecto fue generado con la IA, especialmente la parte de resolución de errores de compilación y visualización y el cálculo de las rutas más rápidas,  destacaría que con su ayuda, hemos podido avanzar mucho más rápido de lo que antes se había podido,  expandiendo un poco la idea de corrección de errores, he implementado la IA para que en base a mi lógica pueda encontrarme fallas, o posibles riesgos que no hallaos tenido en cuenta, o incluso cosas tan sencillas como inicializar nuestro proyecto. A la hora de utilizar Scrum y el criterio INVEST correctamente también me he basado un poco en ella para preguntarle situaciones concretas como deberíamos proceder teniendo en cuenta esta metodología como por ejemplo: Como organizarías la wiki para que muestre transparencia y simplicidad?
@@ -977,9 +1034,14 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 ## 6. Descripción del trabajo realizado por cada miembro del grupo
 
 ### Miembro 1: Galileo García Herraiz
-* **Rol(es) desempeñado(s):** *(Ej. Scrum Master / Desarrollador Backend)*
-* **Contribución global al proyecto:** *(Valoración y resumen de su aportación al equipo).*
-* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+* **Rol(es) desempeñado(s):** Product Owner y desarrollador.
+* **Contribución global al proyecto:**
+  - **Product Owner:** contribución a mantener el objetivo del producto y a coordinar el seguimiento y priorización del trabajo con el equipo, procurando que las funcionalidades respondieran a las necesidades de peatones, ciclistas y conductores.
+  - **Visor 3D y backend de mapas:** trabajo en la preparación de los datos cartográficos en chunks de acuerdo con los estandares comunes a las herramientas de navegación más populares y su carga progresiva, para no tener que cargar el mapa completo de una vez. También participó en la evolución del visor 3D y en la resolución de problemas de representación gráfica y alineación.
+  - **Vegetación y sombras:** colaboración en el trabajo de la capa de vegetación 3D utilizada en la visualización de sombras y en los ajustes necesarios para que su representación y rendimiento fueran adecuados.
+  - **Pruebas:** incorporación de código de pruebas unitarias durante el Sprint 3 y colaboración en la verificación del producto a medida que se integraban funcionalidades.
+  - **Documentación:** actualización de la documentación del proyecto durante el Sprint 5 y aportación a la memoria y wiki finales.
+* **Contribución a la memoria:** actualización de esta ficha individual y de la información sobre la evolución del proyecto, contrastándola con los Plannings, Reviews y el backlog. Las responsabilidades de implementación se repartieron siguiendo scrum, asumase trabajo conjunto cuando las fuentes no identifican un autor en concreto.
 
 ### Miembro 2: Ouyang Zhou Zhou
 * **Rol(es) desempeñado(s):** Scrum Master y equipo de desarrollo.
