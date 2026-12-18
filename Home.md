@@ -25,7 +25,7 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas con menor exposic
 - [Definition of Done](Definition-of-Done): evidencia necesaria para aceptar una historia.
 - [Registro de riesgos](Riesgos): riesgos activos, contingencias y seguimiento.
 - [Documentación de funciones y API](Documentación-Técnica:-Clasificación-de-Funciones-y-API).
-- [Documentación del addon nativo de sombras](Documentación-Técnica:-%22shaders%22-native-addon).
+- [Documentación del addon nativo de sombras](Documentación-técnica-Addon-nativo).
 - [Sprint 1](Sprint-1), [Sprint 2](Sprint-2), [Sprint 3](Sprint-3), [Sprint 4](Sprint-4) y [Sprint 5](Sprint-5).
 - [Reflexión final](Reflexión-final), marcada como borrador hasta el cierre de Sprint 5.
 
