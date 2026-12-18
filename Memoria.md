@@ -958,7 +958,7 @@ Mi *workflow* para el código consistía en:
 2.  Diseñar un *prompt* eficiente y pasárselo a DeepSeek para que me indicara cómo mejorarlo y si existía riesgo de que Gemini CLI se bloqueara.
 3.  Enviar el *prompt* a Gemini CLI (a menudo pidiendo primero un plan sin modificar código) y aceptar o denegar los *diffs* propuestos.
 
-Para la documentación, redactaba todas mis ideas y la proto-estructura de la sección, y le pedía a la IA que mejorara la redacción y la claridad.
+Para la documentación, redactaba todas mis ideas y la proto-estructura de la sección, y le pedía a la IA que mejorara la redacción y la claridad. Además, usé la IA como apoyo para localizar y listar archivos del repositorio (por ejemplo, enumerar los archivos de test y las dependencias de testing de los `package.json`), lo que me ayudó a hacer inventario de lo que ya existía antes de redactar la sección de pruebas.
 
 **Víctor**
 Yo apenas he utilizado la IA (de hecho, no tengo ni la suscripción gratuita). Por tanto, mi experiencia ha sido principalmente pegarme contra las IAs de los demás. En palabras de José:
