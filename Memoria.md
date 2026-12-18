@@ -858,10 +858,10 @@ node --napi-modules test/test.js
 
 *Figura 5. `node --napi-modules test/test.js` en backend/shaders: 9 pruebas, 9 superadas.*
 
-- **Backend:** 45 pruebas, 45 superadas, 0 fallos, ~631 ms.
+- **Backend:** 63 pruebas, 63 superadas, 0 fallos, ~631 ms.
 - **Mobile-app:** 60 pruebas, 60 superadas, 0 fallos, ~1.062 ms.
 - **Shaders:** 9 pruebas, 9 superadas, 0 fallos.
-- **Total ejecutado y superado:** 114 pruebas (54 backend + 60 mobile-app).
+- **Total ejecutado y superado:** 132 pruebas (72 backend + 60 mobile-app).
 
 **Cuándo se ejecutaban:**
 
