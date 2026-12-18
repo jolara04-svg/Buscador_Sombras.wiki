@@ -984,7 +984,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   * **Código y funcionalidades:**
     * **Mapa con mi ubicación (HU-01):** integración de la geolocalización del usuario en el mapa (Sprint 3), gestionando la visualización de la posición actual sobre el mapa.
     * **Consulta de sombra por hora (HU-08):** implementación de la selección de una hora específica para mostrar el estado y las sombras correspondientes en el mapa en ese momento (Sprint 5).
-    * **Consulta de sombra por punto (HU-09):** desarrollo del análisis de sombra para un punto seleccionado del mapa a lo largo de la franja horaria diurna, mostrando intervalos con hora local, estado y duración, e indicando «Sombra no calculable» cuando no hay datos de cobertura o cálculo geométrico disponible (Sprint 5).
+    * **Consulta de sombra por punto (HU-09):** desarrollo del análisis de sombra para un punto seleccionado del mapa a lo largo de la franja horaria diurna, mostrando intervalos con hora local, estado y duración (Sprint 5).
     * **Evolución estacional de la sombra (HU-10):** incorporación del selector de estación (primavera, verano, otoño, invierno) para comparar la sombra en distintas estaciones y actualizar automáticamente la inclinación y posición del sol en el mapa (Sprint 5).
     * **Pruebas unitarias y apoyo en parkings:** creación y ejecución de pruebas unitarias para cada una de las historias de usuario desarrolladas (HU-01, HU-08, HU-09 y HU-10), además de la colaboración en el Sprint 5 apoyando en los tests de las historias de usuario de parkings.
   * **Gestión:**
