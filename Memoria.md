@@ -798,9 +798,12 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 | Archivo de test | Herramienta | Unidad/componente | Funcionalidad cubierta | Tipo |
 | :--- | :--- | :--- | :--- | :--- |
 | `backend/test/compact-routing.test.js` | `node:test` | `createCompactRouter`, `makeAdjacency`, `dijkstra` | Enrutamiento CSR y comparación con Dijkstra (HU-13, HU-14) | Unitaria |
-| `backend/test/coordinate-routing.test.js` | `node:test` | `createRouteService`, `snapRoutePoints` | Rutas por coordenadas, caché, cobertura, snap points (HU-13, HU-14, HU-15) | Unitaria |
+| `backend/test/coordinate-routing.test.js` | `node:test` | `createRouteService`, `snapRoutePoints`, `validateRouteRequest` | Rutas por coordenadas, caché, cobertura, snap points (HU-13, HU-14, HU-15) | Unitaria |
 | `backend/test/rolling-routing.test.js` | `node:test` | `createRollingPlanner` | Planificación temporal deslizante (HU-14, HU-15) | Unitaria |
-| `backend/test/server.test.js` | `node:test` + Express | Endpoints API | `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search` | Integración HTTP |
+| `backend/test/server.test.js` | `node:test` + Express | Endpoints API | `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search`, `/api/routes`, `/api/parkings` | Integración HTTP |
+| `backend/test/parking-hu17.test.js` | `node:test` + Express | Endpoint `/api/parkings` | Consulta de aparcamientos cercanos: ordenación por distancia, filtrado por radio, validación de coordenadas, límite de 30 resultados (HU-17) | Integración HTTP |
+| `backend/test/parking-hu18.test.js` | `node:test` + Express + FS | Endpoint `POST /api/parkings/:id/request` | Registro y conteo de consultas de aparcamiento por hora, persistencia en `parking_stats.json`, validación de IDs (HU-18) | Integración HTTP / FS |
+| `backend/test/server-launcher.js` | `node:net`, `node:http` | Reasignación de puertos | Lanzamiento de servidor Express en puerto dinámico para los tests de integración de parkings | Helper / auxiliar (no es test; 0 pruebas) |
 | `backend/test/shadow-routing.test.js` | `node:test` | `maskAt`, `atlasAt`, `evaluateEdge`, `dijkstra`, `buildGraph`, `combineShadowSources` | Sombras, atlas, Dijkstra (HU-07, HU-14) | Unitaria |
 | `backend/test/victor-routing.test.js` | `node:test` | `createVictorRouteService`, `createNativeRouteClient`, `installVictorRoutes` | Adaptador Victor, proceso nativo, HTTP (HU-14, HU-15) | Unitaria |
 | `backend/shaders/test/test.js` | `node:test` | `shadowcalc` (addon C++) | Inicialización, argumentos, errores nativos (HU-07) | Unitaria |
