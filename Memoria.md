@@ -987,7 +987,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - **Corrección de errores generales de la aplicación.** Solución de incidencias relacionadas con peticiones duplicadas, resultados desactualizados del buscador, permisos de geolocalización, errores de conexión con el backend y reinicio del estado de la simulación solar.
   - **Corrección de errores en (HU-17, HU-18).** En base al código de `Jose` y `Min`se han corregido algunos errores relacionados con la detección de que no hay aparcamiento.
   - **Revisiones técnicas y documentación.** Análisis y corrección de las incidencias detectadas durante las revisiones técnicas, actualización del `README.md`, elaboración de `REVISIONES_TECNICAS.md` y documentación de las soluciones implementadas.
-  - **Verificación general del proyecto.** Ejecución y comprobación de las suites de pruebas del proyecto, con un resultado final de 123 pruebas superadas (63 del backend y 60 del frontend), además de la verificación de TypeScript y ESLint sin errores, especialmente durante el Sprint 6.
+  - **Verificación general del proyecto.** Ejecución y comprobación de las suites de pruebas del proyecto, con un resultado final de 132 pruebas superadas (63 del backend, 60 del frontend y 9 de los shaders), además de la verificación de TypeScript y ESLint sin errores, especialmente durante el Sprint 6.
 
   **Gestión:**
   - **Issues:**He conectado las historias de usuario redactadas por `Min` al tablero e Issues, y movilizado las tareas y marcarlas como done si se terminan en un Sprint.
