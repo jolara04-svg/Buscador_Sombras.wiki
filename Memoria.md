@@ -838,6 +838,19 @@ node --napi-modules test/test.js
 
 **Evidencia de ejecución:**
 
+- **Backend:** 63 pruebas, 63 superadas, 0 fallos, ~631 ms.
+- **Mobile-app:** 60 pruebas, 60 superadas, 0 fallos, ~1.062 ms.
+- **Shaders:** 9 pruebas, 9 superadas, 0 fallos.
+- **Total ejecutado y superado:** 132 pruebas (63 backend + 60 mobile-app + 9 shaders).
+
+**Cuándo se ejecutaban:**
+
+- Antes de commits que tocaban lógica solar, sombras, chunks, rutas o la pantalla principal.
+- Como comprobación de que los cambios no rompían funcionalidades ya existentes (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`), volviendo a ejecutar los tests que ya estaban escritos.
+- No había un sistema automático que ejecutara las comprobaciones cada vez que se subía código a GitHub. Cada miembro del equipo ejecutaba los tests, la comprobación de tipos (`npx tsc --noEmit`) y el lint en su propio ordenador antes de hacer un commit importante.
+
+**Evidencias visuales:** 
+
 ![Tests backend 1](https://github.com/jolara04-svg/Buscador_Sombras/raw/main/docs/evidencias/tests-backend1.jpg)
 
 *Figura 1. `node --test test/*.test.js` (primera parte)*
@@ -858,18 +871,6 @@ node --napi-modules test/test.js
 
 *Figura 5. `node --napi-modules test/test.js` en backend/shaders: 9 pruebas, 9 superadas.*
 
-- **Backend:** 63 pruebas, 63 superadas, 0 fallos, ~631 ms.
-- **Mobile-app:** 60 pruebas, 60 superadas, 0 fallos, ~1.062 ms.
-- **Shaders:** 9 pruebas, 9 superadas, 0 fallos.
-- **Total ejecutado y superado:** 132 pruebas (63 backend + 60 mobile-app + 9 shaders).
-
-**Cuándo se ejecutaban:**
-
-- Antes de commits que tocaban lógica solar, sombras, chunks, rutas o la pantalla principal.
-- Como comprobación de que los cambios no rompían funcionalidades ya existentes (por ejemplo, al ajustar los frames fijos de la simulación solar o al modificar `ShadowMap`), volviendo a ejecutar los tests que ya estaban escritos.
-- No había un sistema automático que ejecutara las comprobaciones cada vez que se subía código a GitHub. Cada miembro del equipo ejecutaba los tests, la comprobación de tipos (`npx tsc --noEmit`) y el lint en su propio ordenador antes de hacer un commit importante.
-
-**Evidencias visuales:** *[pendiente de adjuntar capturas de las salidas de backend y mobile-app]*.
 
 ---
 
