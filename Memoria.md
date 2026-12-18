@@ -844,7 +844,7 @@ node --napi-modules test/test.js
 
 ![Tests backend 2](https://github.com/jolara04-svg/Buscador_Sombras/raw/main/docs/evidencias/tests-backend2.jpg)
 
-*Figura 2. `node --test test/*.test.js` en backend: 45 pruebas, 45 superadas.*
+*Figura 2. `node --test test/*.test.js` en backend: 63 pruebas, 63 superadas.*
 
 ![Tests mobile-app 1](https://github.com/jolara04-svg/Buscador_Sombras/raw/main/docs/evidencias/tests-mobile1.jpg)
 
