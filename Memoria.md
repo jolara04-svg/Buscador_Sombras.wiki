@@ -835,7 +835,7 @@ cd mobile-app
 node --test tests/*.test.cjs
 
 cd backend/shaders
-node --test test/test.js
+node --napi-modules test/test.js
 ```
 
 **Evidencia de ejecución:**
@@ -858,7 +858,7 @@ node --test test/test.js
 
 ![Tests shaders](docs/evidencias/tests-shaders.jpg)
 
-*Figura 4. `node --napi-modules test/test.js` en backend/shaders: 9 pruebas, 9 superadas.*
+*Figura 5. `node --napi-modules test/test.js` en backend/shaders: 9 pruebas, 9 superadas.*
 
 - **Backend:** 45 pruebas, 45 superadas, 0 fallos, ~631 ms.
 - **Mobile-app:** 60 pruebas, 60 superadas, 0 fallos, ~1.062 ms.
