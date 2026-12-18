@@ -990,7 +990,7 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - **Verificación general del proyecto.** Ejecución y comprobación de las suites de pruebas del proyecto, con un resultado final de 132 pruebas superadas (63 del backend, 60 del frontend y 9 de los shaders), además de la verificación de TypeScript y ESLint sin errores, especialmente durante el Sprint 6.
 
   **Gestión:**
-  - **Issues:**He conectado las historias de usuario redactadas por `Min` al tablero e Issues, y movilizado las tareas y marcarlas como done si se terminan en un Sprint.
+  - **Issues:** He conectado las historias de usuario redactadas por `Min` al tablero e Issues, y movilizado las tareas y marcarlas como done si se terminan en un Sprint.
   - **Restrospective & Reviews:** He contribuido a la redacción de los retrospectives y reviews de los primeros sprints.
   - **Riesgos:** aportaciones puntuales en la redacción de posibles riesgos. 
   - **RTFs:**  He aportado a la realización del RTF a la app SaludOS  y redactado el acta, mientras que he recibido los cambios y modificado a última hora, los errores más grandes que nos han encontrado en las RTFs hacia nuestro proyecto.
