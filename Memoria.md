@@ -978,10 +978,30 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   - Sección 2.3: **Sprint Reviews.** He copiado la info de los Sprints, y redactado la valoración general del progreso funcional.
   - Sección 2.4: **Sprint Retrospectives.**  He copiado la info de los Sprints, y redactado la valoración general de la integración entre desarrolladores y cómo ha evolucionado.
 
-### Miembro 3: Min Guan
-* **Rol(es) desempeñado(s):** 
-* **Contribución global al proyecto:** 
-* **Contribución a la memoria:** *(Que parte de la memoria he realizado Usted)*
+### Miembro: Min Guan
+
+* **Rol(es) desempeñado(s):** Developer
+  * **Código y funcionalidades:**
+    * **Mapa con mi ubicación (HU-01):** integración de la geolocalización del usuario en el mapa (Sprint 3), gestionando la visualización de la posición actual sobre el mapa.
+    * **Consulta de sombra por hora (HU-08):** implementación de la selección de una hora específica para mostrar el estado y las sombras correspondientes en el mapa en ese momento (Sprint 5).
+    * **Consulta de sombra por punto (HU-09):** desarrollo del análisis de sombra para un punto seleccionado del mapa a lo largo de la franja horaria diurna, mostrando intervalos con hora local, estado y duración, e indicando «Sombra no calculable» cuando no hay datos de cobertura o cálculo geométrico disponible (Sprint 5).
+    * **Evolución estacional de la sombra (HU-10):** incorporación del selector de estación (primavera, verano, otoño, invierno) para comparar la sombra en distintas estaciones y actualizar automáticamente la inclinación y posición del sol en el mapa (Sprint 5).
+    * **Pruebas unitarias y apoyo en parkings:** creación y ejecución de pruebas unitarias para cada una de las historias de usuario desarrolladas (HU-01, HU-08, HU-09 y HU-10), además de la colaboración en el Sprint 5 apoyando en los tests de las historias de usuario de parkings.
+  * **Gestión:**
+    * **Configuración inicial del repositorio:** participación en la configuración del repositorio en el Sprint 1.
+    * **Historias de usuario, priorización y criterios INVEST:** redacción y revisión de los criterios de aceptación, prioridades y estimaciones de tamaño de las historias de usuario, verificando además que cumplen los criterios INVEST (Sprint 2).
+    * **Issues y tablero:** vinculación de las historias de usuario con el tablero y las *Issues*, además del seguimiento y actualización de las tareas (moviéndolas y marcándolas como *Done* al completarse en cada sprint).
+    * **Retrospectives y Reviews:** participación en la redacción de las *Sprint Retrospectives* y *Sprint Reviews* en casi todos los sprints.
+    * **Gestión de riesgos:** colaboración junto con otros miembros del equipo en la identificación y redacción de posibles riesgos del proyecto, encargándome especialmente de su revisión, corrección y actualización (Sprint 4).
+    * **RTFs:** colaboración en la revisión técnica formal (RTF) realizada a la aplicación SaludOS y redacción del acta correspondiente; además de recibir el feedback de las RTFs hechas a nuestro proyecto y corregir los errores principales detectados.
+
+* **Contribución global al proyecto:** Mi aportación ha combinado el desarrollo funcional —centrado en la geolocalización del usuario (HU-01) y en las consultas de sombra por hora, por punto y por estación (HU-08, HU-09 y HU-10), junto con sus correspondientes pruebas unitarias— con tareas de organización, seguimiento y calidad. En este ámbito he participado en la configuración inicial del repositorio, la definición completa de los criterios de aceptación, prioridades, tamaños y validación INVEST de las historias de usuario, la gestión del tablero e *Issues*, la redacción de *Retrospectives* y *Reviews* en casi todos los sprints, la colaboración en la gestión de riesgos junto con otros compañeros y las revisiones técnicas formales (RTFs). Asimismo, en el Sprint 5 colaboré apoyando en los tests de las funcionalidades de parkings y trabajé de forma coordinada con el equipo a lo largo de los distintos sprints.
+
+* **Contribución a la memoria:**
+  * Redacción de la **Sección 2.1 (Estructura y funcionamiento del equipo)**.
+  * Redacción de la **Sección 2.2 (Historias de Usuario)**, incluyendo la recopilación de todas las HUs (también las que quedaron fuera), sus estimaciones justificadas y criterios INVEST.
+  * Redacción de mi parte en la **Sección 5.4 (Contribución individual en el uso de IA)**.
+  * Redacción de mi parte en la **Sección 6 (Descripción del trabajo realizado por cada miembro del grupo)**.
 
 ### Miembro 4: José Manuel Lara Domenech
 
