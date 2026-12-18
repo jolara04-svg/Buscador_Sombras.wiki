@@ -487,7 +487,7 @@ Estos fallos internos son muy perjudiciales, por lo que en los próximos Sprints
 Hemos conseguido avanzar en la integración del mapa 2D y la visualización 3D de las sombras, mejorando su alineación y representación. Hemos incorporado funcionalidades que mejoran la experiencia del usuario, como la geolocalización, el buscador de lugares y la selección de origen y destino. Hemos conseguido resolver problemas técnicos relacionados con la proyección de sombras y la carga dinámica de edificios y hemos incorporado pruebas automatizadas tanto en el backend como en la aplicación móvil, sentando las bases para detectar posibles errores en futuras modificaciones.
 - Todas estas modificaciones fueron introducidas gracias al feedback propuesto por los otros equipos.
 
-**Reflexión: **  Durante este último sprint nos hemos dividido mejor las tareas los que antes se encargaban del desarrollo cambiaron a hacer la especificación del github y viceversa. Seguimos teniendo un problema bastante grave de comunicación, pero hemos estado mejorando respecto al Sprint 4. El principal problema era que dejamos los RTFs para muy tarde lo que hizo que no tuviéramos tiempo de realizar los cambios necesario entre otras cosas.
+**Reflexión:**  Durante este último sprint nos hemos dividido mejor las tareas los que antes se encargaban del desarrollo cambiaron a hacer la especificación del github y viceversa. Seguimos teniendo un problema bastante grave de comunicación, pero hemos estado mejorando respecto al Sprint 4. El principal problema era que dejamos los RTFs para muy tarde lo que hizo que no tuviéramos tiempo de realizar los cambios necesario entre otras cosas.
 
 ---
 #### 2.4.6 Retrospective final del proyecto entero:
