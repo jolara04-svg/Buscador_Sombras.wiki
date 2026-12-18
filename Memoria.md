@@ -703,9 +703,8 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
     + Grupo 8: 
       El encargado de la revisión enfermó e hizo lo que pudo. Se revisó la documentación de los sprints y los riesgos, y se expuso lo encontrado en la reunión presencial.
   * *Enlace o anexo con el documento completo de las RTFs realizadas.*
-    + Grupo 1: <https://github.com/acueva03/PROYECTO-APP-SALUD/blob/main/doc/Revisados/ACTA%20REUNI%C3%93N%20CON%20GRUPO%208.md>
-    + Grupo 8: <https://github.com/ddavid07/UniMovil/blob/main/docs/meetings/2026-11-30-rtf-unimovil-grupo-7.md>
-    > Enlaces temporales; habría que subir los documetos y enlazarlos.
+    + Grupo 1: <https://github.com/jolara04-svg/Buscador_Sombras/blob/main/docs/RTFs/Acta_revision_tecnica_SaludOS_v2%20(1).pdf>
+    + Grupo 8: <https://github.com/jolara04-svg/Buscador_Sombras/blob/main/docs/RTFs/Acta-Revision-Grupo-8.pdf>
 * **RTFs recibidas de otros grupos:**
   * *Análisis de los defectos/mejoras detectados por los revisores.*
     Se nos ha revisado tanto la documentación como el código. En el aspecto de documentación, destaca:
@@ -722,9 +721,8 @@ Según la página de riesgos, el procedimiento de gestión es el siguiente:
     + Se han retirado los elementos de la plantilla del *frontend*
     + Se ha eliminado el `print` que volcaba la matriz de `shader.py`.
   * *Enlace o anexo con el documento completo de las RTFs recibidas.*
-    + Grupo 5: <https://github.com/RENFE-IS-1/RENFE-IS-1/wiki/revisiones_tecnicas_formales#23-sombrapp-pedro-y-rodrigo>
-    + Grupo 6: <https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/rtf/Informe_RTF_Buscador_de_Sombras.pdf>
-    > Enlaces temporales; habría que subir los documetos y enlazarlos.
+    + Grupo 5: <https://github.com/jolara04-svg/Buscador_Sombras/blob/main/docs/RTFs/Revision_SombrApp2.0.pdf>
+    + Grupo 6: <https://github.com/jolara04-svg/Buscador_Sombras/blob/main/docs/RTFs/Informe_RTF_Buscador_de_Sombras.pdf>
 ---
 
 ## 4. Código y Pruebas
