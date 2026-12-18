@@ -31,6 +31,7 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas con menor exposic
 
 ## Enlaces rápidos
 
+- [Memoria](Memoria)
 - [Backlog de producto](Backlog-de-producto)
 - [Historias de usuario](Historias-de-usuario)
 - [Registro de riesgos](Riesgos)
