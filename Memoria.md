@@ -994,7 +994,7 @@ A continuación, cada miembro del equipo detalla cómo ha integrado la IA en su 
 
 **Galileo (Product Owner)**
 
-En el equipo se emplearon las herramientas de IA generativa descritas en la sección 5.1. En mi caso, utilicé IA como apoyo en todas las tareas de programación en las que trabajé. No la utilicé para redactar planificaciones de sprints ni para definir la visión del producto. En algunas decisiones técnicas sí la consulté para explorar y comparar alternativas. Mi experiencia fue la de un apoyo para implementar y valorar opciones, no la de delegar en la IA la decisión sobre qué solución incorporar: la elección debe responder a las necesidades del proyecto y ser revisada con el equipo.
+En el equipo se emplearon las herramientas de IA generativa descritas en la sección 5.1. En mi caso, utilicé IA como apoyo en todas las tareas de programación en las que trabajé. No la utilicé para redactar documentación ni para definir la visión del producto. En algunas decisiones técnicas sí la consulté para explorar y comparar alternativas. Mi experiencia fue la de un apoyo para implementar y valorar opciones, no la de delegar en la IA la decisión sobre qué solución incorporar: la elección debía responder a las necesidades del proyecto y revisarse dentro del equipo.
 
 **Ouyang (Scrum Master)**
 Todo el código que he aportado a este proyecto fue generado con la IA, especialmente la parte de resolución de errores de compilación y visualización y el cálculo de las rutas más rápidas,  destacaría que con su ayuda, hemos podido avanzar mucho más rápido de lo que antes se había podido,  expandiendo un poco la idea de corrección de errores, he implementado la IA para que en base a mi lógica pueda encontrarme fallas, o posibles riesgos que no hallaos tenido en cuenta, o incluso cosas tan sencillas como inicializar nuestro proyecto. A la hora de utilizar Scrum y el criterio INVEST correctamente también me he basado un poco en ella para preguntarle situaciones concretas como deberíamos proceder teniendo en cuenta esta metodología como por ejemplo: Como organizarías la wiki para que muestre transparencia y simplicidad?
@@ -1037,11 +1037,11 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
 * **Rol(es) desempeñado(s):** Product Owner y desarrollador.
 * **Contribución global al proyecto:**
   - **Product Owner:** contribución a mantener el objetivo del producto y a coordinar el seguimiento y priorización del trabajo con el equipo, procurando que las funcionalidades respondieran a las necesidades de peatones, ciclistas y conductores.
-  - **Visor 3D y backend de mapas:** trabajo en la preparación de los datos cartográficos en chunks de acuerdo con los estandares comunes a las herramientas de navegación más populares y su carga progresiva, para no tener que cargar el mapa completo de una vez. También participó en la evolución del visor 3D y en la resolución de problemas de representación gráfica y alineación.
+  - **Visor 3D y backend de mapas:** trabajo en la preparación de los datos cartográficos en chunks y su carga progresiva, para no tener que cargar el mapa completo de una vez. También participó en la evolución del visor 3D y en la resolución de problemas de representación gráfica y alineación.
   - **Vegetación y sombras:** colaboración en el trabajo de la capa de vegetación 3D utilizada en la visualización de sombras y en los ajustes necesarios para que su representación y rendimiento fueran adecuados.
   - **Pruebas:** incorporación de código de pruebas unitarias durante el Sprint 3 y colaboración en la verificación del producto a medida que se integraban funcionalidades.
-  - **Documentación:** actualización de la documentación del proyecto durante el Sprint 5 y aportación a la memoria y wiki finales.
-* **Contribución a la memoria:** actualización de esta ficha individual y de la información sobre la evolución del proyecto, contrastándola con los Plannings, Reviews y el backlog. Las responsabilidades de implementación se repartieron siguiendo scrum, asumase trabajo conjunto cuando las fuentes no identifican un autor en concreto.
+  - **Documentación:** actualización de la documentación del proyecto durante el Sprint 5 y aportación a la memoria y a la wiki de cierre.
+* **Contribución a la memoria:** actualización de esta ficha individual y de la información sobre la evolución del proyecto, contrastándola con los Plannings, Reviews y el backlog. Las responsabilidades de implementación se describen como trabajo colaborativo cuando las fuentes no identifican una autoría exclusiva.
 
 ### Miembro 2: Ouyang Zhou Zhou
 * **Rol(es) desempeñado(s):** Scrum Master y equipo de desarrollo.
