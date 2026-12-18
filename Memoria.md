@@ -797,19 +797,19 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 
 | Archivo de test | Herramienta | Unidad/componente | Funcionalidad cubierta | Tipo |
 | :--- | :--- | :--- | :--- | :--- |
-| `backend/test/compact-routing.test.js` | `node:test` | `createCompactRouter`, `makeAdjacency`, `dijkstra` | Enrutamiento CSR y comparación con Dijkstra (HU-13, HU-14) | Unitaria / integración |
-| `backend/test/coordinate-routing.test.js` | `node:test` | `createRouteService`, `snapRoutePoints` | Rutas por coordenadas, caché, cobertura, snap points (HU-13, HU-14, HU-15) | Unitaria / integración |
+| `backend/test/compact-routing.test.js` | `node:test` | `createCompactRouter`, `makeAdjacency`, `dijkstra` | Enrutamiento CSR y comparación con Dijkstra (HU-13, HU-14) | Unitaria |
+| `backend/test/coordinate-routing.test.js` | `node:test` | `createRouteService`, `snapRoutePoints` | Rutas por coordenadas, caché, cobertura, snap points (HU-13, HU-14, HU-15) | Unitaria |
 | `backend/test/rolling-routing.test.js` | `node:test` | `createRollingPlanner` | Planificación temporal deslizante (HU-14, HU-15) | Unitaria |
 | `backend/test/server.test.js` | `node:test` + Express | Endpoints API | `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search` | Integración HTTP |
 | `backend/test/shadow-routing.test.js` | `node:test` | `maskAt`, `atlasAt`, `evaluateEdge`, `dijkstra`, `buildGraph`, `combineShadowSources` | Sombras, atlas, Dijkstra (HU-07, HU-14) | Unitaria |
-| `backend/test/victor-routing.test.js` | `node:test` | `createVictorRouteService`, `createNativeRouteClient`, `installVictorRoutes` | Adaptador Victor, proceso nativo, HTTP (HU-14, HU-15) | Unitaria / integración |
+| `backend/test/victor-routing.test.js` | `node:test` | `createVictorRouteService`, `createNativeRouteClient`, `installVictorRoutes` | Adaptador Victor, proceso nativo, HTTP (HU-14, HU-15) | Unitaria |
 | `backend/shaders/test/test.js` | `node:test` | `shadowcalc` (addon C++) | Inicialización, argumentos, errores nativos (HU-07) | Unitaria |
 | `mobile-app/tests/chunk-stream.test.cjs` | `node:test` | `ChunkStream`, `getChunkMarkerKey` | Carga, deduplicación, desalojo, capas (HU-02, HU-03.2) | Unitaria |
 | `mobile-app/tests/map-gesture.test.cjs` | `node:test` | `getMapGesture` | Gestos táctiles (HU-03.1, HU-03.2) | Unitaria |
 | `mobile-app/tests/point-shadow-query.test.cjs` | `node:test` | `calculateSunPosition`, `buildShadowTimeline` | Posición solar, franjas, formato (HU-05, HU-08, HU-09) | Unitaria |
 | `mobile-app/tests/point-shadow-view-model.test.cjs` | `node:test` | View model de punto | Formato de fecha, duración y etiquetas (HU-09) | Unitaria |
-| `mobile-app/tests/route-calculation.test.cjs` | `node:test` | `route-api`, `route-comparison`, `route-map-overlay` | Rutas, comparación, overlay (HU-13, HU-14, HU-15) | Unitaria / integración |
-| `mobile-app/tests/route-selection.test.cjs` | `node:test` | `src/app/index.tsx` | Selección destino/origen, GPS, búsqueda, respuestas fuera de orden (HU-11, HU-12) | Integración / UI simulada |
+| `mobile-app/tests/route-calculation.test.cjs` | `node:test` | `route-api`, `route-comparison`, `route-map-overlay` | Rutas, comparación, overlay (HU-13, HU-14, HU-15) | Unitaria |
+| `mobile-app/tests/route-selection.test.cjs` | `node:test` | `src/app/index.tsx` | Selección destino/origen, GPS, búsqueda, respuestas fuera de orden (HU-11, HU-12) | UI simulada |
 | `mobile-app/tests/seasonal-solar.test.cjs` | `node:test` | `seasonal-solar.ts` | Estaciones, fechas, menú, matrices de sombra (HU-10) | Unitaria |
 | `mobile-app/tests/shadow-map.test.cjs` | `node:test` | `shadow-map-projection`, `shadersSombras`, `shadow-settings`, `shadow-map-sources` | Proyección, viewport, materiales, opacidad (HU-07, HU-08) | Unitaria |
 | `mobile-app/tests/solar-simulation.test.cjs` | `node:test` | `calculateSunPosition` | Cálculo solar (5 casos de caja blanca) (HU-05, HU-06) | Unitaria |
