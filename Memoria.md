@@ -777,21 +777,23 @@ Siguiendo los apuntes de la asignatura, se ha tomado como unidad de prueba la **
 
 **Unidades cubiertas:**
 
-- Enrutamiento y grafos: `createCompactRouter`, `createRouteService`, `createRollingPlanner`, `createVictorRouteService`, `dijkstra`, `makeAdjacency`, `evaluateEdge`, `maskAt`, `atlasAt`, `snapRoutePoints`.
-- Servidor y API: endpoints `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search`, `/api/routes`.
-- Addon nativo C++: `shadowcalc.initialize`, `shadowcalc.isInitialized`.
-- Lógica móvil: `ChunkStream`, `getMapGesture`, `calculateSunPosition`, `buildShadowTimeline`, `seasonal-solar`, `shadow-map-projection`, `shadersSombras`, `shadow-settings`, `route-api`, `route-comparison`, `route-map-overlay` y la pantalla principal `src/app/index.tsx` (UI simulada).
+- **Enrutamiento y grafos:** `createCompactRouter`, `createRouteService`, `createRollingPlanner`, `createVictorRouteService`, `createNativeRouteClient`, `installVictorRoutes`, `dijkstra`, `makeAdjacency`, `evaluateEdge`, `maskAt`, `atlasAt`, `snapRoutePoints`, `validateRouteRequest`, `buildGraph`, `combineShadowSources`, `unproject`, `victorAngles`.
+- **Servidor y API:** endpoints `/manifest`, `/manifest/trees`, `/tiles`, `/chunk`, `/api/search`, `/api/routes`, `/api/parkings` y `/api/parkings/:id/request`; persistencia en `parking_stats.json`.
+- **Addon nativo C++:** `shadowcalc.initialize`, `shadowcalc.isInitialized`.
+- **Proyección y viewport de sombras:** `mercator`, `chunkReference`, `shadowTilesForViewport`, `getShadowCastMatrix`, `sourceOpacity`.
+- **Lógica móvil:** `ChunkStream`, `getChunkMarkerKey`, `getMapGesture`, `calculateSunPosition`, `buildShadowTimeline`, `seasonal-solar`, `ESTACIONES`, `fechaRepresentativaDeEstacion`, `estacionDeFecha`, `formatearFechaLocal`, `shadow-map-projection`, `shadersSombras`, `shadow-settings`, `route-api`, `route-comparison`, `route-map-overlay`, `buildRouteRequest`, `fetchRoute`, `routeOverlayScript`, `routeComparisonText`, `formatSelectedPoint`, `formatIntervalDuration`, `formatQueryDate`, `intervalColor` y la pantalla principal `src/app/index.tsx` (UI simulada).
+- **Helper de integración:** `backend/test/server-launcher.js` (no es una unidad de prueba, sino un auxiliar que levanta el servidor en un puerto dinámico).
 
 **Funcionalidades cubiertas:**
 
-- Cálculo de posición solar y simulación astronómica (solsticios, equinoccios, hemisferios, ecuador).
-- Franjas de sombra y líneas temporales.
-- Enrutamiento óptimo ponderado por sombra y distancia.
-- Carga, deduplicación y desalojo de chunks 3D.
-- Gestos táctiles del mapa.
-- Estacionalidad (HU-10) y opacidad de capas (HU-08).
-- Búsqueda de lugares y API backend.
-- Selección de origen/destino en UI simulada.
+- Cálculo de posición solar y simulación astronómica (solsticios, equinoccios, hemisferios, ecuador) (HU-05, HU-06).
+- Franjas de sombra y líneas temporales (HU-08, HU-09).
+- Estacionalidad (HU-10) y opacidad de capas (HU-07, HU-08).
+- Enrutamiento óptimo ponderado por sombra y distancia, con validación de peticiones y adaptador Victor (HU-13, HU-14, HU-15).
+- Consulta de aparcamientos cercanos (HU-17) y registro/conteo de consultas con persistencia en `parking_stats.json` (HU-18).
+- Carga, deduplicación y desalojo de chunks 3D (HU-02, HU-03.2).
+- Gestos táctiles del mapa (HU-03.1, HU-03.2).
+- Búsqueda de lugares y selección de origen/destino en UI simulada (HU-11, HU-12).
 
 **Tabla resumen de archivos de test:**
 
