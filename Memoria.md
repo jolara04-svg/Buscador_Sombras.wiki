@@ -343,8 +343,9 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 - Se resolvieron todos los problemas comentados anteriormente
 - `Victor` realizó se implementación del shader para completar las visualizaciones de las sombras en el mapa
 - Se hicieron testeos para ver qué tipo de algoritmo utilizar en el cálculo de rutas óptimas
+- Se implementó el slider que controla la posición solar.
 
-**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada, ni tampoo hemos recibido ninguna RTV.
+**Feedback recibido:** De momento el usuario de la aplicación no nos ha dicho nada, ni tampoco hemos recibido ninguna RTV. Sin embargo hemos seguido las recomendaciones del profesor de repartir el trabajo entre los integrantes del equipo. Y así que todo el mundo tenga una media de commits parecida
 
 **Backlog actualizado:** ninguno, se piensa trabajar con las historias presentes
 
@@ -354,12 +355,15 @@ De acuerdo con el tablero de seguimiento en **GitHub Projects** al cierre del pr
 
 **Pendiente de cierre.**
 
-- **Demo:** Pendiente de registrar.
-- **Feedback:** Pendiente de registrar, indicando si se obtuvo o no.
-- **Versión/build y pruebas:** Pendiente de identificar.
-- **Resultado por HU:** Pendiente de cotejar cada criterio con evidencia. Las issues cerradas no prueban por sí mismas la aceptación.
+- **Demo:** Producto final
 - **Backlog:** Reconciliado en [Backlog de producto](Backlog-de-producto) con estado de issues consultado el 30/11/2026. Añadir decisión sobre HU-17 y HU-06 y cualquier trabajo no terminado.
 - **Todo esto se realizará después de la Sprint 5 antes del cierre del proyecto**
+
+**funcionalidades completadas:** 
+- Finalmente se completó el cálculo de rutas óptima
+- Se resolvieron errores de código de las que nos hablaron durante las RTVs
+- Implementación de la consulta de los aparcamientos y las franjas horarias con las probabilidades de que haya hueco libre.
+- También se implementa la búsqueda del aparcamiento.
 
 **Feedback recibido(Gracias a las RTVs):** Se especificará en el apartado 3 pero a gran escala, aclaramos las instrucciones que había en el readme para inicializar nuestro programa, pegamos una vuelta a la asignación de pesos de la sombra, e hicimos más pruebas unitarias para ver que nuestro código realmente funciona.
 
@@ -484,8 +488,6 @@ Hemos conseguido avanzar en la integración del mapa 2D y la visualización 3D d
 - Todas estas modificaciones fueron introducidas gracias al feedback propuesto por los otros equipos.
 
 **Reflexión: **  Durante este último sprint nos hemos dividido mejor las tareas los que antes se encargaban del desarrollo cambiaron a hacer la especificación del github y viceversa. Seguimos teniendo un problema bastante grave de comunicación, pero hemos estado mejorando respecto al Sprint 4. El principal problema era que dejamos los RTFs para muy tarde lo que hizo que no tuviéramos tiempo de realizar los cambios necesario entre otras cosas.
-
-**Pendiente.** Completar después del cierre del sprint, el 01/12/2026. Registrar hechos observables, una mejora con responsable y fecha objetivo, y seguimiento de los riesgos RSK de la [página de riesgos](Riesgos).
 
 ---
 #### 2.4.6 Retrospective final del proyecto entero:
