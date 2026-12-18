@@ -992,8 +992,8 @@ Sin IA, se tarda la vida en hacer las cosas (especialmente si estás escribiendo
   **Gestión:**
   - **Issues:**He conectado las historias de usuario redactadas por `Min` al tablero e Issues, y movilizado las tareas y marcarlas como done si se terminan en un Sprint.
   - **Restrospective & Reviews:** He contribuido a la redacción de los retrospectives y reviews de los primeros sprints.
-  - **Riesgos:** aportaciones puntuales en la redacción de posibles riesgos.
-  - **RTFs:** He aportado a la realización del RTF a la app SaludOS  y redactado el acta, mientras que he recibido los cambios y modificado a última hora, los errores más grandes que nos han encontrado en las RTFs hacia nuestro proyecto.
+  - **Riesgos:** aportaciones puntuales en la redacción de posibles riesgos. 
+  - **RTFs:**  He aportado a la realización del RTF a la app SaludOS  y redactado el acta, mientras que he recibido los cambios y modificado a última hora, los errores más grandes que nos han encontrado en las RTFs hacia nuestro proyecto.
 
 * **Contribución a la memoria:** 
   - Sección 2.8: **Descripción del contenido del repositorio en GitHub.** (Cómo habéis usado Issues, Projects, Wiki, PRs).
