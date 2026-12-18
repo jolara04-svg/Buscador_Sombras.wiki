@@ -668,7 +668,7 @@ Gracias a la experiencia acumulada, a la resolución prioritaria de los bugs pen
 
 En todos los sprints, a excepción del primero, a alguien del equipo se le asignó la tarea de pensar en posibles riesgos, junto a su probabilidad e impacto y una breve propuesta a medida de mitigación. 
 
-Los riesgos más significativos fueron recogidos en la página *Riesgos* de la wiki, junto con aquellos señalados durante las RTFs.
+Los riesgos más significativos fueron recogidos en la página [*Riesgos*](Riesgos) de la wiki, junto con aquellos señalados durante las RTFs.
 
 Según la página de riesgos, el procedimiento de gestión es el siguiente:
 
